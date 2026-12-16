@@ -1,0 +1,2763 @@
+{
+  "schemaVersion": 1,
+  "status": "illustrative-declarations-not-rendered",
+  "note": "Original synthetic swatches, schemas and input fixtures. No vendor data or commercial color values are redistributed; no visual conformance, contrast certification or output color fidelity implied. R1 retains all original R0 records exactly and adds 15 design declarations. Synthetic raster fixtures are defined in this envelope, not photographs or rendered proof.",
+  "swatches": [
+    {
+      "id": "ocean",
+      "name": "Ocean Blue",
+      "color": {
+        "space": "srgb",
+        "components": [
+          0.12156862745098039,
+          0.3215686274509804,
+          0.5294117647058824
+        ]
+      },
+      "source": {
+        "kind": "author",
+        "encoding": "hex-srgb",
+        "text": "#1F5287"
+      }
+    },
+    {
+      "id": "deep",
+      "name": "Deep Blue",
+      "color": {
+        "space": "srgb",
+        "components": [
+          0.0784313725490196,
+          0.2,
+          0.3411764705882353
+        ]
+      },
+      "source": {
+        "kind": "author",
+        "encoding": "hex-srgb",
+        "text": "#143357"
+      }
+    },
+    {
+      "id": "sky",
+      "name": "Sky",
+      "color": {
+        "space": "srgb",
+        "components": [
+          0.403921568627451,
+          0.615686274509804,
+          0.8
+        ]
+      },
+      "source": {
+        "kind": "author",
+        "encoding": "hex-srgb",
+        "text": "#679DCC"
+      }
+    },
+    {
+      "id": "mist",
+      "name": "Mist",
+      "color": {
+        "space": "srgb",
+        "components": [
+          0.796078431372549,
+          0.8666666666666667,
+          0.9411764705882353
+        ]
+      },
+      "source": {
+        "kind": "author",
+        "encoding": "hex-srgb",
+        "text": "#CBDDF0"
+      }
+    },
+    {
+      "id": "ice",
+      "name": "Ice",
+      "color": {
+        "space": "srgb",
+        "components": [
+          0.9176470588235294,
+          0.9450980392156862,
+          0.9725490196078431
+        ]
+      },
+      "source": {
+        "kind": "author",
+        "encoding": "hex-srgb",
+        "text": "#EAF1F8"
+      }
+    },
+    {
+      "id": "paper",
+      "name": "Paper",
+      "color": {
+        "space": "srgb",
+        "components": [
+          0.9803921568627451,
+          0.9803921568627451,
+          0.9607843137254902
+        ]
+      },
+      "source": {
+        "kind": "author",
+        "encoding": "hex-srgb",
+        "text": "#FAFAF5"
+      }
+    },
+    {
+      "id": "ink",
+      "name": "Ink",
+      "color": {
+        "space": "srgb",
+        "components": [
+          0.09019607843137255,
+          0.12156862745098039,
+          0.14901960784313725
+        ]
+      },
+      "source": {
+        "kind": "author",
+        "encoding": "hex-srgb",
+        "text": "#171F26"
+      }
+    },
+    {
+      "id": "sage",
+      "name": "Sage",
+      "color": {
+        "space": "srgb",
+        "components": [
+          0.6392156862745098,
+          0.6980392156862745,
+          0.6039215686274509
+        ]
+      },
+      "source": {
+        "kind": "author",
+        "encoding": "hex-srgb",
+        "text": "#A3B29A"
+      }
+    },
+    {
+      "id": "forest",
+      "name": "Forest",
+      "color": {
+        "space": "srgb",
+        "components": [
+          0.18823529411764706,
+          0.27450980392156865,
+          0.16862745098039217
+        ]
+      },
+      "source": {
+        "kind": "author",
+        "encoding": "hex-srgb",
+        "text": "#30462B"
+      }
+    },
+    {
+      "id": "sand",
+      "name": "Sand",
+      "color": {
+        "space": "srgb",
+        "components": [
+          0.8470588235294118,
+          0.7764705882352941,
+          0.6666666666666666
+        ]
+      },
+      "source": {
+        "kind": "author",
+        "encoding": "hex-srgb",
+        "text": "#D8C6AA"
+      }
+    },
+    {
+      "id": "terra",
+      "name": "Terracotta",
+      "color": {
+        "space": "srgb",
+        "components": [
+          0.7568627450980392,
+          0.4823529411764706,
+          0.3764705882352941
+        ]
+      },
+      "source": {
+        "kind": "author",
+        "encoding": "hex-srgb",
+        "text": "#C17B60"
+      }
+    },
+    {
+      "id": "clay",
+      "name": "Clay",
+      "color": {
+        "space": "srgb",
+        "components": [
+          0.6588235294117647,
+          0.27058823529411763,
+          0.25098039215686274
+        ]
+      },
+      "source": {
+        "kind": "author",
+        "encoding": "hex-srgb",
+        "text": "#A84540"
+      }
+    },
+    {
+      "id": "rose",
+      "name": "Rose",
+      "color": {
+        "space": "srgb",
+        "components": [
+          0.9176470588235294,
+          0.788235294117647,
+          0.7764705882352941
+        ]
+      },
+      "source": {
+        "kind": "author",
+        "encoding": "hex-srgb",
+        "text": "#EAC9C6"
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Golden",
+      "color": {
+        "space": "srgb",
+        "components": [
+          0.8509803921568627,
+          0.6745098039215687,
+          0.32941176470588235
+        ]
+      },
+      "source": {
+        "kind": "author",
+        "encoding": "hex-srgb",
+        "text": "#D9AC54"
+      }
+    },
+    {
+      "id": "violet",
+      "name": "Violet",
+      "color": {
+        "space": "srgb",
+        "components": [
+          0.5058823529411764,
+          0.44313725490196076,
+          0.6784313725490196
+        ]
+      },
+      "source": {
+        "kind": "author",
+        "encoding": "hex-srgb",
+        "text": "#8171AD"
+      }
+    },
+    {
+      "id": "teal",
+      "name": "Teal",
+      "color": {
+        "space": "srgb",
+        "components": [
+          0.21568627450980393,
+          0.615686274509804,
+          0.6
+        ]
+      },
+      "source": {
+        "kind": "author",
+        "encoding": "hex-srgb",
+        "text": "#379D99"
+      }
+    },
+    {
+      "id": "gray",
+      "name": "Gray",
+      "color": {
+        "space": "srgb",
+        "components": [
+          0.5215686274509804,
+          0.5490196078431373,
+          0.5686274509803921
+        ]
+      },
+      "source": {
+        "kind": "author",
+        "encoding": "hex-srgb",
+        "text": "#858C91"
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": {
+        "space": "srgb",
+        "components": [
+          1,
+          1,
+          1
+        ]
+      },
+      "source": {
+        "kind": "author",
+        "encoding": "hex-srgb",
+        "text": "#FFFFFF"
+      }
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "color": {
+        "space": "srgb",
+        "components": [
+          0,
+          0,
+          0
+        ]
+      },
+      "source": {
+        "kind": "author",
+        "encoding": "hex-srgb",
+        "text": "#000000"
+      }
+    },
+    {
+      "id": "ocean-alt",
+      "name": "Editorial Accent",
+      "color": {
+        "space": "srgb",
+        "components": [
+          0.12156862745098039,
+          0.3215686274509804,
+          0.5294117647058824
+        ]
+      },
+      "source": {
+        "kind": "author",
+        "encoding": "hex-srgb",
+        "text": "#1F5287"
+      }
+    },
+    {
+      "id": "studio-ink",
+      "name": "Studio Special Ink",
+      "catalogRef": {
+        "namespace": "example.studio-ink",
+        "edition": "1",
+        "entryID": "SP-01",
+        "conditions": "author-defined sample identifier"
+      },
+      "resolution": "unavailable",
+      "source": {
+        "kind": "author",
+        "note": "Fictional catalog designation; no approved preview value."
+      }
+    }
+  ],
+  "roleSchemas": [
+    {
+      "id": "basic",
+      "version": 1,
+      "authority": "fictional author-defined schema",
+      "roles": [
+        {
+          "id": "primary",
+          "label": "Primary",
+          "group": "Brand",
+          "required": true
+        },
+        {
+          "id": "surface",
+          "label": "Surface",
+          "group": "Surface",
+          "required": true
+        },
+        {
+          "id": "onSurface",
+          "label": "On Surface",
+          "group": "Surface",
+          "required": true
+        }
+      ],
+      "pairs": [
+        {
+          "foreground": "onSurface",
+          "background": "surface"
+        }
+      ]
+    },
+    {
+      "id": "brand",
+      "version": 1,
+      "authority": "fictional author-defined schema",
+      "roles": [
+        {
+          "id": "primary",
+          "label": "Primary",
+          "group": "Brand",
+          "required": true
+        },
+        {
+          "id": "onPrimary",
+          "label": "On Primary",
+          "group": "Brand",
+          "required": true
+        },
+        {
+          "id": "primaryContainer",
+          "label": "Primary Container",
+          "group": "Brand",
+          "required": true
+        },
+        {
+          "id": "onPrimaryContainer",
+          "label": "On Primary Container",
+          "group": "Brand",
+          "required": true
+        },
+        {
+          "id": "secondary",
+          "label": "Secondary",
+          "group": "Brand",
+          "required": true
+        },
+        {
+          "id": "surface",
+          "label": "Surface",
+          "group": "Surface",
+          "required": true
+        },
+        {
+          "id": "onSurface",
+          "label": "On Surface",
+          "group": "Surface",
+          "required": true
+        },
+        {
+          "id": "outline",
+          "label": "Outline",
+          "group": "Surface",
+          "required": true
+        },
+        {
+          "id": "error",
+          "label": "Error",
+          "group": "Status",
+          "required": true
+        },
+        {
+          "id": "onError",
+          "label": "On Error",
+          "group": "Status",
+          "required": true
+        },
+        {
+          "id": "accent",
+          "label": "Accent",
+          "group": "Brand",
+          "required": false
+        }
+      ],
+      "pairs": [
+        {
+          "foreground": "onPrimary",
+          "background": "primary"
+        },
+        {
+          "foreground": "onPrimaryContainer",
+          "background": "primaryContainer"
+        },
+        {
+          "foreground": "onSurface",
+          "background": "surface"
+        },
+        {
+          "foreground": "onError",
+          "background": "error"
+        }
+      ]
+    }
+  ],
+  "roleModes": [
+    {
+      "id": "basic-light",
+      "schemaID": "basic",
+      "schemaVersion": 1,
+      "bindings": {
+        "primary": {
+          "swatch": "ocean"
+        },
+        "surface": {
+          "swatch": "paper"
+        },
+        "onSurface": {
+          "swatch": "ink"
+        }
+      }
+    },
+    {
+      "id": "basic-dark",
+      "schemaID": "basic",
+      "schemaVersion": 1,
+      "bindings": {
+        "primary": {
+          "swatch": "sky"
+        },
+        "surface": {
+          "swatch": "ink"
+        },
+        "onSurface": {
+          "swatch": "paper"
+        }
+      }
+    },
+    {
+      "id": "brand-light",
+      "schemaID": "brand",
+      "schemaVersion": 1,
+      "bindings": {
+        "primary": {
+          "swatch": "ocean"
+        },
+        "onPrimary": {
+          "swatch": "white"
+        },
+        "primaryContainer": {
+          "swatch": "mist"
+        },
+        "onPrimaryContainer": {
+          "swatch": "deep"
+        },
+        "secondary": {
+          "swatch": "forest"
+        },
+        "surface": {
+          "swatch": "paper"
+        },
+        "onSurface": {
+          "swatch": "ink"
+        },
+        "outline": {
+          "swatch": "gray"
+        },
+        "error": {
+          "swatch": "clay"
+        },
+        "onError": {
+          "swatch": "white"
+        },
+        "accent": {
+          "aliasRole": "secondary"
+        }
+      }
+    },
+    {
+      "id": "brand-dark",
+      "schemaID": "brand",
+      "schemaVersion": 1,
+      "bindings": {
+        "primary": {
+          "swatch": "sky"
+        },
+        "onPrimary": {
+          "swatch": "deep"
+        },
+        "primaryContainer": {
+          "swatch": "deep"
+        },
+        "onPrimaryContainer": {
+          "swatch": "ice"
+        },
+        "secondary": {
+          "swatch": "sage"
+        },
+        "surface": {
+          "swatch": "ink"
+        },
+        "onSurface": {
+          "swatch": "paper"
+        },
+        "outline": {
+          "swatch": "gray"
+        },
+        "error": {
+          "swatch": "rose"
+        },
+        "onError": {
+          "swatch": "clay"
+        },
+        "accent": {
+          "swatch": "gold"
+        }
+      }
+    },
+    {
+      "id": "brand-editorial",
+      "schemaID": "brand",
+      "schemaVersion": 1,
+      "bindings": {
+        "primary": {
+          "swatch": "deep"
+        },
+        "onPrimary": {
+          "swatch": "paper"
+        },
+        "primaryContainer": {
+          "swatch": "sand"
+        },
+        "onPrimaryContainer": {
+          "swatch": "ink"
+        },
+        "secondary": {
+          "swatch": "terra"
+        },
+        "surface": {
+          "swatch": "paper"
+        },
+        "onSurface": {
+          "swatch": "deep"
+        },
+        "outline": {
+          "swatch": "gray"
+        },
+        "error": {
+          "swatch": "clay"
+        },
+        "onError": {
+          "swatch": "white"
+        }
+      }
+    },
+    {
+      "id": "brand-incomplete",
+      "schemaID": "brand",
+      "schemaVersion": 1,
+      "bindings": {
+        "primary": {
+          "swatch": "ocean"
+        },
+        "onPrimary": {
+          "swatch": "white"
+        },
+        "surface": {
+          "swatch": "paper"
+        },
+        "onSurface": {
+          "swatch": "ink"
+        },
+        "secondary": {
+          "swatch": "forest"
+        }
+      }
+    }
+  ],
+  "specimens": [
+    {
+      "id": "color-swatch.simple",
+      "tier": "simple",
+      "description": "Single named digital color.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-swatch",
+        "input": {
+          "kind": "swatch",
+          "swatch": "ocean"
+        },
+        "frame": {
+          "width": 320,
+          "height": 240,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "labelFields": [
+            "name",
+            "hex"
+          ]
+        }
+      }
+    },
+    {
+      "id": "color-swatch.advanced",
+      "tier": "advanced",
+      "description": "Same appearance as Ocean but distinct identity/name.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-swatch",
+        "input": {
+          "kind": "swatch",
+          "swatch": "ocean-alt"
+        },
+        "frame": {
+          "width": 400,
+          "height": 280,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "labelFields": [
+            "id",
+            "name",
+            "hex",
+            "rgb"
+          ],
+          "chipShape": "square"
+        }
+      }
+    },
+    {
+      "id": "color-swatch.showcase",
+      "tier": "showcase",
+      "description": "Unresolved fictional catalog designation displayed without invented color.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-swatch",
+        "input": {
+          "kind": "swatch",
+          "swatch": "studio-ink"
+        },
+        "frame": {
+          "width": 520,
+          "height": 360,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "labelFields": [
+            "name",
+            "catalog",
+            "entryID",
+            "resolution"
+          ],
+          "chipShape": "square"
+        }
+      }
+    },
+    {
+      "id": "color-palette.simple",
+      "tier": "simple",
+      "description": "Four ordered brand colors.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-palette",
+        "input": {
+          "kind": "palette",
+          "swatches": [
+            "ocean",
+            "terra",
+            "sage",
+            "sand"
+          ]
+        },
+        "frame": {
+          "width": 640,
+          "height": 400,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "layout": "strip",
+          "labelFields": [
+            "name",
+            "hex"
+          ]
+        }
+      }
+    },
+    {
+      "id": "color-palette.advanced",
+      "tier": "advanced",
+      "description": "Two different names with the same color kept as separate entries.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-palette",
+        "input": {
+          "kind": "palette",
+          "swatches": [
+            "ocean",
+            "ocean-alt",
+            "deep",
+            "paper"
+          ]
+        },
+        "frame": {
+          "width": 640,
+          "height": 400,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "layout": "grid",
+          "labelFields": [
+            "id",
+            "name",
+            "hex"
+          ]
+        }
+      }
+    },
+    {
+      "id": "color-palette.showcase",
+      "tier": "showcase",
+      "description": "Grouped fictional brand guide.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-palette",
+        "input": {
+          "kind": "palette",
+          "swatches": [
+            "ocean",
+            "deep",
+            "sky",
+            "paper",
+            "ink",
+            "gray",
+            "terra",
+            "gold",
+            "sage"
+          ],
+          "groups": [
+            {
+              "id": "primary",
+              "label": "Brand",
+              "swatches": [
+                "ocean",
+                "deep",
+                "sky"
+              ]
+            },
+            {
+              "id": "neutral",
+              "label": "Neutral",
+              "swatches": [
+                "paper",
+                "ink",
+                "gray"
+              ]
+            },
+            {
+              "id": "accent",
+              "label": "Accents",
+              "swatches": [
+                "terra",
+                "gold",
+                "sage"
+              ]
+            }
+          ]
+        },
+        "frame": {
+          "width": 900,
+          "height": 550,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "layout": "groups",
+          "labelFields": [
+            "name",
+            "hex"
+          ]
+        }
+      }
+    },
+    {
+      "id": "color-gradient-bar.simple",
+      "tier": "simple",
+      "description": "Continuous two-stop encoded sRGB path.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-gradient-bar",
+        "input": {
+          "kind": "gradient",
+          "domain": [
+            0,
+            1
+          ],
+          "interpolation": "srgb-encoded",
+          "stops": [
+            {
+              "position": 0,
+              "swatch": "deep"
+            },
+            {
+              "position": 1,
+              "swatch": "ice"
+            }
+          ]
+        },
+        "frame": {
+          "width": 640,
+          "height": 400,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "orientation": "horizontal",
+          "showStops": true,
+          "parameterTicks": [
+            0,
+            0.5,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "color-gradient-bar.advanced",
+      "tier": "advanced",
+      "description": "Three stops with explicit linear-light interpolation.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-gradient-bar",
+        "input": {
+          "kind": "gradient",
+          "domain": [
+            0,
+            1
+          ],
+          "interpolation": "srgb-linear",
+          "stops": [
+            {
+              "position": 0,
+              "swatch": "ocean"
+            },
+            {
+              "position": 0.35,
+              "swatch": "sky"
+            },
+            {
+              "position": 1,
+              "swatch": "paper"
+            }
+          ]
+        },
+        "frame": {
+          "width": 640,
+          "height": 400,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "orientation": "horizontal",
+          "showStops": true,
+          "parameterTicks": [
+            0,
+            0.35,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "color-gradient-bar.showcase",
+      "tier": "showcase",
+      "description": "Vertical multistop authored gradient, not a statistical color scale.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-gradient-bar",
+        "input": {
+          "kind": "gradient",
+          "domain": [
+            0,
+            1
+          ],
+          "interpolation": "srgb-encoded",
+          "stops": [
+            {
+              "position": 0,
+              "swatch": "deep"
+            },
+            {
+              "position": 0.25,
+              "swatch": "teal"
+            },
+            {
+              "position": 0.6,
+              "swatch": "sage"
+            },
+            {
+              "position": 1,
+              "swatch": "sand"
+            }
+          ]
+        },
+        "frame": {
+          "width": 480,
+          "height": 720,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "orientation": "vertical",
+          "showStops": true,
+          "parameterTicks": [
+            0,
+            0.25,
+            0.6,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "color-gradient-samples.simple",
+      "tier": "simple",
+      "description": "Five uniform samples including both endpoints.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-gradient-samples",
+        "input": {
+          "kind": "gradient",
+          "domain": [
+            0,
+            1
+          ],
+          "interpolation": "srgb-encoded",
+          "stops": [
+            {
+              "position": 0,
+              "swatch": "deep"
+            },
+            {
+              "position": 1,
+              "swatch": "ice"
+            }
+          ]
+        },
+        "frame": {
+          "width": 640,
+          "height": 400,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "sampleCount": 5,
+          "sampleRule": {
+            "kind": "uniformEndpoints"
+          },
+          "labelFields": [
+            "position",
+            "hex"
+          ],
+          "orientation": "horizontal"
+        }
+      }
+    },
+    {
+      "id": "color-gradient-samples.advanced",
+      "tier": "advanced",
+      "description": "Explicit non-uniform sample coordinates.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-gradient-samples",
+        "input": {
+          "kind": "gradient",
+          "domain": [
+            0,
+            1
+          ],
+          "interpolation": "srgb-linear",
+          "stops": [
+            {
+              "position": 0,
+              "swatch": "terra"
+            },
+            {
+              "position": 0.5,
+              "swatch": "sand"
+            },
+            {
+              "position": 1,
+              "swatch": "paper"
+            }
+          ]
+        },
+        "frame": {
+          "width": 640,
+          "height": 400,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "sampleCount": 4,
+          "sampleRule": {
+            "kind": "explicit",
+            "positions": [
+              0,
+              0.12,
+              0.6,
+              1
+            ]
+          },
+          "labelFields": [
+            "position",
+            "hex"
+          ]
+        }
+      }
+    },
+    {
+      "id": "color-gradient-samples.showcase",
+      "tier": "showcase",
+      "description": "Nine samples of a documented multistop path.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-gradient-samples",
+        "input": {
+          "kind": "gradient",
+          "domain": [
+            0,
+            1
+          ],
+          "interpolation": "srgb-encoded",
+          "stops": [
+            {
+              "position": 0,
+              "swatch": "deep"
+            },
+            {
+              "position": 0.4,
+              "swatch": "sky"
+            },
+            {
+              "position": 0.75,
+              "swatch": "sage"
+            },
+            {
+              "position": 1,
+              "swatch": "sand"
+            }
+          ]
+        },
+        "frame": {
+          "width": 1000,
+          "height": 320,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "sampleCount": 9,
+          "sampleRule": {
+            "kind": "uniformEndpoints"
+          },
+          "labelFields": [
+            "position",
+            "hex"
+          ]
+        }
+      }
+    },
+    {
+      "id": "direct-color-grid.simple",
+      "tier": "simple",
+      "description": "Two-by-two already assigned colors.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "direct-color-grid",
+        "input": {
+          "kind": "grid",
+          "cells": [
+            [
+              "ocean",
+              "sky"
+            ],
+            [
+              "terra",
+              "sand"
+            ]
+          ],
+          "rowKeys": [
+            "A",
+            "B"
+          ],
+          "columnKeys": [
+            "1",
+            "2"
+          ]
+        },
+        "frame": {
+          "width": 640,
+          "height": 400,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "labelFields": [
+            "name"
+          ]
+        }
+      }
+    },
+    {
+      "id": "direct-color-grid.advanced",
+      "tier": "advanced",
+      "description": "Explicit missing cell differs from black or white.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "direct-color-grid",
+        "input": {
+          "kind": "grid",
+          "cells": [
+            [
+              "paper",
+              null,
+              "black"
+            ],
+            [
+              "ink",
+              "gray",
+              "white"
+            ]
+          ],
+          "rowKeys": [
+            "A",
+            "B"
+          ],
+          "columnKeys": [
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        "frame": {
+          "width": 640,
+          "height": 400,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "missingCellStyle": "explicitHatch",
+          "labelFields": [
+            "name",
+            "hex"
+          ]
+        }
+      }
+    },
+    {
+      "id": "direct-color-grid.showcase",
+      "tier": "showcase",
+      "description": "Brand family grid with row/column semantics, not an intensity heatmap.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "direct-color-grid",
+        "input": {
+          "kind": "grid",
+          "cells": [
+            [
+              "ice",
+              "mist",
+              "sky",
+              "ocean",
+              "deep"
+            ],
+            [
+              "paper",
+              "sand",
+              "gold",
+              "terra",
+              "clay"
+            ],
+            [
+              "white",
+              "sage",
+              "teal",
+              "forest",
+              "ink"
+            ]
+          ],
+          "rowKeys": [
+            "Ocean family",
+            "Warm family",
+            "Accent family"
+          ],
+          "columnKeys": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ]
+        },
+        "frame": {
+          "width": 900,
+          "height": 650,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "labelFields": [
+            "name",
+            "hex"
+          ]
+        }
+      }
+    },
+    {
+      "id": "color-tone-scale.simple",
+      "tier": "simple",
+      "description": "Explicitly named three-step family.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-tone-scale",
+        "input": {
+          "kind": "toneScale",
+          "family": "ocean",
+          "indexMeaning": "Author-defined ordinal levels",
+          "steps": [
+            {
+              "index": 1,
+              "swatch": "ice"
+            },
+            {
+              "index": 2,
+              "swatch": "sky"
+            },
+            {
+              "index": 3,
+              "swatch": "deep"
+            }
+          ]
+        },
+        "frame": {
+          "width": 640,
+          "height": 400,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "orientation": "horizontal",
+          "labelFields": [
+            "index",
+            "hex"
+          ]
+        }
+      }
+    },
+    {
+      "id": "color-tone-scale.advanced",
+      "tier": "advanced",
+      "description": "Uneven index keys and supplied colors; do not infer equally spaced luminance.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-tone-scale",
+        "input": {
+          "kind": "toneScale",
+          "family": "ocean",
+          "indexMeaning": "Author-defined tone keys, not a luminance measurement",
+          "steps": [
+            {
+              "index": 50,
+              "swatch": "ice"
+            },
+            {
+              "index": 100,
+              "swatch": "mist"
+            },
+            {
+              "index": 400,
+              "swatch": "sky"
+            },
+            {
+              "index": 700,
+              "swatch": "ocean"
+            },
+            {
+              "index": 950,
+              "swatch": "deep"
+            }
+          ]
+        },
+        "frame": {
+          "width": 640,
+          "height": 400,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "labelFields": [
+            "index",
+            "name",
+            "hex"
+          ]
+        }
+      }
+    },
+    {
+      "id": "color-tone-scale.showcase",
+      "tier": "showcase",
+      "description": "Vertical editorial tone strip.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-tone-scale",
+        "input": {
+          "kind": "toneScale",
+          "family": "warm",
+          "indexMeaning": "Author-defined levels",
+          "steps": [
+            {
+              "index": 10,
+              "swatch": "paper"
+            },
+            {
+              "index": 30,
+              "swatch": "sand"
+            },
+            {
+              "index": 50,
+              "swatch": "gold"
+            },
+            {
+              "index": 70,
+              "swatch": "terra"
+            },
+            {
+              "index": 90,
+              "swatch": "clay"
+            }
+          ]
+        },
+        "frame": {
+          "width": 480,
+          "height": 720,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "orientation": "vertical",
+          "labelFields": [
+            "index",
+            "name",
+            "hex"
+          ]
+        }
+      }
+    },
+    {
+      "id": "color-hue-wheel.simple",
+      "tier": "simple",
+      "description": "Hue-only ring with supplied colors.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-hue-wheel",
+        "input": {
+          "kind": "hueWheel",
+          "swatches": [
+            "terra",
+            "gold",
+            "teal",
+            "violet"
+          ]
+        },
+        "frame": {
+          "width": 480,
+          "height": 480,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "model": "hsl-srgb",
+          "radialPolicy": "constantRing",
+          "neutralPolicy": "center",
+          "hueGuide": true,
+          "labelFields": [
+            "name"
+          ]
+        }
+      }
+    },
+    {
+      "id": "color-hue-wheel.advanced",
+      "tier": "advanced",
+      "description": "Achromatic colors explicitly occupy neutral center/list.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-hue-wheel",
+        "input": {
+          "kind": "hueWheel",
+          "swatches": [
+            "ocean",
+            "sky",
+            "ice",
+            "gray",
+            "black",
+            "white"
+          ]
+        },
+        "frame": {
+          "width": 640,
+          "height": 520,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "model": "hsl-srgb",
+          "radialPolicy": "saturation",
+          "neutralPolicy": "separateList",
+          "hueGuide": true,
+          "labelFields": [
+            "name",
+            "hex"
+          ]
+        }
+      }
+    },
+    {
+      "id": "color-hue-wheel.showcase",
+      "tier": "showcase",
+      "description": "Author-supplied relationship annotation, not an automatic harmony assertion.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-hue-wheel",
+        "input": {
+          "kind": "hueWheel",
+          "swatches": [
+            "ocean",
+            "gold",
+            "terra",
+            "teal",
+            "violet",
+            "paper"
+          ],
+          "relations": [
+            {
+              "from": "ocean",
+              "to": "gold",
+              "label": "Brand contrast pair"
+            },
+            {
+              "from": "teal",
+              "to": "violet",
+              "label": "Accent relationship"
+            }
+          ]
+        },
+        "frame": {
+          "width": 760,
+          "height": 620,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "model": "hsl-srgb",
+          "radialPolicy": "saturation",
+          "neutralPolicy": "separateList",
+          "hueGuide": true,
+          "labelFields": [
+            "name",
+            "hex"
+          ]
+        }
+      }
+    },
+    {
+      "id": "color-table.simple",
+      "tier": "simple",
+      "description": "Named color metadata.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-table",
+        "input": {
+          "kind": "colorTable",
+          "swatches": [
+            "ocean",
+            "paper",
+            "ink"
+          ]
+        },
+        "frame": {
+          "width": 640,
+          "height": 400,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "columns": [
+            "name",
+            "swatch",
+            "hex",
+            "rgb"
+          ]
+        }
+      }
+    },
+    {
+      "id": "color-table.advanced",
+      "tier": "advanced",
+      "description": "Identity preserved despite equal digital colors; unresolved catalog reference has no preview.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-table",
+        "input": {
+          "kind": "colorTable",
+          "swatches": [
+            "ocean",
+            "ocean-alt",
+            "studio-ink"
+          ]
+        },
+        "frame": {
+          "width": 800,
+          "height": 420,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "columns": [
+            "id",
+            "name",
+            "swatch",
+            "hex",
+            "catalog",
+            "entryID",
+            "resolution"
+          ]
+        }
+      }
+    },
+    {
+      "id": "color-table.showcase",
+      "tier": "showcase",
+      "description": "Longer fictional brand inventory and explicit row order.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-table",
+        "input": {
+          "kind": "colorTable",
+          "swatches": [
+            "ocean",
+            "deep",
+            "sky",
+            "mist",
+            "ice",
+            "paper",
+            "ink",
+            "sage",
+            "forest",
+            "sand",
+            "terra",
+            "gray"
+          ]
+        },
+        "frame": {
+          "width": 800,
+          "height": 680,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "columns": [
+            "id",
+            "name",
+            "swatch",
+            "hex",
+            "rgb"
+          ],
+          "pageSize": 6
+        }
+      }
+    },
+    {
+      "id": "color-role-board.simple",
+      "tier": "simple",
+      "description": "Small role schema with explicit binding and pair relation.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-role-board",
+        "input": {
+          "kind": "roleBoard",
+          "schemaID": "basic",
+          "modeID": "basic-light"
+        },
+        "frame": {
+          "width": 640,
+          "height": 400,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "missingPolicy": "strict",
+          "showPairs": true,
+          "labelFields": [
+            "role",
+            "name",
+            "hex"
+          ]
+        }
+      }
+    },
+    {
+      "id": "color-role-board.advanced",
+      "tier": "advanced",
+      "description": "Incomplete role binding: absent roles explicitly shown, not silently defaulted.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-role-board",
+        "input": {
+          "kind": "roleBoard",
+          "schemaID": "brand",
+          "modeID": "brand-incomplete"
+        },
+        "frame": {
+          "width": 760,
+          "height": 620,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "missingPolicy": "annotate",
+          "showPairs": true,
+          "labelFields": [
+            "role",
+            "name",
+            "hex"
+          ]
+        }
+      }
+    },
+    {
+      "id": "color-role-board.showcase",
+      "tier": "showcase",
+      "description": "Original brand-system sheet with groups, alias and foreground/background previews.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-role-board",
+        "input": {
+          "kind": "roleBoard",
+          "schemaID": "brand",
+          "modeID": "brand-light"
+        },
+        "frame": {
+          "width": 960,
+          "height": 700,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "missingPolicy": "strict",
+          "groupOrder": [
+            "Brand",
+            "Surface",
+            "Status"
+          ],
+          "showPairs": true,
+          "labelFields": [
+            "role",
+            "name",
+            "hex"
+          ]
+        }
+      }
+    },
+    {
+      "id": "color-theme-matrix.simple",
+      "tier": "simple",
+      "description": "Two modes aligned by stable role ID.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-theme-matrix",
+        "input": {
+          "kind": "themeMatrix",
+          "schemaID": "basic",
+          "modeIDs": [
+            "basic-light",
+            "basic-dark"
+          ]
+        },
+        "frame": {
+          "width": 640,
+          "height": 400,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "missingPolicy": "strict",
+          "labelFields": [
+            "role",
+            "name",
+            "hex"
+          ]
+        }
+      }
+    },
+    {
+      "id": "color-theme-matrix.advanced",
+      "tier": "advanced",
+      "description": "Three themes on shared author-defined schema. Optional accent may be absent.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-theme-matrix",
+        "input": {
+          "kind": "themeMatrix",
+          "schemaID": "brand",
+          "modeIDs": [
+            "brand-light",
+            "brand-dark",
+            "brand-editorial"
+          ]
+        },
+        "frame": {
+          "width": 960,
+          "height": 750,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "missingPolicy": "strict",
+          "labelFields": [
+            "role",
+            "name",
+            "hex"
+          ]
+        }
+      }
+    },
+    {
+      "id": "color-theme-matrix.showcase",
+      "tier": "showcase",
+      "description": "Compare known complete and explicitly incomplete assignments; no fabricated roles.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-theme-matrix",
+        "input": {
+          "kind": "themeMatrix",
+          "schemaID": "brand",
+          "modeIDs": [
+            "brand-light",
+            "brand-dark",
+            "brand-incomplete"
+          ]
+        },
+        "frame": {
+          "width": 1000,
+          "height": 750,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "missingPolicy": "annotate",
+          "labelFields": [
+            "role",
+            "name",
+            "hex"
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-palette.simple",
+      "tier": "simple",
+      "description": "Four-color synthetic image; exact histogram, all pixels represented, palette below source.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "image-palette",
+        "input": {
+          "kind": "imagePalette",
+          "imageID": "four-blocks",
+          "extraction": {
+            "algorithm": "histogramRGB8",
+            "algorithmVersion": "candidate-1",
+            "maxColors": 4,
+            "workingSpace": "srgb",
+            "region": {
+              "kind": "fullImage"
+            },
+            "alphaPolicy": {
+              "kind": "excludeTransparent",
+              "minimumAlpha": 255
+            },
+            "sampling": {
+              "kind": "allPixels"
+            },
+            "ranking": "population"
+          }
+        },
+        "frame": {
+          "width": 640,
+          "height": 500,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "layout": "imageAbove",
+          "aspectPolicy": "fit",
+          "labelFields": [
+            "hex",
+            "population"
+          ],
+          "showPopulation": true
+        }
+      },
+      "expectedReference": {
+        "kind": "exactHistogramSynthetic",
+        "eligibleCount": 24,
+        "excludedCount": 0,
+        "colors": [
+          {
+            "rgb8": "#1F5287",
+            "count": 8
+          },
+          {
+            "rgb8": "#A3B29A",
+            "count": 6
+          },
+          {
+            "rgb8": "#FAFAF5",
+            "count": 6
+          },
+          {
+            "rgb8": "#C17B60",
+            "count": 4
+          }
+        ],
+        "residualCount": 0
+      }
+    },
+    {
+      "id": "image-palette.advanced",
+      "tier": "advanced",
+      "description": "Transparent pixels excluded; cap palette to two most frequent exact colors and report remainder.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "image-palette",
+        "input": {
+          "kind": "imagePalette",
+          "imageID": "transparent-blocks",
+          "extraction": {
+            "algorithm": "histogramRGB8",
+            "algorithmVersion": "candidate-1",
+            "maxColors": 2,
+            "workingSpace": "srgb",
+            "region": {
+              "kind": "fullImage"
+            },
+            "alphaPolicy": {
+              "kind": "excludeTransparent",
+              "minimumAlpha": 255
+            },
+            "sampling": {
+              "kind": "allPixels"
+            },
+            "ranking": "population"
+          }
+        },
+        "frame": {
+          "width": 800,
+          "height": 460,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "layout": "imageBeside",
+          "aspectPolicy": "fit",
+          "labelFields": [
+            "hex",
+            "population"
+          ],
+          "showPopulation": true
+        }
+      },
+      "expectedReference": {
+        "kind": "exactHistogramSynthetic",
+        "eligibleCount": 18,
+        "excludedCount": 6,
+        "colors": [
+          {
+            "rgb8": "#FAFAF5",
+            "count": 6
+          },
+          {
+            "rgb8": "#1F5287",
+            "count": 4
+          }
+        ],
+        "residualCount": 8
+      }
+    },
+    {
+      "id": "image-palette.showcase",
+      "tier": "showcase",
+      "description": "Source crop, candidate median-cut quantizer, representative palette; cover display crop explicitly matches analyzed area.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "image-palette",
+        "input": {
+          "kind": "imagePalette",
+          "imageID": "detail-scene",
+          "extraction": {
+            "algorithm": "medianCutRGB8",
+            "algorithmVersion": "candidate-1",
+            "maxColors": 5,
+            "workingSpace": "srgb",
+            "region": {
+              "kind": "pixelRect",
+              "x": 1,
+              "y": 0,
+              "width": 6,
+              "height": 6
+            },
+            "alphaPolicy": {
+              "kind": "excludeTransparent",
+              "minimumAlpha": 255
+            },
+            "sampling": {
+              "kind": "allPixels"
+            },
+            "ranking": "population"
+          }
+        },
+        "frame": {
+          "width": 880,
+          "height": 620,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "layout": "imageAbove",
+          "aspectPolicy": "analyzedCrop",
+          "labelFields": [
+            "hex",
+            "population"
+          ],
+          "showPopulation": true
+        }
+      },
+      "expectedReference": {
+        "kind": "eligiblePixelsOnly",
+        "eligibleCount": 36,
+        "excludedCount": 0,
+        "quantization": "not-executed"
+      }
+    },
+    {
+      "id": "color-proportion-strip.simple",
+      "tier": "simple",
+      "description": "Illustrative brand design target 60/30/10, not universal guidance or a measurement.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-proportion-strip",
+        "input": {
+          "kind": "colorProportion",
+          "basis": {
+            "kind": "authorTarget",
+            "label": "Illustrative usage target"
+          },
+          "denominator": 100,
+          "entries": [
+            {
+              "swatch": "paper",
+              "weight": 60
+            },
+            {
+              "swatch": "ocean",
+              "weight": 30
+            },
+            {
+              "swatch": "terra",
+              "weight": 10
+            }
+          ],
+          "residual": 0
+        },
+        "frame": {
+          "width": 640,
+          "height": 400,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "orientation": "horizontal",
+          "labelFields": [
+            "name",
+            "share"
+          ],
+          "showResidual": true
+        }
+      }
+    },
+    {
+      "id": "color-proportion-strip.advanced",
+      "tier": "advanced",
+      "description": "Explicit measured image population; omitted residual remains visible.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-proportion-strip",
+        "input": {
+          "kind": "colorProportion",
+          "basis": {
+            "kind": "imagePopulation",
+            "imageID": "four-blocks",
+            "algorithm": "histogramRGB8",
+            "algorithmVersion": "candidate-1",
+            "region": {
+              "kind": "fullImage"
+            },
+            "alphaPolicy": {
+              "kind": "excludeTransparent",
+              "minimumAlpha": 255
+            },
+            "sampling": {
+              "kind": "allPixels"
+            },
+            "workingSpace": "srgb"
+          },
+          "denominator": 24,
+          "entries": [
+            {
+              "swatch": "ocean",
+              "weight": 8
+            },
+            {
+              "swatch": "paper",
+              "weight": 6
+            },
+            {
+              "swatch": "sage",
+              "weight": 6
+            }
+          ],
+          "residual": 4
+        },
+        "frame": {
+          "width": 640,
+          "height": 400,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "orientation": "horizontal",
+          "labelFields": [
+            "name",
+            "share",
+            "count"
+          ],
+          "showResidual": true
+        }
+      }
+    },
+    {
+      "id": "color-proportion-strip.showcase",
+      "tier": "showcase",
+      "description": "Explicit target allocation with unassigned capacity, not silently normalized to 100%.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-proportion-strip",
+        "input": {
+          "kind": "colorProportion",
+          "basis": {
+            "kind": "authorTarget",
+            "label": "Editorial guide target"
+          },
+          "denominator": 100,
+          "entries": [
+            {
+              "swatch": "deep",
+              "weight": 40
+            },
+            {
+              "swatch": "paper",
+              "weight": 35
+            },
+            {
+              "swatch": "sage",
+              "weight": 15
+            },
+            {
+              "swatch": "gold",
+              "weight": 5
+            }
+          ],
+          "residual": 5
+        },
+        "frame": {
+          "width": 480,
+          "height": 720,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "orientation": "vertical",
+          "labelFields": [
+            "name",
+            "share"
+          ],
+          "showResidual": true
+        }
+      }
+    },
+    {
+      "id": "color-hue-spectrum.simple",
+      "tier": "simple",
+      "description": "Seven swatches over an explicit partial hue interval; digital hue order, not a physical spectrum.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-hue-spectrum",
+        "input": {
+          "kind": "hueSpectrum",
+          "model": "hsl-srgb",
+          "startHue": 0,
+          "spanDegrees": 270,
+          "saturation": 0.8,
+          "lightness": 0.5,
+          "sampling": {
+            "kind": "discrete",
+            "count": 7,
+            "endPolicy": "includeBoth"
+          }
+        },
+        "frame": {
+          "width": 640,
+          "height": 400,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "layout": "swatchStrip",
+          "labelFields": [
+            "hue",
+            "hex"
+          ]
+        }
+      }
+    },
+    {
+      "id": "color-hue-spectrum.advanced",
+      "tier": "advanced",
+      "description": "Full turn hue ring sampled at twelve positions; no duplicated seam endpoint.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-hue-spectrum",
+        "input": {
+          "kind": "hueSpectrum",
+          "model": "hsl-srgb",
+          "startHue": 0,
+          "spanDegrees": 360,
+          "saturation": 0.72,
+          "lightness": 0.5,
+          "sampling": {
+            "kind": "discrete",
+            "count": 12,
+            "endPolicy": "excludeFinal"
+          }
+        },
+        "frame": {
+          "width": 620,
+          "height": 620,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "layout": "ring",
+          "labelFields": [
+            "hue",
+            "hex"
+          ],
+          "showGuide": true
+        }
+      }
+    },
+    {
+      "id": "color-hue-spectrum.showcase",
+      "tier": "showcase",
+      "description": "Continuous digital rainbow arc across a declared partial hue interval, not a wavelength diagram.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-hue-spectrum",
+        "input": {
+          "kind": "hueSpectrum",
+          "model": "hsl-srgb",
+          "startHue": 0,
+          "spanDegrees": 270,
+          "saturation": 0.75,
+          "lightness": 0.52,
+          "sampling": {
+            "kind": "continuous",
+            "endPolicy": "includeBoth"
+          }
+        },
+        "frame": {
+          "width": 860,
+          "height": 480,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "layout": "rainbowArc",
+          "labelFields": [
+            "hue"
+          ],
+          "showGuide": true
+        }
+      }
+    },
+    {
+      "id": "color-contrast-matrix.simple",
+      "tier": "simple",
+      "description": "One opaque foreground/background pair preview; numeric ratio only after metric qualification.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-contrast-matrix",
+        "input": {
+          "kind": "contrastMatrix",
+          "foregrounds": [
+            "ink"
+          ],
+          "backgrounds": [
+            "paper"
+          ],
+          "metric": {
+            "id": "wcag22-relative-luminance-contrast",
+            "version": "candidate-1",
+            "workingSpace": "srgb",
+            "compositing": {
+              "kind": "opaqueOnly"
+            }
+          },
+          "criterion": {
+            "kind": "none"
+          }
+        },
+        "frame": {
+          "width": 640,
+          "height": 400,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "layout": "pairCards",
+          "labelFields": [
+            "foreground",
+            "background",
+            "ratio"
+          ],
+          "showCriterion": false
+        }
+      }
+    },
+    {
+      "id": "color-contrast-matrix.advanced",
+      "tier": "advanced",
+      "description": "Explicit normal-text criterion for qualified ratios; not full WCAG compliance.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-contrast-matrix",
+        "input": {
+          "kind": "contrastMatrix",
+          "foregrounds": [
+            "ink",
+            "ocean",
+            "terra"
+          ],
+          "backgrounds": [
+            "white",
+            "paper",
+            "sand"
+          ],
+          "metric": {
+            "id": "wcag22-relative-luminance-contrast",
+            "version": "candidate-1",
+            "workingSpace": "srgb",
+            "compositing": {
+              "kind": "opaqueOnly"
+            }
+          },
+          "criterion": {
+            "kind": "wcag22-text",
+            "level": "AA",
+            "textSizeClass": "normal"
+          }
+        },
+        "frame": {
+          "width": 820,
+          "height": 620,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "layout": "matrix",
+          "labelFields": [
+            "foreground",
+            "background",
+            "ratio",
+            "criterion"
+          ],
+          "showCriterion": true
+        }
+      }
+    },
+    {
+      "id": "color-contrast-matrix.showcase",
+      "tier": "showcase",
+      "description": "Cross-check light/dark palette pairs with explicitly selected large-text criterion.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-contrast-matrix",
+        "input": {
+          "kind": "contrastMatrix",
+          "foregrounds": [
+            "paper",
+            "ink",
+            "sky",
+            "gold"
+          ],
+          "backgrounds": [
+            "deep",
+            "paper",
+            "sage",
+            "ink"
+          ],
+          "metric": {
+            "id": "wcag22-relative-luminance-contrast",
+            "version": "candidate-1",
+            "workingSpace": "srgb",
+            "compositing": {
+              "kind": "opaqueOnly"
+            }
+          },
+          "criterion": {
+            "kind": "wcag22-text",
+            "level": "AA",
+            "textSizeClass": "large"
+          }
+        },
+        "frame": {
+          "width": 1000,
+          "height": 760,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "layout": "matrix",
+          "labelFields": [
+            "foreground",
+            "background",
+            "ratio",
+            "criterion"
+          ],
+          "showCriterion": true
+        }
+      }
+    },
+    {
+      "id": "color-vision-preview.simple",
+      "tier": "simple",
+      "description": "Original against one modeled simulated mode; optional deferred algorithm.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-vision-preview",
+        "input": {
+          "kind": "visionPreview",
+          "swatches": [
+            "ocean",
+            "terra",
+            "sage"
+          ],
+          "model": {
+            "id": "machado-oliveira-fernandes-2009",
+            "revision": "reference-paper-2009",
+            "workingSpace": "srgb",
+            "outputPolicy": "qualified-preview-only"
+          },
+          "modes": [
+            {
+              "kind": "original"
+            },
+            {
+              "kind": "deutan",
+              "severity": 1
+            }
+          ]
+        },
+        "frame": {
+          "width": 640,
+          "height": 400,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "layout": "rows",
+          "labelFields": [
+            "name",
+            "mode"
+          ],
+          "showMode": true
+        }
+      }
+    },
+    {
+      "id": "color-vision-preview.advanced",
+      "tier": "advanced",
+      "description": "Original with three distinct candidate simulated modes; no safety claim.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-vision-preview",
+        "input": {
+          "kind": "visionPreview",
+          "swatches": [
+            "ocean",
+            "terra",
+            "sage",
+            "gold"
+          ],
+          "model": {
+            "id": "machado-oliveira-fernandes-2009",
+            "revision": "reference-paper-2009",
+            "workingSpace": "srgb",
+            "outputPolicy": "qualified-preview-only"
+          },
+          "modes": [
+            {
+              "kind": "original"
+            },
+            {
+              "kind": "protan",
+              "severity": 1
+            },
+            {
+              "kind": "deutan",
+              "severity": 1
+            },
+            {
+              "kind": "tritan",
+              "severity": 1
+            }
+          ]
+        },
+        "frame": {
+          "width": 780,
+          "height": 560,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "layout": "rows",
+          "labelFields": [
+            "name",
+            "mode"
+          ],
+          "showMode": true
+        }
+      }
+    },
+    {
+      "id": "color-vision-preview.showcase",
+      "tier": "showcase",
+      "description": "Severity levels explicitly identified rather than categorical labels implying all observers are identical.",
+      "request": {
+        "schemaVersion": 1,
+        "profile": "color-vision-preview",
+        "input": {
+          "kind": "visionPreview",
+          "swatches": [
+            "ocean",
+            "terra",
+            "sage",
+            "gold",
+            "violet",
+            "ink"
+          ],
+          "model": {
+            "id": "machado-oliveira-fernandes-2009",
+            "revision": "reference-paper-2009",
+            "workingSpace": "srgb",
+            "outputPolicy": "qualified-preview-only"
+          },
+          "modes": [
+            {
+              "kind": "original"
+            },
+            {
+              "kind": "deutan",
+              "severity": 0.5
+            },
+            {
+              "kind": "deutan",
+              "severity": 1
+            },
+            {
+              "kind": "tritan",
+              "severity": 0.5
+            }
+          ]
+        },
+        "frame": {
+          "width": 980,
+          "height": 620,
+          "unit": "pt",
+          "padding": 24
+        },
+        "parameters": {
+          "layout": "rows",
+          "labelFields": [
+            "name",
+            "mode",
+            "severity"
+          ],
+          "showMode": true
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "id": "four-blocks",
+      "kind": "syntheticRGBA8",
+      "width": 6,
+      "height": 4,
+      "encoding": "srgb-rgba8-hex",
+      "pixels": [
+        [
+          "#1F5287FF",
+          "#1F5287FF",
+          "#1F5287FF",
+          "#1F5287FF",
+          "#FAFAF5FF",
+          "#FAFAF5FF"
+        ],
+        [
+          "#1F5287FF",
+          "#1F5287FF",
+          "#1F5287FF",
+          "#1F5287FF",
+          "#FAFAF5FF",
+          "#FAFAF5FF"
+        ],
+        [
+          "#C17B60FF",
+          "#C17B60FF",
+          "#A3B29AFF",
+          "#A3B29AFF",
+          "#A3B29AFF",
+          "#FAFAF5FF"
+        ],
+        [
+          "#C17B60FF",
+          "#C17B60FF",
+          "#A3B29AFF",
+          "#A3B29AFF",
+          "#A3B29AFF",
+          "#FAFAF5FF"
+        ]
+      ],
+      "source": "Original synthetic pixel fixture; no external image"
+    },
+    {
+      "id": "detail-scene",
+      "kind": "syntheticRGBA8",
+      "width": 8,
+      "height": 6,
+      "encoding": "srgb-rgba8-hex",
+      "pixels": [
+        [
+          "#143357FF",
+          "#143357FF",
+          "#1F5287FF",
+          "#1F5287FF",
+          "#1F5287FF",
+          "#FAFAF5FF",
+          "#FAFAF5FF",
+          "#FAFAF5FF"
+        ],
+        [
+          "#143357FF",
+          "#143357FF",
+          "#1F5287FF",
+          "#1F5287FF",
+          "#1F5287FF",
+          "#FAFAF5FF",
+          "#FAFAF5FF",
+          "#FAFAF5FF"
+        ],
+        [
+          "#143357FF",
+          "#1F5287FF",
+          "#1F5287FF",
+          "#C17B60FF",
+          "#C17B60FF",
+          "#FAFAF5FF",
+          "#FAFAF5FF",
+          "#D9AC54FF"
+        ],
+        [
+          "#A3B29AFF",
+          "#A3B29AFF",
+          "#1F5287FF",
+          "#C17B60FF",
+          "#C17B60FF",
+          "#FAFAF5FF",
+          "#D9AC54FF",
+          "#D9AC54FF"
+        ],
+        [
+          "#A3B29AFF",
+          "#A3B29AFF",
+          "#A3B29AFF",
+          "#C17B60FF",
+          "#C17B60FF",
+          "#D9AC54FF",
+          "#D9AC54FF",
+          "#D9AC54FF"
+        ],
+        [
+          "#A3B29AFF",
+          "#A3B29AFF",
+          "#A3B29AFF",
+          "#A3B29AFF",
+          "#C17B60FF",
+          "#C17B60FF",
+          "#D9AC54FF",
+          "#D9AC54FF"
+        ]
+      ],
+      "source": "Original synthetic pixel fixture; no external image"
+    },
+    {
+      "id": "transparent-blocks",
+      "kind": "syntheticRGBA8",
+      "width": 6,
+      "height": 4,
+      "encoding": "srgb-rgba8-hex",
+      "pixels": [
+        [
+          "#00000000",
+          "#00000000",
+          "#1F5287FF",
+          "#1F5287FF",
+          "#FAFAF5FF",
+          "#FAFAF5FF"
+        ],
+        [
+          "#00000000",
+          "#00000000",
+          "#1F5287FF",
+          "#1F5287FF",
+          "#FAFAF5FF",
+          "#FAFAF5FF"
+        ],
+        [
+          "#C17B60FF",
+          "#C17B60FF",
+          "#A3B29AFF",
+          "#A3B29AFF",
+          "#FAFAF5FF",
+          "#FAFAF5FF"
+        ],
+        [
+          "#C17B60FF",
+          "#C17B60FF",
+          "#A3B29AFF",
+          "#A3B29AFF",
+          "#00000000",
+          "#00000000"
+        ]
+      ],
+      "source": "Original synthetic pixel fixture; no external image"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-16",
+  "status": "PASS_R1_METADATA_AND_SYNTHETIC_HISTOGRAM_REFERENCE_ONLY",
+  "r0_validated": "PASS_METADATA_AND_BOUNDED_INPUT_CHECKS_ONLY",
+  "r0_profiles_preserved": 10,
+  "r0_specimens_preserved": 30,
+  "semantic_models": 1,
+  "families": 12,
+  "profiles": 15,
+  "declaration_specimens": 45,
+  "tiers": {
+    "simple": 15,
+    "advanced": 15,
+    "showcase": 15
+  },
+  "synthetic_raster_fixtures": 3,
+  "histogram_reference_checks": 2,
+  "pixel_eligibility_checks": 3,
+  "measured_share_reference_checks": 1,
+  "median_cut_executions": 0,
+  "contrast_metric_executions": 0,
+  "vision_model_executions": 0,
+  "rendered_artifacts": 0,
+  "swift_builds": 0,
+  "external_catalogs_admitted": 0,
+  "scope": "Local Python 3 execution of R0 and R1 validators against exact retrieved original R0 metadata and staged R1 declarations; independent histogram counts on tiny supplied synthetic pixels, no Swift decoder, renderer, color quantizer, contrast/CVD execution or external data admission."
+}
