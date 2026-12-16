@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-16",
+  "status": "PASS_METADATA_AND_BOUNDED_INPUT_CHECKS_ONLY",
+  "semantic_models": 1,
+  "families": 8,
+  "profiles": 10,
+  "declaration_specimens": 30,
+  "tiers": {
+    "simple": 10,
+    "advanced": 10,
+    "showcase": 10
+  },
+  "swatches": 21,
+  "literal_srgb_swatches": 20,
+  "unavailable_catalog_references": 1,
+  "role_schemas": 2,
+  "role_modes": 6,
+  "rendered_artifacts": 0,
+  "swift_builds": 0,
+  "external_catalogs_admitted": 0,
+  "scope": "Local Python 3 execution against staged exact R0 catalogue, fixture corpus and metadata validator. This is not executable Swift/render qualification."
+}

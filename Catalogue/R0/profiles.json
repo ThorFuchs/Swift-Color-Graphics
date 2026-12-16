@@ -1,0 +1,323 @@
+{
+  "schemaVersion": 1,
+  "version": "CG-R0",
+  "status": "design-candidate-not-admitted",
+  "model": {
+    "id": "color-design",
+    "name": "Colors & Design Systems",
+    "boundary": "Color as semantic data, not a visual encoding of another variable."
+  },
+  "families": [
+    {
+      "id": "swatch",
+      "name": "Swatch",
+      "intent": "Single color identity and display."
+    },
+    {
+      "id": "palette",
+      "name": "Palette",
+      "intent": "Ordered or keyed discrete colors."
+    },
+    {
+      "id": "color-gradient",
+      "name": "Gradient",
+      "intent": "Continuous color path and explicit finite samples."
+    },
+    {
+      "id": "color-grid",
+      "name": "Color Grid",
+      "intent": "Already established colors in indexed cells."
+    },
+    {
+      "id": "color-tone-scale",
+      "name": "Tone Scale",
+      "intent": "Named tone/index-to-color relation."
+    },
+    {
+      "id": "color-hue-wheel",
+      "name": "Hue Wheel",
+      "intent": "Declared hue-coordinate projection."
+    },
+    {
+      "id": "color-table",
+      "name": "Color Table",
+      "intent": "Color with textual and catalog metadata."
+    },
+    {
+      "id": "color-role-system",
+      "name": "Color Role System",
+      "intent": "Named semantics and theme/mode assignments."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "color-swatch",
+      "name": "Color Swatch",
+      "familyID": "swatch",
+      "intent": "Single resolved Color or qualified named color reference.",
+      "semanticInput": "Color + optional Swatch metadata",
+      "inputKind": "swatch",
+      "priorDesign": "Chart.Swatch",
+      "parameters": [
+        "labelFields",
+        "chipShape",
+        "opacityPreview"
+      ],
+      "requiredChecks": [
+        "qualified color value or resolved reference",
+        "name/code optional, absent stated",
+        "no catalog approximation invented"
+      ],
+      "plannedWave": "CG02",
+      "status": "design-profile-not-admitted",
+      "specimenTiers": [
+        "simple",
+        "advanced",
+        "showcase"
+      ]
+    },
+    {
+      "id": "color-palette",
+      "name": "Color Palette",
+      "familyID": "palette",
+      "intent": "Ordered/keyed discrete colors, not scalar-to-color mapping.",
+      "semanticInput": "List<Color> / ordered/keyed Swatch records",
+      "inputKind": "palette",
+      "priorDesign": "Chart.Palette",
+      "parameters": [
+        "labelFields",
+        "layout",
+        "groups",
+        "explicitOrder"
+      ],
+      "requiredChecks": [
+        "order/key preserved",
+        "repeated values with different IDs remain distinct",
+        "no scalar-to-color encoding"
+      ],
+      "plannedWave": "CG02",
+      "status": "design-profile-not-admitted",
+      "specimenTiers": [
+        "simple",
+        "advanced",
+        "showcase"
+      ]
+    },
+    {
+      "id": "color-gradient-bar",
+      "name": "Gradient Bar",
+      "familyID": "color-gradient",
+      "intent": "Display continuous declared Gradient path.",
+      "semanticInput": "Gradient stops, interpolation and parameter domain",
+      "inputKind": "gradient",
+      "priorDesign": "Chart.GradientBar",
+      "parameters": [
+        "orientation",
+        "showStops",
+        "parameterTicks"
+      ],
+      "requiredChecks": [
+        "strict stop positions in [0,1]",
+        "explicit interpolation and endpoints",
+        "declared continuous path, independently qualified rendering"
+      ],
+      "plannedWave": "CG03",
+      "status": "design-profile-not-admitted",
+      "specimenTiers": [
+        "simple",
+        "advanced",
+        "showcase"
+      ]
+    },
+    {
+      "id": "color-gradient-samples",
+      "name": "Gradient Samples",
+      "familyID": "color-gradient",
+      "intent": "Display exactly N declared samples of a Gradient.",
+      "semanticInput": "Gradient + sampling count and position rule",
+      "inputKind": "gradient",
+      "priorDesign": "Chart.GradientSamples",
+      "parameters": [
+        "sampleCount",
+        "sampleRule",
+        "labelFields",
+        "orientation"
+      ],
+      "requiredChecks": [
+        "count >=2 and exact sample positions",
+        "same gradient contract as bar",
+        "finite derivation and provenance"
+      ],
+      "plannedWave": "CG03",
+      "status": "design-profile-not-admitted",
+      "specimenTiers": [
+        "simple",
+        "advanced",
+        "showcase"
+      ]
+    },
+    {
+      "id": "direct-color-grid",
+      "name": "Direct Color Grid",
+      "familyID": "color-grid",
+      "intent": "Show matrix of actual Color values cell-for-cell.",
+      "semanticInput": "Matrix<Color> plus optional row/column keys",
+      "inputKind": "grid",
+      "priorDesign": "Chart.ColorGrid",
+      "parameters": [
+        "rowKeys",
+        "columnKeys",
+        "missingCellStyle",
+        "labelFields"
+      ],
+      "requiredChecks": [
+        "rectangular rows and explicit missing state",
+        "cell color direct, indices retained",
+        "not scalar heatmap"
+      ],
+      "plannedWave": "CG03",
+      "status": "design-profile-not-admitted",
+      "specimenTiers": [
+        "simple",
+        "advanced",
+        "showcase"
+      ]
+    },
+    {
+      "id": "color-tone-scale",
+      "name": "Tone Scale",
+      "familyID": "color-tone-scale",
+      "intent": "Reveal explicit tonal index-to-color mapping.",
+      "semanticInput": "ToneScale (family ID, ordered index/value records)",
+      "inputKind": "toneScale",
+      "priorDesign": "Chart.ToneScale",
+      "parameters": [
+        "indexMeaning",
+        "orientation",
+        "labelFields"
+      ],
+      "requiredChecks": [
+        "ordered unique index keys",
+        "index meaning explicit",
+        "no implied universal lightness or color ordering"
+      ],
+      "plannedWave": "CG03",
+      "status": "design-profile-not-admitted",
+      "specimenTiers": [
+        "simple",
+        "advanced",
+        "showcase"
+      ]
+    },
+    {
+      "id": "color-hue-wheel",
+      "name": "Hue Wheel",
+      "familyID": "color-hue-wheel",
+      "intent": "Position colors by hue in declared cylindrical coordinate model; optionally radius by second coordinate.",
+      "semanticInput": "HueWheel content, coordinate model, hue policy",
+      "inputKind": "hueWheel",
+      "priorDesign": "Chart.HueWheel",
+      "parameters": [
+        "model",
+        "radialPolicy",
+        "neutralPolicy",
+        "hueGuide",
+        "relations",
+        "labelFields"
+      ],
+      "requiredChecks": [
+        "declared HSL coordinate model initially",
+        "neutral/undefined hue distinct",
+        "relation annotations not universal color harmony"
+      ],
+      "plannedWave": "CG03",
+      "status": "design-profile-not-admitted",
+      "specimenTiers": [
+        "simple",
+        "advanced",
+        "showcase"
+      ]
+    },
+    {
+      "id": "color-table",
+      "name": "Color Table",
+      "familyID": "color-table",
+      "intent": "Audit colors and textual/catalog/coordinate metadata.",
+      "semanticInput": "List<Swatch> / CatalogEntry records",
+      "inputKind": "colorTable",
+      "priorDesign": "Table.ColorTable",
+      "parameters": [
+        "columns",
+        "explicitOrder",
+        "pageSize"
+      ],
+      "requiredChecks": [
+        "column order and stable row identities",
+        "optional name/catalog/encoding values missing explicitly",
+        "no sorting by Color without declared projection"
+      ],
+      "plannedWave": "CG02",
+      "status": "design-profile-not-admitted",
+      "specimenTiers": [
+        "simple",
+        "advanced",
+        "showcase"
+      ]
+    },
+    {
+      "id": "color-role-board",
+      "name": "Color Role Board",
+      "familyID": "color-role-system",
+      "intent": "Expose named color roles and resolved assignments in a named role schema.",
+      "semanticInput": "RoleSchema + RoleBindings + theme/mode",
+      "inputKind": "roleBoard",
+      "priorDesign": "design-system extension",
+      "parameters": [
+        "groupOrder",
+        "roleOrder",
+        "missingPolicy",
+        "showPairs",
+        "labelFields"
+      ],
+      "requiredChecks": [
+        "role schema/version, unique IDs and bindings",
+        "required/optional and strict/annotated missing policy",
+        "pair previews not accessibility certification"
+      ],
+      "plannedWave": "CG02",
+      "status": "design-profile-not-admitted",
+      "specimenTiers": [
+        "simple",
+        "advanced",
+        "showcase"
+      ]
+    },
+    {
+      "id": "color-theme-matrix",
+      "name": "Color Theme Matrix",
+      "familyID": "color-role-system",
+      "intent": "Compare same role across explicit modes/themes.",
+      "semanticInput": "RoleSchema + keyed mode-to-RoleBindings",
+      "inputKind": "themeMatrix",
+      "priorDesign": "design-system extension",
+      "parameters": [
+        "modeOrder",
+        "roleOrder",
+        "missingPolicy",
+        "labelFields"
+      ],
+      "requiredChecks": [
+        "common role schema and explicit mode order",
+        "align role IDs across modes",
+        "missing bindings explicit"
+      ],
+      "plannedWave": "CG02",
+      "status": "design-profile-not-admitted",
+      "specimenTiers": [
+        "simple",
+        "advanced",
+        "showcase"
+      ]
+    }
+  ]
+}
