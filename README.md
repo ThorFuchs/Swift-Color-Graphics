@@ -30,3 +30,15 @@ This does not build Swift, render SVG, verify physical color fidelity, certify a
 Static vector-first reference graphics; no interactive picker, CSS/design editor, general dashboard, spectral/spot-ink calculation, gamut-volume visualization or full ICC proofing engine. Initial digital presentation uses an explicitly tagged sRGB profile; preserving source color identity and diagnosing unresolved or unsupported colors is more important than silently approximating them. Color and Paint remain separate; no new foundational color identity is established here.
 
 License: Apache 2.0 (see [LICENSE](LICENSE)). External systems are documentary references only; no third-party commercial color libraries, palettes or generator code are bundled.
+
+## Swift package
+
+`ColorGraphics` is the Swift package of this engine. Like every engine it sits above
+[Swift-DiagramKit](https://github.com/ThorFuchs/Swift-DiagramKit):
+
+```
+Swift-Fonts → Swift-Typography ─┐
+              Swift-Color ──────┴→ Swift-DesignTokens → Swift-DiagramKit → engines → Swift-Diagrams
+```
+
+The package is a scaffold so far; the engine code follows.
