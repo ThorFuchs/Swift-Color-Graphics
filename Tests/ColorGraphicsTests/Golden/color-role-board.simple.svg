@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg02.1" data-profile="color-role-board" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
+<title id="cg-title">Colour roles of basic v1, mode basic-light</title>
+<desc id="cg-desc">Brand:&#10;Primary Ocean Blue (ocean) #1F5287&#10;Surface:&#10;Surface Paper (paper) #FAFAF5&#10;On Surface Ink (ink) #171F26&#10;Pairs:&#10;On Surface on Surface</desc>
+<text x="24" y="37" font-size="13" font-weight="bold" fill="#1F2328">Brand</text>
+<g id="cg-role-primary" data-role="primary" data-mode="basic-light" data-required="true" data-swatch-id="ocean" data-name="Ocean Blue" data-hex="#1F5287">
+  <title>Primary Ocean Blue (ocean) #1F5287</title>
+  <rect x="24" y="47" width="189.33" height="35.5" rx="6" fill="#1F5287" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="24" y="102.85" font-size="13" font-weight="bold" fill="#1F2328">Primary</text>
+  <text x="24" y="118.43" font-size="11.5" fill="#59636E">Ocean Blue</text>
+  <text x="24" y="133.43" font-size="11.5" fill="#59636E">#1F5287</text>
+</g>
+<text x="24" y="162.5" font-size="13" font-weight="bold" fill="#1F2328">Surface</text>
+<g id="cg-role-surface" data-role="surface" data-mode="basic-light" data-required="true" data-swatch-id="paper" data-name="Paper" data-hex="#FAFAF5">
+  <title>Surface Paper (paper) #FAFAF5</title>
+  <rect x="24" y="172.5" width="189.33" height="35.5" rx="6" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="24" y="228.35" font-size="13" font-weight="bold" fill="#1F2328">Surface</text>
+  <text x="24" y="243.93" font-size="11.5" fill="#59636E">Paper</text>
+  <text x="24" y="258.93" font-size="11.5" fill="#59636E">#FAFAF5</text>
+</g>
+<g id="cg-role-onSurface" data-role="onSurface" data-mode="basic-light" data-required="true" data-swatch-id="ink" data-name="Ink" data-hex="#171F26">
+  <title>On Surface Ink (ink) #171F26</title>
+  <rect x="225.33" y="172.5" width="189.33" height="35.5" rx="6" fill="#171F26" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="225.33" y="228.35" font-size="13" font-weight="bold" fill="#1F2328">On Surface</text>
+  <text x="225.33" y="243.93" font-size="11.5" fill="#59636E">Ink</text>
+  <text x="225.33" y="258.93" font-size="11.5" fill="#59636E">#171F26</text>
+</g>
+<text x="24" y="288" font-size="13" font-weight="bold" fill="#1F2328">Foreground / background pairs</text>
+<g id="cg-pair-onSurface-on-surface" data-foreground-role="onSurface" data-background-role="surface" data-foreground-hex="#171F26" data-background-hex="#FAFAF5">
+  <title>On Surface on Surface</title>
+  <rect x="24" y="298" width="189.33" height="40" rx="6" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="36" y="324.5" font-size="18" font-weight="bold" fill="#171F26">Aa</text>
+  <text x="68" y="322.5" font-size="12" fill="#171F26">On Surface</text>
+  <text x="24" y="354.93" font-size="11.5" fill="#59636E">On Surface on Surface</text>
+</g>
+<text x="24" y="373" font-size="10" fill="#59636E">Pair previews show assignments only; they are not contrast or accessibility assessments.</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="280" viewBox="0 0 400 280" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg02.1" data-profile="color-swatch" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
+<title id="cg-title">Colour swatch: Editorial Accent</title>
+<desc id="cg-desc">Editorial Accent (ocean-alt) #1F5287</desc>
+<g id="cg-swatch-ocean-alt" data-swatch-id="ocean-alt" data-name="Editorial Accent" data-hex="#1F5287">
+  <title>Editorial Accent (ocean-alt) #1F5287</title>
+  <rect x="24" y="24" width="176" height="176" fill="#1F5287" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="220" y="36.35" font-size="13" font-weight="bold" fill="#1F2328">ocean-alt</text>
+  <text x="220" y="51.93" font-size="11.5" fill="#59636E">Editorial Accent</text>
+  <text x="220" y="66.93" font-size="11.5" fill="#59636E">#1F5287</text>
+  <text x="220" y="81.93" font-size="11.5" fill="#59636E">rgb(31, 82, 135)</text>
+</g>
+</svg>

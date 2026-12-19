@@ -1,0 +1,83 @@
+// SPDX-License-Identifier: Apache-2.0
+import ColorGraphics
+import ColorGraphicsCore
+import ColorGraphicsSVG
+import Foundation
+
+// color-graphics-render
+//   --catalog <specimens.json> --out <dir> [--specimen <id>]   render every admitted specimen
+//   --context <context.json> --request <request.json> [--out <file.svg>]
+// Diagnostics go to standard error; the exit status is 1 if anything failed.
+
+let usage = """
+usage: color-graphics-render --catalog <specimens.json> --out <dir> [--specimen <id>]
+       color-graphics-render --context <context.json> --request <request.json> [--out <file.svg>]
+"""
+
+var options: [String: String] = [:]
+var arguments = CommandLine.arguments.dropFirst()
+while let flag = arguments.popFirst() {
+    guard flag.hasPrefix("--"), let value = arguments.popFirst() else {
+        FileHandle.standardError.write(Data((usage + "\n").utf8))
+        exit(2)
+    }
+    options[String(flag.dropFirst(2))] = value
+}
+
+func read(_ path: String) -> Data {
+    guard let data = FileManager.default.contents(atPath: path) else {
+        FileHandle.standardError.write(Data("cannot read \(path)\n".utf8))
+        exit(2)
+    }
+    return data
+}
+
+func report(_ prefix: String, _ diagnostics: [ColorDiagnostic]) {
+    for d in diagnostics { FileHandle.standardError.write(Data("\(prefix): \(d)\n".utf8)) }
+}
+
+var failed = false
+do {
+    if let catalogPath = options["catalog"], let outDir = options["out"] {
+        let catalog = try ColorSpecimenCatalog.decode(read(catalogPath))
+        try FileManager.default.createDirectory(atPath: outDir, withIntermediateDirectories: true)
+        var rendered = 0, planned = 0
+        for specimen in catalog.specimens where options["specimen"] == nil || options["specimen"] == specimen.id {
+            do {
+                let request = try ColorRequest.decode(specimen.request)
+                let scene = try ColorGraphicsEngine.scene(for: request, in: catalog.context)
+                let svg = try SVGRenderer(idPrefix: "cg-").render(scene)
+                try Data(svg.utf8).write(to: URL(fileURLWithPath: outDir).appendingPathComponent("\(specimen.id).svg"))
+                report(specimen.id, scene.diagnostics.filter { $0.severity != .note })
+                rendered += 1
+            } catch let error as ColorGraphicsError where error.code == .plannedProfile {
+                planned += 1
+            } catch let error as ColorGraphicsError {
+                report(specimen.id, error.diagnostics)
+                failed = true
+            }
+        }
+        print("rendered \(rendered) specimens, \(planned) belong to later waves")
+    } else if let contextPath = options["context"], let requestPath = options["request"] {
+        let context = try ColorContext.decode(JSONValue.parse(read(contextPath)), ignoring: ["schemaVersion", "status", "note", "specimens", "images"])
+        let request = try ColorRequest.decode(read(requestPath))
+        let scene = try ColorGraphicsEngine.scene(for: request, in: context)
+        report("request", scene.diagnostics)
+        let svg = try SVGRenderer().render(scene)
+        if let out = options["out"] {
+            try Data(svg.utf8).write(to: URL(fileURLWithPath: out))
+        } else {
+            print(svg, terminator: "")
+        }
+    } else {
+        FileHandle.standardError.write(Data((usage + "\n").utf8))
+        exit(2)
+    }
+} catch let error as ColorGraphicsError {
+    report("error", error.diagnostics)
+    failed = true
+} catch {
+    FileHandle.standardError.write(Data("error: \(error)\n".utf8))
+    failed = true
+}
+exit(failed ? 1 : 0)

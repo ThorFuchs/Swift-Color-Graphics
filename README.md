@@ -2,7 +2,7 @@
 
 Native, offline-first static Color Graphics for documents, design guidelines, brand presentations and publications.
 
-**Status: CG-R1 design completion baseline (2026-12-16).** This repository contains a conceptual architecture and illustrative input catalogue, not an implemented Swift package, renderer, color management system or admitted data distribution.
+**Status: CG01 + CG02 implemented (2026-12-19).** The Swift package resolves and renders the five core profiles (Swatch, Palette, Color Table, Role Board, Theme Matrix) to deterministic SVG, all three tiers each; see [CG01 + CG02 as built](Design/CG02-AsBuilt.md). The other ten catalogued profiles are designed (CG-R1, 2026-12-16) but not implemented. No color management beyond sRGB, no admitted external catalogue.
 
 Color is the subject of the visualization: swatches, palettes, continuous gradients and sampled gradients, direct color grids, explicit tone scales, hue wheels, color tables, semantic color-role boards and theme matrices, image palette boards, explicit color-proportion strips, digital hue spectra, contrast pair matrices and optional color-vision previews. Unlike a statistical color scale, the input already identifies colors or explicit color relations. Use one compositional renderer, not one engine per visualization or color vendor.
 
@@ -23,7 +23,7 @@ Validate catalogue structure and the bounded declared-input checks (Python 3, st
 python3 tools/validate_catalog_r1.py
 ```
 
-This does not build Swift, render SVG, verify physical color fidelity, certify accessibility or admit any external palette/catalogue. The bounded R1 checker additionally runs R0 and checks exact histogram/population reference counts on tiny synthetic fixtures, not a production image quantizer. All specimen colors, images and role schemas in the examples are original fictional author inputs. Actual design-system specifications, licenses, exact source versions and any optional integration remain to be qualified.
+The validator does not build Swift, render SVG, verify physical color fidelity, certify accessibility or admit any external palette/catalogue. The bounded R1 checker additionally runs R0 and checks exact histogram/population reference counts on tiny synthetic fixtures, not a production image quantizer. All specimen colors, images and role schemas in the examples are original fictional author inputs. Actual design-system specifications, licenses, exact source versions and any optional integration remain to be qualified.
 
 ## Scope
 
@@ -33,12 +33,34 @@ License: Apache 2.0 (see [LICENSE](LICENSE)). External systems are documentary r
 
 ## Swift package
 
-`ColorGraphics` is the Swift package of this engine. Like every engine it sits above
-[Swift-DiagramKit](https://github.com/ThorFuchs/Swift-DiagramKit):
+| Product | Use |
+| --- | --- |
+| `ColorGraphicsCore` | Declarations, strict JSON decoding, sRGB codec, role resolution, diagnostics. |
+| `ColorGraphics` | Projection of a resolved request into a passive scene. |
+| `ColorGraphicsSVG` | Deterministic SVG of a scene. |
+| `color-graphics-render` | Command line renderer. |
+
+```swift
+import ColorGraphicsCore
+import ColorGraphics
+import ColorGraphicsSVG
+
+let context = try ColorContext.decode(JSONValue.parse(contextData))
+let request = try ColorRequest.decode(requestData)
+let scene = try ColorGraphicsEngine.scene(for: request, in: context)
+let svg = try SVGRenderer(idPrefix: "doc1-").render(scene)
+```
+
+```sh
+swift run color-graphics-render --catalog Examples/Catalog/R1/specimens.json --out /tmp/cg02
+swift test                      # includes 15 golden SVGs; UPDATE_GOLDEN=1 swift test to refresh
+```
+
+Colour identity and conversion come from [Swift-Color](https://github.com/ThorFuchs/Swift-Color):
 
 ```
 Swift-Fonts → Swift-Typography ─┐
               Swift-Color ──────┴→ Swift-DesignTokens → Swift-DiagramKit → engines → Swift-Diagrams
 ```
 
-The package is a scaffold so far; the engine code follows.
+The DiagramKit adapter follows in CG05, once the profile contracts are admitted.

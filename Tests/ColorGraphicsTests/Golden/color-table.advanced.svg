@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg02.1" data-profile="color-table" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
+<title id="cg-title">Colour table with 3 rows</title>
+<desc id="cg-desc">1. Ocean Blue (ocean) #1F5287&#10;2. Editorial Accent (ocean-alt) #1F5287&#10;3. Studio Special Ink (studio-ink) unavailable example.studio-ink 1 SP-01</desc>
+<defs><pattern id="cg-unavailable" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#F3F4F6"/><line x1="0" y1="0" x2="0" y2="8" stroke="#AEB6BF" stroke-width="3"/></pattern></defs>
+<text x="24" y="41" font-size="11" font-weight="bold" fill="#59636E">ID</text>
+<text x="113.2" y="41" font-size="11" font-weight="bold" fill="#59636E">Name</text>
+<text x="261.59" y="41" font-size="11" font-weight="bold" fill="#59636E">Swatch</text>
+<text x="317.59" y="41" font-size="11" font-weight="bold" fill="#59636E">Hex</text>
+<text x="415.63" y="41" font-size="11" font-weight="bold" fill="#59636E">Catalogue</text>
+<text x="609.07" y="41" font-size="11" font-weight="bold" fill="#59636E">Entry</text>
+<text x="674.42" y="41" font-size="11" font-weight="bold" fill="#59636E">Resolution</text>
+<line x1="24" y1="50" x2="776" y2="50" stroke="#1F2328" stroke-width="1" stroke-opacity="0.6"/>
+<g id="cg-row-1-ocean" data-row="1" data-swatch-id="ocean" data-name="Ocean Blue" data-hex="#1F5287">
+  <title>Ocean Blue (ocean) #1F5287</title>
+  <text x="24" y="72.2" font-size="12" fill="#1F2328">ocean</text>
+  <text x="113.2" y="72.2" font-size="12" fill="#1F2328">Ocean Blue</text>
+  <rect x="261.59" y="54" width="44" height="28" rx="4" fill="#1F5287" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="317.59" y="72.2" font-size="12" fill="#1F2328">#1F5287</text>
+  <text x="415.63" y="72.2" font-size="12" fill="#1F2328">not catalogued</text>
+  <text x="609.07" y="72.2" font-size="12" fill="#1F2328">—</text>
+  <text x="674.42" y="72.2" font-size="12" fill="#1F2328">literal</text>
+  <line x1="24" y1="86" x2="776" y2="86" stroke="#D0D7DE" stroke-width="1"/>
+</g>
+<g id="cg-row-2-ocean-alt" data-row="2" data-swatch-id="ocean-alt" data-name="Editorial Accent" data-hex="#1F5287">
+  <title>Editorial Accent (ocean-alt) #1F5287</title>
+  <text x="24" y="108.2" font-size="12" fill="#1F2328">ocean-alt</text>
+  <text x="113.2" y="108.2" font-size="12" fill="#1F2328">Editorial Accent</text>
+  <rect x="261.59" y="90" width="44" height="28" rx="4" fill="#1F5287" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="317.59" y="108.2" font-size="12" fill="#1F2328">#1F5287</text>
+  <text x="415.63" y="108.2" font-size="12" fill="#1F2328">not catalogued</text>
+  <text x="609.07" y="108.2" font-size="12" fill="#1F2328">—</text>
+  <text x="674.42" y="108.2" font-size="12" fill="#1F2328">literal</text>
+  <line x1="24" y1="122" x2="776" y2="122" stroke="#D0D7DE" stroke-width="1"/>
+</g>
+<g id="cg-row-3-studio-ink" data-row="3" data-swatch-id="studio-ink" data-name="Studio Special Ink" data-resolution="unavailable" data-catalog="example.studio-ink@1/SP-01">
+  <title>Studio Special Ink (studio-ink) unavailable example.studio-ink 1 SP-01</title>
+  <text x="24" y="144.2" font-size="12" fill="#1F2328">studio-ink</text>
+  <text x="113.2" y="144.2" font-size="12" fill="#1F2328">Studio Special Ink</text>
+  <rect x="261.59" y="126" width="44" height="28" rx="4" fill="url(#cg-unavailable)" data-unavailable="true" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="317.59" y="144.2" font-size="12" fill="#1F2328">no preview</text>
+  <text x="415.63" y="144.2" font-size="12" fill="#1F2328">example.studio-ink ed. 1</text>
+  <text x="609.07" y="144.2" font-size="12" fill="#1F2328">SP-01</text>
+  <text x="674.42" y="144.2" font-size="12" fill="#1F2328">unavailable</text>
+  <line x1="24" y1="158" x2="776" y2="158" stroke="#D0D7DE" stroke-width="1"/>
+</g>
+</svg>

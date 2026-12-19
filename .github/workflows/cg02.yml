@@ -1,0 +1,42 @@
+name: CG01–CG02 native engine
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  catalogue:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: R0/R1 catalogue validators (unchanged design baseline)
+        run: python3 tools/validate_catalog_r1.py
+  linux:
+    runs-on: ubuntu-latest
+    container: swift:6.4.3-noble
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: swift --version
+      - name: Tests, including the 15 golden SVGs
+        run: swift test
+      - name: Render every admitted specimen
+        run: swift run color-graphics-render --catalog Examples/Catalog/R1/specimens.json --out /tmp/cg02
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cg02-specimens
+          path: /tmp/cg02
+          if-no-files-found: error
+  apple:
+    runs-on: xcode-27
+    timeout-minutes: 25
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
+    steps:
+      - uses: actions/checkout@v4
+      - run: swift --version
+      - run: swift test
+      - name: iOS Simulator build
+        run: xcodebuild build -scheme ColorGraphicsSVG -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO

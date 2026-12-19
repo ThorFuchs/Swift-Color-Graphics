@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="680" viewBox="0 0 800 680" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg02.1" data-profile="color-table" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
+<title id="cg-title">Colour table with 12 rows</title>
+<desc id="cg-desc">1. Ocean Blue (ocean) #1F5287&#10;2. Deep Blue (deep) #143357&#10;3. Sky (sky) #679DCC&#10;4. Mist (mist) #CBDDF0&#10;5. Ice (ice) #EAF1F8&#10;6. Paper (paper) #FAFAF5&#10;7. Ink (ink) #171F26&#10;8. Sage (sage) #A3B29A&#10;9. Forest (forest) #30462B&#10;10. Sand (sand) #D8C6AA&#10;11. Terracotta (terra) #C17B60&#10;12. Gray (gray) #858C91</desc>
+<text x="24" y="38" font-size="11" font-weight="bold" fill="#59636E">Page 1 of 2 · rows 1–6</text>
+<text x="24" y="63" font-size="11" font-weight="bold" fill="#59636E">ID</text>
+<text x="132.34" y="63" font-size="11" font-weight="bold" fill="#59636E">Name</text>
+<text x="307.46" y="63" font-size="11" font-weight="bold" fill="#59636E">Swatch</text>
+<text x="363.46" y="63" font-size="11" font-weight="bold" fill="#59636E">Hex</text>
+<text x="520.72" y="63" font-size="11" font-weight="bold" fill="#59636E">RGB</text>
+<line x1="24" y1="72" x2="776" y2="72" stroke="#1F2328" stroke-width="1" stroke-opacity="0.6"/>
+<g id="cg-row-1-ocean" data-row="1" data-swatch-id="ocean" data-name="Ocean Blue" data-hex="#1F5287">
+  <title>Ocean Blue (ocean) #1F5287</title>
+  <text x="24" y="94.2" font-size="12" fill="#1F2328">ocean</text>
+  <text x="132.34" y="94.2" font-size="12" fill="#1F2328">Ocean Blue</text>
+  <rect x="307.46" y="76" width="44" height="28" rx="4" fill="#1F5287" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="363.46" y="94.2" font-size="12" fill="#1F2328">#1F5287</text>
+  <text x="520.72" y="94.2" font-size="12" fill="#1F2328">rgb(31, 82, 135)</text>
+  <line x1="24" y1="108" x2="776" y2="108" stroke="#D0D7DE" stroke-width="1"/>
+</g>
+<g id="cg-row-2-deep" data-row="2" data-swatch-id="deep" data-name="Deep Blue" data-hex="#143357">
+  <title>Deep Blue (deep) #143357</title>
+  <text x="24" y="130.2" font-size="12" fill="#1F2328">deep</text>
+  <text x="132.34" y="130.2" font-size="12" fill="#1F2328">Deep Blue</text>
+  <rect x="307.46" y="112" width="44" height="28" rx="4" fill="#143357" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="363.46" y="130.2" font-size="12" fill="#1F2328">#143357</text>
+  <text x="520.72" y="130.2" font-size="12" fill="#1F2328">rgb(20, 51, 87)</text>
+  <line x1="24" y1="144" x2="776" y2="144" stroke="#D0D7DE" stroke-width="1"/>
+</g>
+<g id="cg-row-3-sky" data-row="3" data-swatch-id="sky" data-name="Sky" data-hex="#679DCC">
+  <title>Sky (sky) #679DCC</title>
+  <text x="24" y="166.2" font-size="12" fill="#1F2328">sky</text>
+  <text x="132.34" y="166.2" font-size="12" fill="#1F2328">Sky</text>
+  <rect x="307.46" y="148" width="44" height="28" rx="4" fill="#679DCC" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="363.46" y="166.2" font-size="12" fill="#1F2328">#679DCC</text>
+  <text x="520.72" y="166.2" font-size="12" fill="#1F2328">rgb(103, 157, 204)</text>
+  <line x1="24" y1="180" x2="776" y2="180" stroke="#D0D7DE" stroke-width="1"/>
+</g>
+<g id="cg-row-4-mist" data-row="4" data-swatch-id="mist" data-name="Mist" data-hex="#CBDDF0">
+  <title>Mist (mist) #CBDDF0</title>
+  <text x="24" y="202.2" font-size="12" fill="#1F2328">mist</text>
+  <text x="132.34" y="202.2" font-size="12" fill="#1F2328">Mist</text>
+  <rect x="307.46" y="184" width="44" height="28" rx="4" fill="#CBDDF0" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="363.46" y="202.2" font-size="12" fill="#1F2328">#CBDDF0</text>
+  <text x="520.72" y="202.2" font-size="12" fill="#1F2328">rgb(203, 221, 240)</text>
+  <line x1="24" y1="216" x2="776" y2="216" stroke="#D0D7DE" stroke-width="1"/>
+</g>
+<g id="cg-row-5-ice" data-row="5" data-swatch-id="ice" data-name="Ice" data-hex="#EAF1F8">
+  <title>Ice (ice) #EAF1F8</title>
+  <text x="24" y="238.2" font-size="12" fill="#1F2328">ice</text>
+  <text x="132.34" y="238.2" font-size="12" fill="#1F2328">Ice</text>
+  <rect x="307.46" y="220" width="44" height="28" rx="4" fill="#EAF1F8" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="363.46" y="238.2" font-size="12" fill="#1F2328">#EAF1F8</text>
+  <text x="520.72" y="238.2" font-size="12" fill="#1F2328">rgb(234, 241, 248)</text>
+  <line x1="24" y1="252" x2="776" y2="252" stroke="#D0D7DE" stroke-width="1"/>
+</g>
+<g id="cg-row-6-paper" data-row="6" data-swatch-id="paper" data-name="Paper" data-hex="#FAFAF5">
+  <title>Paper (paper) #FAFAF5</title>
+  <text x="24" y="274.2" font-size="12" fill="#1F2328">paper</text>
+  <text x="132.34" y="274.2" font-size="12" fill="#1F2328">Paper</text>
+  <rect x="307.46" y="256" width="44" height="28" rx="4" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="363.46" y="274.2" font-size="12" fill="#1F2328">#FAFAF5</text>
+  <text x="520.72" y="274.2" font-size="12" fill="#1F2328">rgb(250, 250, 245)</text>
+  <line x1="24" y1="288" x2="776" y2="288" stroke="#D0D7DE" stroke-width="1"/>
+</g>
+<text x="24" y="320" font-size="11" font-weight="bold" fill="#59636E">Page 2 of 2 · rows 7–12</text>
+<text x="24" y="345" font-size="11" font-weight="bold" fill="#59636E">ID</text>
+<text x="132.34" y="345" font-size="11" font-weight="bold" fill="#59636E">Name</text>
+<text x="307.46" y="345" font-size="11" font-weight="bold" fill="#59636E">Swatch</text>
+<text x="363.46" y="345" font-size="11" font-weight="bold" fill="#59636E">Hex</text>
+<text x="520.72" y="345" font-size="11" font-weight="bold" fill="#59636E">RGB</text>
+<line x1="24" y1="354" x2="776" y2="354" stroke="#1F2328" stroke-width="1" stroke-opacity="0.6"/>
+<g id="cg-row-7-ink" data-row="7" data-swatch-id="ink" data-name="Ink" data-hex="#171F26">
+  <title>Ink (ink) #171F26</title>
+  <text x="24" y="376.2" font-size="12" fill="#1F2328">ink</text>
+  <text x="132.34" y="376.2" font-size="12" fill="#1F2328">Ink</text>
+  <rect x="307.46" y="358" width="44" height="28" rx="4" fill="#171F26" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="363.46" y="376.2" font-size="12" fill="#1F2328">#171F26</text>
+  <text x="520.72" y="376.2" font-size="12" fill="#1F2328">rgb(23, 31, 38)</text>
+  <line x1="24" y1="390" x2="776" y2="390" stroke="#D0D7DE" stroke-width="1"/>
+</g>
+<g id="cg-row-8-sage" data-row="8" data-swatch-id="sage" data-name="Sage" data-hex="#A3B29A">
+  <title>Sage (sage) #A3B29A</title>
+  <text x="24" y="412.2" font-size="12" fill="#1F2328">sage</text>
+  <text x="132.34" y="412.2" font-size="12" fill="#1F2328">Sage</text>
+  <rect x="307.46" y="394" width="44" height="28" rx="4" fill="#A3B29A" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="363.46" y="412.2" font-size="12" fill="#1F2328">#A3B29A</text>
+  <text x="520.72" y="412.2" font-size="12" fill="#1F2328">rgb(163, 178, 154)</text>
+  <line x1="24" y1="426" x2="776" y2="426" stroke="#D0D7DE" stroke-width="1"/>
+</g>
+<g id="cg-row-9-forest" data-row="9" data-swatch-id="forest" data-name="Forest" data-hex="#30462B">
+  <title>Forest (forest) #30462B</title>
+  <text x="24" y="448.2" font-size="12" fill="#1F2328">forest</text>
+  <text x="132.34" y="448.2" font-size="12" fill="#1F2328">Forest</text>
+  <rect x="307.46" y="430" width="44" height="28" rx="4" fill="#30462B" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="363.46" y="448.2" font-size="12" fill="#1F2328">#30462B</text>
+  <text x="520.72" y="448.2" font-size="12" fill="#1F2328">rgb(48, 70, 43)</text>
+  <line x1="24" y1="462" x2="776" y2="462" stroke="#D0D7DE" stroke-width="1"/>
+</g>
+<g id="cg-row-10-sand" data-row="10" data-swatch-id="sand" data-name="Sand" data-hex="#D8C6AA">
+  <title>Sand (sand) #D8C6AA</title>
+  <text x="24" y="484.2" font-size="12" fill="#1F2328">sand</text>
+  <text x="132.34" y="484.2" font-size="12" fill="#1F2328">Sand</text>
+  <rect x="307.46" y="466" width="44" height="28" rx="4" fill="#D8C6AA" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="363.46" y="484.2" font-size="12" fill="#1F2328">#D8C6AA</text>
+  <text x="520.72" y="484.2" font-size="12" fill="#1F2328">rgb(216, 198, 170)</text>
+  <line x1="24" y1="498" x2="776" y2="498" stroke="#D0D7DE" stroke-width="1"/>
+</g>
+<g id="cg-row-11-terra" data-row="11" data-swatch-id="terra" data-name="Terracotta" data-hex="#C17B60">
+  <title>Terracotta (terra) #C17B60</title>
+  <text x="24" y="520.2" font-size="12" fill="#1F2328">terra</text>
+  <text x="132.34" y="520.2" font-size="12" fill="#1F2328">Terracotta</text>
+  <rect x="307.46" y="502" width="44" height="28" rx="4" fill="#C17B60" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="363.46" y="520.2" font-size="12" fill="#1F2328">#C17B60</text>
+  <text x="520.72" y="520.2" font-size="12" fill="#1F2328">rgb(193, 123, 96)</text>
+  <line x1="24" y1="534" x2="776" y2="534" stroke="#D0D7DE" stroke-width="1"/>
+</g>
+<g id="cg-row-12-gray" data-row="12" data-swatch-id="gray" data-name="Gray" data-hex="#858C91">
+  <title>Gray (gray) #858C91</title>
+  <text x="24" y="556.2" font-size="12" fill="#1F2328">gray</text>
+  <text x="132.34" y="556.2" font-size="12" fill="#1F2328">Gray</text>
+  <rect x="307.46" y="538" width="44" height="28" rx="4" fill="#858C91" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="363.46" y="556.2" font-size="12" fill="#1F2328">#858C91</text>
+  <text x="520.72" y="556.2" font-size="12" fill="#1F2328">rgb(133, 140, 145)</text>
+  <line x1="24" y1="570" x2="776" y2="570" stroke="#D0D7DE" stroke-width="1"/>
+</g>
+</svg>
