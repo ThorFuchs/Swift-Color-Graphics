@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="550" viewBox="0 0 900 550" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg02.1" data-profile="color-palette" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
+<title id="cg-title">Colour palette: Ocean Blue, Deep Blue, Sky, Paper, Ink, Gray, Terracotta, Golden, Sage</title>
+<desc id="cg-desc">Brand:&#10;1. Ocean Blue (ocean) #1F5287&#10;2. Deep Blue (deep) #143357&#10;3. Sky (sky) #679DCC&#10;Neutral:&#10;4. Paper (paper) #FAFAF5&#10;5. Ink (ink) #171F26&#10;6. Gray (gray) #858C91&#10;Accents:&#10;7. Terracotta (terra) #C17B60&#10;8. Golden (gold) #D9AC54&#10;9. Sage (sage) #A3B29A</desc>
+<text x="24" y="37" font-size="13" font-weight="bold" fill="#1F2328">Brand</text>
+<g id="cg-swatch-1-ocean" data-position="1" data-swatch-id="ocean" data-name="Ocean Blue" data-hex="#1F5287">
+  <title>Ocean Blue (ocean) #1F5287</title>
+  <rect x="24" y="47" width="276" height="92.33" rx="6" fill="#1F5287" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="24" y="159.68" font-size="13" font-weight="bold" fill="#1F2328">Ocean Blue</text>
+  <text x="24" y="175.26" font-size="11.5" fill="#59636E">#1F5287</text>
+</g>
+<g id="cg-swatch-2-deep" data-position="2" data-swatch-id="deep" data-name="Deep Blue" data-hex="#143357">
+  <title>Deep Blue (deep) #143357</title>
+  <rect x="312" y="47" width="276" height="92.33" rx="6" fill="#143357" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="312" y="159.68" font-size="13" font-weight="bold" fill="#1F2328">Deep Blue</text>
+  <text x="312" y="175.26" font-size="11.5" fill="#59636E">#143357</text>
+</g>
+<g id="cg-swatch-3-sky" data-position="3" data-swatch-id="sky" data-name="Sky" data-hex="#679DCC">
+  <title>Sky (sky) #679DCC</title>
+  <rect x="600" y="47" width="276" height="92.33" rx="6" fill="#679DCC" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="600" y="159.68" font-size="13" font-weight="bold" fill="#1F2328">Sky</text>
+  <text x="600" y="175.26" font-size="11.5" fill="#59636E">#679DCC</text>
+</g>
+<text x="24" y="210.33" font-size="13" font-weight="bold" fill="#1F2328">Neutral</text>
+<g id="cg-swatch-4-paper" data-position="4" data-swatch-id="paper" data-name="Paper" data-hex="#FAFAF5">
+  <title>Paper (paper) #FAFAF5</title>
+  <rect x="24" y="220.33" width="276" height="92.33" rx="6" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="24" y="333.02" font-size="13" font-weight="bold" fill="#1F2328">Paper</text>
+  <text x="24" y="348.59" font-size="11.5" fill="#59636E">#FAFAF5</text>
+</g>
+<g id="cg-swatch-5-ink" data-position="5" data-swatch-id="ink" data-name="Ink" data-hex="#171F26">
+  <title>Ink (ink) #171F26</title>
+  <rect x="312" y="220.33" width="276" height="92.33" rx="6" fill="#171F26" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="312" y="333.02" font-size="13" font-weight="bold" fill="#1F2328">Ink</text>
+  <text x="312" y="348.59" font-size="11.5" fill="#59636E">#171F26</text>
+</g>
+<g id="cg-swatch-6-gray" data-position="6" data-swatch-id="gray" data-name="Gray" data-hex="#858C91">
+  <title>Gray (gray) #858C91</title>
+  <rect x="600" y="220.33" width="276" height="92.33" rx="6" fill="#858C91" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="600" y="333.02" font-size="13" font-weight="bold" fill="#1F2328">Gray</text>
+  <text x="600" y="348.59" font-size="11.5" fill="#59636E">#858C91</text>
+</g>
+<text x="24" y="383.67" font-size="13" font-weight="bold" fill="#1F2328">Accents</text>
+<g id="cg-swatch-7-terra" data-position="7" data-swatch-id="terra" data-name="Terracotta" data-hex="#C17B60">
+  <title>Terracotta (terra) #C17B60</title>
+  <rect x="24" y="393.67" width="276" height="92.33" rx="6" fill="#C17B60" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="24" y="506.35" font-size="13" font-weight="bold" fill="#1F2328">Terracotta</text>
+  <text x="24" y="521.92" font-size="11.5" fill="#59636E">#C17B60</text>
+</g>
+<g id="cg-swatch-8-gold" data-position="8" data-swatch-id="gold" data-name="Golden" data-hex="#D9AC54">
+  <title>Golden (gold) #D9AC54</title>
+  <rect x="312" y="393.67" width="276" height="92.33" rx="6" fill="#D9AC54" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="312" y="506.35" font-size="13" font-weight="bold" fill="#1F2328">Golden</text>
+  <text x="312" y="521.92" font-size="11.5" fill="#59636E">#D9AC54</text>
+</g>
+<g id="cg-swatch-9-sage" data-position="9" data-swatch-id="sage" data-name="Sage" data-hex="#A3B29A">
+  <title>Sage (sage) #A3B29A</title>
+  <rect x="600" y="393.67" width="276" height="92.33" rx="6" fill="#A3B29A" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="600" y="506.35" font-size="13" font-weight="bold" fill="#1F2328">Sage</text>
+  <text x="600" y="521.92" font-size="11.5" fill="#59636E">#A3B29A</text>
+</g>
+</svg>
