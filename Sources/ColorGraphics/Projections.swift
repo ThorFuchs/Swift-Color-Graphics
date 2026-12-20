@@ -6,7 +6,7 @@ import ColorKit
 public enum ColorGraphicsEngine {
     /// The version of the scene output. It changes whenever an equal request
     /// can produce a different scene, so it belongs in every cache key.
-    public static let version = "color-graphics-cg03c.1"
+    public static let version = "color-graphics-cg05.1"
 
     /// Resolves and lays out a request.
     public static func scene(for request: ColorRequest, in context: ColorContext) throws(ColorGraphicsError) -> ColorScene {
@@ -63,6 +63,10 @@ public enum ColorGraphicsEngine {
         case .contrastMatrix(let pairs, let criterion, let style, let labels, let showCriterion):
             title = "Contrast ratios of \(pairs.count) foregrounds on \(pairs.first?.count ?? 0) backgrounds" + (criterion.map { ", " + $0.summary } ?? "")
             try layout.contrastMatrix(pairs: pairs, criterion: criterion, layout: style, labels: labels, showCriterion: showCriterion)
+        case .visionPreview(let cells, let style, let labels, let showMode):
+            title = "Colour-vision preview (\(MachadoModel.id)) of " + cells[0].map { $0.swatch.text(.name) }.joined(separator: ", ")
+                + ": " + cells.map { [$0[0].mode.label, $0[0].mode.severityText].compactMap { $0 }.joined(separator: " ") }.joined(separator: ", ")
+            try layout.visionPreview(cells: cells, layout: style, labels: labels, showMode: showMode)
         }
         return ColorScene(width: spec.frame.width, height: spec.frame.height, title: title,
                           summary: layout.summary.joined(separator: "\n"), elements: layout.elements,

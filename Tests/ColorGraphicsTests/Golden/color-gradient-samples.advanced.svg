@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg03c.1" data-profile="color-gradient-samples" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg05.1" data-profile="color-gradient-samples" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
 <title id="cg-title">4 samples of a colour gradient (srgb-linear): Terracotta → Sand → Paper</title>
 <desc id="cg-desc">Sample 1 at t = 0: #C17B60&#10;Sample 2 at t = 0.12: #C79277&#10;Sample 3 at t = 0.6: #DFD2BC&#10;Sample 4 at t = 1: #FAFAF5</desc>
 <defs>

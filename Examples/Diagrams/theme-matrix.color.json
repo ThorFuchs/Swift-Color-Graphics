@@ -1,0 +1,685 @@
+{
+ "context": {
+  "swatches": [
+   {
+    "id": "ocean",
+    "name": "Ocean Blue",
+    "color": {
+     "space": "srgb",
+     "components": [
+      0.12156862745098039,
+      0.3215686274509804,
+      0.5294117647058824
+     ]
+    },
+    "source": {
+     "kind": "author",
+     "encoding": "hex-srgb",
+     "text": "#1F5287"
+    }
+   },
+   {
+    "id": "deep",
+    "name": "Deep Blue",
+    "color": {
+     "space": "srgb",
+     "components": [
+      0.0784313725490196,
+      0.2,
+      0.3411764705882353
+     ]
+    },
+    "source": {
+     "kind": "author",
+     "encoding": "hex-srgb",
+     "text": "#143357"
+    }
+   },
+   {
+    "id": "sky",
+    "name": "Sky",
+    "color": {
+     "space": "srgb",
+     "components": [
+      0.403921568627451,
+      0.615686274509804,
+      0.8
+     ]
+    },
+    "source": {
+     "kind": "author",
+     "encoding": "hex-srgb",
+     "text": "#679DCC"
+    }
+   },
+   {
+    "id": "mist",
+    "name": "Mist",
+    "color": {
+     "space": "srgb",
+     "components": [
+      0.796078431372549,
+      0.8666666666666667,
+      0.9411764705882353
+     ]
+    },
+    "source": {
+     "kind": "author",
+     "encoding": "hex-srgb",
+     "text": "#CBDDF0"
+    }
+   },
+   {
+    "id": "ice",
+    "name": "Ice",
+    "color": {
+     "space": "srgb",
+     "components": [
+      0.9176470588235294,
+      0.9450980392156862,
+      0.9725490196078431
+     ]
+    },
+    "source": {
+     "kind": "author",
+     "encoding": "hex-srgb",
+     "text": "#EAF1F8"
+    }
+   },
+   {
+    "id": "paper",
+    "name": "Paper",
+    "color": {
+     "space": "srgb",
+     "components": [
+      0.9803921568627451,
+      0.9803921568627451,
+      0.9607843137254902
+     ]
+    },
+    "source": {
+     "kind": "author",
+     "encoding": "hex-srgb",
+     "text": "#FAFAF5"
+    }
+   },
+   {
+    "id": "ink",
+    "name": "Ink",
+    "color": {
+     "space": "srgb",
+     "components": [
+      0.09019607843137255,
+      0.12156862745098039,
+      0.14901960784313725
+     ]
+    },
+    "source": {
+     "kind": "author",
+     "encoding": "hex-srgb",
+     "text": "#171F26"
+    }
+   },
+   {
+    "id": "sage",
+    "name": "Sage",
+    "color": {
+     "space": "srgb",
+     "components": [
+      0.6392156862745098,
+      0.6980392156862745,
+      0.6039215686274509
+     ]
+    },
+    "source": {
+     "kind": "author",
+     "encoding": "hex-srgb",
+     "text": "#A3B29A"
+    }
+   },
+   {
+    "id": "forest",
+    "name": "Forest",
+    "color": {
+     "space": "srgb",
+     "components": [
+      0.18823529411764706,
+      0.27450980392156865,
+      0.16862745098039217
+     ]
+    },
+    "source": {
+     "kind": "author",
+     "encoding": "hex-srgb",
+     "text": "#30462B"
+    }
+   },
+   {
+    "id": "sand",
+    "name": "Sand",
+    "color": {
+     "space": "srgb",
+     "components": [
+      0.8470588235294118,
+      0.7764705882352941,
+      0.6666666666666666
+     ]
+    },
+    "source": {
+     "kind": "author",
+     "encoding": "hex-srgb",
+     "text": "#D8C6AA"
+    }
+   },
+   {
+    "id": "terra",
+    "name": "Terracotta",
+    "color": {
+     "space": "srgb",
+     "components": [
+      0.7568627450980392,
+      0.4823529411764706,
+      0.3764705882352941
+     ]
+    },
+    "source": {
+     "kind": "author",
+     "encoding": "hex-srgb",
+     "text": "#C17B60"
+    }
+   },
+   {
+    "id": "clay",
+    "name": "Clay",
+    "color": {
+     "space": "srgb",
+     "components": [
+      0.6588235294117647,
+      0.27058823529411763,
+      0.25098039215686274
+     ]
+    },
+    "source": {
+     "kind": "author",
+     "encoding": "hex-srgb",
+     "text": "#A84540"
+    }
+   },
+   {
+    "id": "rose",
+    "name": "Rose",
+    "color": {
+     "space": "srgb",
+     "components": [
+      0.9176470588235294,
+      0.788235294117647,
+      0.7764705882352941
+     ]
+    },
+    "source": {
+     "kind": "author",
+     "encoding": "hex-srgb",
+     "text": "#EAC9C6"
+    }
+   },
+   {
+    "id": "gold",
+    "name": "Golden",
+    "color": {
+     "space": "srgb",
+     "components": [
+      0.8509803921568627,
+      0.6745098039215687,
+      0.32941176470588235
+     ]
+    },
+    "source": {
+     "kind": "author",
+     "encoding": "hex-srgb",
+     "text": "#D9AC54"
+    }
+   },
+   {
+    "id": "violet",
+    "name": "Violet",
+    "color": {
+     "space": "srgb",
+     "components": [
+      0.5058823529411764,
+      0.44313725490196076,
+      0.6784313725490196
+     ]
+    },
+    "source": {
+     "kind": "author",
+     "encoding": "hex-srgb",
+     "text": "#8171AD"
+    }
+   },
+   {
+    "id": "teal",
+    "name": "Teal",
+    "color": {
+     "space": "srgb",
+     "components": [
+      0.21568627450980393,
+      0.615686274509804,
+      0.6
+     ]
+    },
+    "source": {
+     "kind": "author",
+     "encoding": "hex-srgb",
+     "text": "#379D99"
+    }
+   },
+   {
+    "id": "gray",
+    "name": "Gray",
+    "color": {
+     "space": "srgb",
+     "components": [
+      0.5215686274509804,
+      0.5490196078431373,
+      0.5686274509803921
+     ]
+    },
+    "source": {
+     "kind": "author",
+     "encoding": "hex-srgb",
+     "text": "#858C91"
+    }
+   },
+   {
+    "id": "white",
+    "name": "White",
+    "color": {
+     "space": "srgb",
+     "components": [
+      1,
+      1,
+      1
+     ]
+    },
+    "source": {
+     "kind": "author",
+     "encoding": "hex-srgb",
+     "text": "#FFFFFF"
+    }
+   },
+   {
+    "id": "black",
+    "name": "Black",
+    "color": {
+     "space": "srgb",
+     "components": [
+      0,
+      0,
+      0
+     ]
+    },
+    "source": {
+     "kind": "author",
+     "encoding": "hex-srgb",
+     "text": "#000000"
+    }
+   },
+   {
+    "id": "ocean-alt",
+    "name": "Editorial Accent",
+    "color": {
+     "space": "srgb",
+     "components": [
+      0.12156862745098039,
+      0.3215686274509804,
+      0.5294117647058824
+     ]
+    },
+    "source": {
+     "kind": "author",
+     "encoding": "hex-srgb",
+     "text": "#1F5287"
+    }
+   },
+   {
+    "id": "studio-ink",
+    "name": "Studio Special Ink",
+    "catalogRef": {
+     "namespace": "example.studio-ink",
+     "edition": "1",
+     "entryID": "SP-01",
+     "conditions": "author-defined sample identifier"
+    },
+    "resolution": "unavailable",
+    "source": {
+     "kind": "author",
+     "note": "Fictional catalog designation; no approved preview value."
+    }
+   }
+  ],
+  "roleSchemas": [
+   {
+    "id": "basic",
+    "version": 1,
+    "authority": "fictional author-defined schema",
+    "roles": [
+     {
+      "id": "primary",
+      "label": "Primary",
+      "group": "Brand",
+      "required": true
+     },
+     {
+      "id": "surface",
+      "label": "Surface",
+      "group": "Surface",
+      "required": true
+     },
+     {
+      "id": "onSurface",
+      "label": "On Surface",
+      "group": "Surface",
+      "required": true
+     }
+    ],
+    "pairs": [
+     {
+      "foreground": "onSurface",
+      "background": "surface"
+     }
+    ]
+   },
+   {
+    "id": "brand",
+    "version": 1,
+    "authority": "fictional author-defined schema",
+    "roles": [
+     {
+      "id": "primary",
+      "label": "Primary",
+      "group": "Brand",
+      "required": true
+     },
+     {
+      "id": "onPrimary",
+      "label": "On Primary",
+      "group": "Brand",
+      "required": true
+     },
+     {
+      "id": "primaryContainer",
+      "label": "Primary Container",
+      "group": "Brand",
+      "required": true
+     },
+     {
+      "id": "onPrimaryContainer",
+      "label": "On Primary Container",
+      "group": "Brand",
+      "required": true
+     },
+     {
+      "id": "secondary",
+      "label": "Secondary",
+      "group": "Brand",
+      "required": true
+     },
+     {
+      "id": "surface",
+      "label": "Surface",
+      "group": "Surface",
+      "required": true
+     },
+     {
+      "id": "onSurface",
+      "label": "On Surface",
+      "group": "Surface",
+      "required": true
+     },
+     {
+      "id": "outline",
+      "label": "Outline",
+      "group": "Surface",
+      "required": true
+     },
+     {
+      "id": "error",
+      "label": "Error",
+      "group": "Status",
+      "required": true
+     },
+     {
+      "id": "onError",
+      "label": "On Error",
+      "group": "Status",
+      "required": true
+     },
+     {
+      "id": "accent",
+      "label": "Accent",
+      "group": "Brand",
+      "required": false
+     }
+    ],
+    "pairs": [
+     {
+      "foreground": "onPrimary",
+      "background": "primary"
+     },
+     {
+      "foreground": "onPrimaryContainer",
+      "background": "primaryContainer"
+     },
+     {
+      "foreground": "onSurface",
+      "background": "surface"
+     },
+     {
+      "foreground": "onError",
+      "background": "error"
+     }
+    ]
+   }
+  ],
+  "roleModes": [
+   {
+    "id": "basic-light",
+    "schemaID": "basic",
+    "schemaVersion": 1,
+    "bindings": {
+     "primary": {
+      "swatch": "ocean"
+     },
+     "surface": {
+      "swatch": "paper"
+     },
+     "onSurface": {
+      "swatch": "ink"
+     }
+    }
+   },
+   {
+    "id": "basic-dark",
+    "schemaID": "basic",
+    "schemaVersion": 1,
+    "bindings": {
+     "primary": {
+      "swatch": "sky"
+     },
+     "surface": {
+      "swatch": "ink"
+     },
+     "onSurface": {
+      "swatch": "paper"
+     }
+    }
+   },
+   {
+    "id": "brand-light",
+    "schemaID": "brand",
+    "schemaVersion": 1,
+    "bindings": {
+     "primary": {
+      "swatch": "ocean"
+     },
+     "onPrimary": {
+      "swatch": "white"
+     },
+     "primaryContainer": {
+      "swatch": "mist"
+     },
+     "onPrimaryContainer": {
+      "swatch": "deep"
+     },
+     "secondary": {
+      "swatch": "forest"
+     },
+     "surface": {
+      "swatch": "paper"
+     },
+     "onSurface": {
+      "swatch": "ink"
+     },
+     "outline": {
+      "swatch": "gray"
+     },
+     "error": {
+      "swatch": "clay"
+     },
+     "onError": {
+      "swatch": "white"
+     },
+     "accent": {
+      "aliasRole": "secondary"
+     }
+    }
+   },
+   {
+    "id": "brand-dark",
+    "schemaID": "brand",
+    "schemaVersion": 1,
+    "bindings": {
+     "primary": {
+      "swatch": "sky"
+     },
+     "onPrimary": {
+      "swatch": "deep"
+     },
+     "primaryContainer": {
+      "swatch": "deep"
+     },
+     "onPrimaryContainer": {
+      "swatch": "ice"
+     },
+     "secondary": {
+      "swatch": "sage"
+     },
+     "surface": {
+      "swatch": "ink"
+     },
+     "onSurface": {
+      "swatch": "paper"
+     },
+     "outline": {
+      "swatch": "gray"
+     },
+     "error": {
+      "swatch": "rose"
+     },
+     "onError": {
+      "swatch": "clay"
+     },
+     "accent": {
+      "swatch": "gold"
+     }
+    }
+   },
+   {
+    "id": "brand-editorial",
+    "schemaID": "brand",
+    "schemaVersion": 1,
+    "bindings": {
+     "primary": {
+      "swatch": "deep"
+     },
+     "onPrimary": {
+      "swatch": "paper"
+     },
+     "primaryContainer": {
+      "swatch": "sand"
+     },
+     "onPrimaryContainer": {
+      "swatch": "ink"
+     },
+     "secondary": {
+      "swatch": "terra"
+     },
+     "surface": {
+      "swatch": "paper"
+     },
+     "onSurface": {
+      "swatch": "deep"
+     },
+     "outline": {
+      "swatch": "gray"
+     },
+     "error": {
+      "swatch": "clay"
+     },
+     "onError": {
+      "swatch": "white"
+     }
+    }
+   },
+   {
+    "id": "brand-incomplete",
+    "schemaID": "brand",
+    "schemaVersion": 1,
+    "bindings": {
+     "primary": {
+      "swatch": "ocean"
+     },
+     "onPrimary": {
+      "swatch": "white"
+     },
+     "surface": {
+      "swatch": "paper"
+     },
+     "onSurface": {
+      "swatch": "ink"
+     },
+     "secondary": {
+      "swatch": "forest"
+     }
+    }
+   }
+  ]
+ },
+ "request": {
+  "schemaVersion": 1,
+  "profile": "color-theme-matrix",
+  "input": {
+   "kind": "themeMatrix",
+   "schemaID": "brand",
+   "modeIDs": [
+    "brand-light",
+    "brand-dark",
+    "brand-editorial"
+   ]
+  },
+  "frame": {
+   "width": 960,
+   "height": 750,
+   "unit": "pt",
+   "padding": 24
+  },
+  "parameters": {
+   "missingPolicy": "strict",
+   "labelFields": [
+    "role",
+    "name",
+    "hex"
+   ]
+  }
+ }
+}

@@ -65,7 +65,7 @@ extension ColorRequest {
         case "roleBoard":
             let o = try r.object(allowed: ["kind", "schemaID", "modeID"])
             return .roleBoard(schemaID: try o.required("schemaID").identifier(), modeID: try o.required("modeID").identifier())
-        case "colorProportion", "gradient", "grid", "toneScale", "hueWheel", "hueSpectrum", "imagePalette", "contrastMatrix":
+        case "colorProportion", "gradient", "grid", "toneScale", "hueWheel", "hueSpectrum", "imagePalette", "contrastMatrix", "visionPreview":
             return try decodePathInput(r, kind: kind)
         default:
             let o = try r.object(allowed: ["kind", "schemaID", "modeIDs"])
@@ -124,7 +124,7 @@ extension ColorRequest {
             return .roleBoard(missingPolicy: try o.optional("missingPolicy")?.enumeration(MissingPolicy.self) ?? .strict,
                               groupOrder: order, showPairs: try o.optional("showPairs")?.bool() ?? false,
                               labels: try labels(o.optional("labelFields"), allowed: swatchLabels.union([.role]), default: [.role, .name, .hex]))
-        case .proportionStrip, .gradientBar, .gradientSamples, .grid, .toneScale, .hueWheel, .hueSpectrum, .imagePalette, .contrastMatrix:
+        case .proportionStrip, .gradientBar, .gradientSamples, .grid, .toneScale, .hueWheel, .hueSpectrum, .imagePalette, .contrastMatrix, .visionPreview:
             return try decodePathParameters(r, profile: profile)
         case .themeMatrix:
             let o = try r.object(allowed: ["missingPolicy", "labelFields"])

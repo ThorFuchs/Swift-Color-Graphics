@@ -1,4 +1,4 @@
-name: CG01–CG04 native engine
+name: CG01–CG05 native engine
 on:
   push:
     branches: [main]
@@ -22,7 +22,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: swift --version
-      - name: Tests, including the 47 golden SVGs
+      - name: Tests, including the 50 golden SVGs
         run: swift test
       - name: Render every admitted specimen
         run: swift run color-graphics-render --catalog Examples/Catalog/R1/specimens.json --out /tmp/cg02
@@ -41,4 +41,6 @@ jobs:
       - run: swift --version
       - run: swift test
       - name: iOS Simulator build
-        run: xcodebuild build -scheme ColorGraphicsSVG -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO
+        run: |
+          xcodebuild build -scheme ColorGraphicsSVG -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO
+          xcodebuild build -scheme ColorGraphicsDiagrams -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO

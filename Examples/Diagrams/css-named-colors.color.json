@@ -1,0 +1,140 @@
+{
+ "context": {
+  "swatches": [
+   {
+    "id": "css-rebeccapurple",
+    "catalogRef": {
+     "namespace": "css-named-color",
+     "edition": "css-color-4",
+     "entryID": "rebeccapurple"
+    },
+    "resolution": "unavailable",
+    "name": "Rebecca Purple"
+   },
+   {
+    "id": "css-steelblue",
+    "catalogRef": {
+     "namespace": "css-named-color",
+     "edition": "css-color-4",
+     "entryID": "steelblue"
+    },
+    "resolution": "unavailable",
+    "name": "Steel Blue"
+   },
+   {
+    "id": "css-teal",
+    "catalogRef": {
+     "namespace": "css-named-color",
+     "edition": "css-color-4",
+     "entryID": "teal"
+    },
+    "resolution": "unavailable",
+    "name": "Teal"
+   },
+   {
+    "id": "css-gray",
+    "catalogRef": {
+     "namespace": "css-named-color",
+     "edition": "css-color-4",
+     "entryID": "gray"
+    },
+    "resolution": "unavailable",
+    "name": "Gray"
+   },
+   {
+    "id": "css-grey",
+    "catalogRef": {
+     "namespace": "css-named-color",
+     "edition": "css-color-4",
+     "entryID": "grey"
+    },
+    "resolution": "unavailable",
+    "name": "Grey"
+   },
+   {
+    "id": "css-tomato",
+    "catalogRef": {
+     "namespace": "css-named-color",
+     "edition": "css-color-4",
+     "entryID": "tomato"
+    },
+    "resolution": "unavailable",
+    "name": "Tomato"
+   },
+   {
+    "id": "css-gold",
+    "catalogRef": {
+     "namespace": "css-named-color",
+     "edition": "css-color-4",
+     "entryID": "gold"
+    },
+    "resolution": "unavailable",
+    "name": "Gold"
+   },
+   {
+    "id": "css-ivory",
+    "catalogRef": {
+     "namespace": "css-named-color",
+     "edition": "css-color-4",
+     "entryID": "ivory"
+    },
+    "resolution": "unavailable",
+    "name": "Ivory"
+   },
+   {
+    "id": "css-midnightblue",
+    "catalogRef": {
+     "namespace": "css-named-color",
+     "edition": "css-color-4",
+     "entryID": "midnightblue"
+    },
+    "resolution": "unavailable",
+    "name": "Midnight Blue"
+   },
+   {
+    "id": "css-navy-level3",
+    "catalogRef": {
+     "namespace": "css-named-color",
+     "edition": "css-color-3",
+     "entryID": "navy"
+    },
+    "resolution": "unavailable",
+    "name": "Navy (CSS 3 edition)"
+   }
+  ]
+ },
+ "bind": [
+  "css-named-color"
+ ],
+ "request": {
+  "schemaVersion": 1,
+  "profile": "color-palette",
+  "input": {
+   "kind": "palette",
+   "swatches": [
+    "css-midnightblue",
+    "css-steelblue",
+    "css-teal",
+    "css-gold",
+    "css-tomato",
+    "css-rebeccapurple",
+    "css-gray",
+    "css-ivory"
+   ]
+  },
+  "frame": {
+   "width": 760,
+   "height": 380,
+   "unit": "pt",
+   "padding": 24
+  },
+  "parameters": {
+   "layout": "grid",
+   "labelFields": [
+    "name",
+    "hex",
+    "entryID"
+   ]
+  }
+ }
+}

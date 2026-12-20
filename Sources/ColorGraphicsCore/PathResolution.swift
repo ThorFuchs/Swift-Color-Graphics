@@ -77,6 +77,48 @@ extension ColorResolver {
             }
             return .imagePalette(image: image, result: result, layout: layout, aspect: aspect, labels: labels, showPopulation: showPopulation)
 
+        case (.visionPreview(let v), .visionPreview(let layout, let labels, let showMode)):
+            guard !v.swatches.isEmpty, v.swatches.count <= 16 else { throw ColorGraphicsError(.limitExceeded, at: "/input/swatches", "1 to 16 swatches") }
+            guard !v.modes.isEmpty else { throw ColorGraphicsError(.invalidValue, at: "/input/modes", "at least one mode") }
+            for (i, m) in v.modes.enumerated() where v.modes[..<i].contains(m) {
+                throw ColorGraphicsError(.duplicateID, at: "/input/modes/\(i)", "mode \(m.label) \(m.severityText ?? "") is listed twice")
+            }
+            for (i, id) in v.swatches.enumerated() where v.swatches[..<i].contains(id) {
+                throw ColorGraphicsError(.duplicateID, at: "/input/swatches/\(i)", "\"\(id)\" is listed twice")
+            }
+            let swatches = try swatches(v.swatches, in: context, at: "/input/swatches", notes: &notes)
+            var cells: [[VisionCell]] = []
+            var clipped: [String] = []
+            var unsimulated: [String] = []
+            for mode in v.modes {
+                var row: [VisionCell] = []
+                for s in swatches {
+                    guard case .color(let value) = s.appearance else {
+                        row.append(VisionCell(swatch: s, mode: mode, value: nil, excursion: 0))
+                        if !unsimulated.contains(s.swatch.id) { unsimulated.append(s.swatch.id) }
+                        continue
+                    }
+                    switch mode {
+                    case .original:
+                        row.append(VisionCell(swatch: s, mode: mode, value: value, excursion: 0))
+                    case .simulated(let d, let severity):
+                        let r = try MachadoModel.simulate(value, d, severity: severity)
+                        if r.excursion > 1e-9 { clipped.append("\(s.swatch.id) \(d.rawValue) \(formatNumber(severity, digits: 1)) by \(formatNumber(r.excursion, digits: 4))") }
+                        row.append(VisionCell(swatch: s, mode: mode, value: r.value, excursion: r.excursion))
+                    }
+                }
+                cells.append(row)
+            }
+            if !clipped.isEmpty {
+                notes.append(ColorDiagnostic(.note, .outOfGamut, at: "/input/modes",
+                                             "simulated values clipped to the sRGB cube in linear light: " + clipped.joined(separator: "; ")))
+            }
+            if !unsimulated.isEmpty {
+                notes.append(ColorDiagnostic(.note, .unavailablePreview, at: "/input/swatches",
+                                             "not simulated (no literal colour): " + unsimulated.joined(separator: ", ")))
+            }
+            return .visionPreview(cells: cells, layout: layout, labels: labels, showMode: showMode)
+
         case (.contrastMatrix(let m), .contrastMatrix(let layout, let labels, let showCriterion)):
             guard !m.foregrounds.isEmpty, !m.backgrounds.isEmpty else {
                 throw ColorGraphicsError(.invalidValue, at: "/input", "at least one foreground and one background")
