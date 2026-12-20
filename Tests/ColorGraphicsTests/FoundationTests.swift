@@ -163,7 +163,7 @@ func expectError(_ code: ColorDiagnostic.Code, _ body: () throws -> Void) {
             _ = try request(#"{"schemaVersion": 2, "profile": "color-swatch", "input": {"kind": "swatch", "swatch": "o"}, "frame": {"width": 1, "height": 1}}"#)
         }
         expectError(.plannedProfile) {
-            _ = try request(#"{"schemaVersion": 1, "profile": "image-palette", "input": {"kind": "imagePalette"}, "frame": {"width": 100, "height": 100}}"#)
+            _ = try request(#"{"schemaVersion": 1, "profile": "color-vision-preview", "input": {"kind": "visionPreview"}, "frame": {"width": 100, "height": 100}}"#)
         }
         expectError(.unknownProfile) {
             _ = try request(#"{"schemaVersion": 1, "profile": "color-pie", "input": {"kind": "swatch", "swatch": "o"}, "frame": {"width": 100, "height": 100}}"#)

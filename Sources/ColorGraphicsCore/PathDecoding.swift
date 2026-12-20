@@ -90,6 +90,58 @@ extension ColorRequest {
             }
             return .hueWheel(HueWheelInput(swatches: try identifiers(o.required("swatches")), relations: relations))
 
+        case "imagePalette":
+            let o = try r.object(allowed: ["kind", "imageID", "extraction"])
+            let xr = try o.required("extraction")
+            let x = try xr.object(allowed: ["algorithm", "algorithmVersion", "maxColors", "workingSpace", "region", "alphaPolicy", "sampling", "ranking"])
+            let version = try x.required("algorithmVersion").string()
+            guard version == PaletteExtraction.admittedVersion else {
+                throw ColorGraphicsError(.invalidValue, at: "\(xr.path)/algorithmVersion", "algorithm version \(version) is not admitted (\(PaletteExtraction.admittedVersion))")
+            }
+            guard try x.required("workingSpace").string() == "srgb" else {
+                throw ColorGraphicsError(.invalidValue, at: "\(xr.path)/workingSpace", "only srgb is admitted")
+            }
+            if let ranking = x.optional("ranking"), try ranking.string() != "population" {
+                throw ranking.fail(.invalidValue, "only population ranking is admitted; a theme score is not a population")
+            }
+            if let sampling = x.optional("sampling") {
+                let so = try sampling.object(allowed: ["kind"])
+                guard try so.required("kind").string() == "allPixels" else {
+                    throw ColorGraphicsError(.invalidValue, at: "\(sampling.path)/kind", "only allPixels sampling is admitted")
+                }
+            }
+            return .imagePalette(ImagePaletteInput(imageID: try o.required("imageID").identifier(), extraction: PaletteExtraction(
+                algorithm: try x.required("algorithm").enumeration(PaletteAlgorithm.self), maxColors: try x.required("maxColors").integer(),
+                region: try region(x.required("region")), minimumAlpha: try alphaPolicy(x.required("alphaPolicy")))))
+
+        case "contrastMatrix":
+            let o = try r.object(allowed: ["kind", "foregrounds", "backgrounds", "metric", "criterion"])
+            let m = try o.required("metric")
+            let mo = try m.object(allowed: ["id", "version", "workingSpace", "compositing"])
+            guard try mo.required("id").string() == ContrastMetric.id, try mo.required("version").string() == ContrastMetric.version,
+                  try mo.required("workingSpace").string() == "srgb" else {
+                throw m.fail(.invalidValue, "only \(ContrastMetric.id) \(ContrastMetric.version) on srgb is admitted")
+            }
+            let co = try mo.required("compositing").object(allowed: ["kind"])
+            guard try co.required("kind").string() == "opaqueOnly" else {
+                throw ColorGraphicsError(.invalidValue, at: "\(m.path)/compositing/kind", "only opaque colours are admitted; no ratio of uncomposited swatches")
+            }
+            let c = try o.required("criterion")
+            guard case .object(let cf) = c.value, case .string(let ck)? = cf["kind"] else { throw c.fail(.missingField, "criterion needs a \"kind\"") }
+            var criterion: ContrastCriterion?
+            switch ck {
+            case "none":
+                _ = try c.object(allowed: ["kind"])
+            case "wcag22-text":
+                let ko = try c.object(allowed: ["kind", "level", "textSizeClass"])
+                criterion = ContrastCriterion(level: try ko.required("level").enumeration(ContrastCriterion.Level.self),
+                                              textSize: try ko.required("textSizeClass").enumeration(ContrastCriterion.TextSize.self))
+            default:
+                throw ColorGraphicsError(.invalidValue, at: "\(c.path)/kind", "criterion is none or wcag22-text")
+            }
+            return .contrastMatrix(ContrastMatrixInput(foregrounds: try identifiers(o.required("foregrounds")),
+                                                       backgrounds: try identifiers(o.required("backgrounds")), criterion: criterion))
+
         default:
             let o = try r.object(allowed: ["kind", "model", "startHue", "spanDegrees", "saturation", "lightness", "sampling"])
             try model(o.required("model"))
@@ -130,29 +182,43 @@ extension ColorRequest {
             return .authorTarget(label: try o.required("label").string())
         case "imagePopulation":
             let o = try r.object(allowed: ["kind", "imageID", "algorithm", "algorithmVersion", "region", "alphaPolicy", "sampling", "workingSpace"])
-            let region = try o.required("region")
-            let ro = try region.object(allowed: ["kind", "x", "y", "width", "height"])
-            var regionText = try ro.required("kind").string()
-            if regionText == "rect" {
-                regionText = try [ro.required("x"), ro.required("y"), ro.required("width"), ro.required("height")]
-                    .map { r throws(ColorGraphicsError) in String(try r.integer()) }.joined(separator: ",")
-            } else if regionText != "fullImage" {
-                throw region.fail(.invalidValue, "region is fullImage or rect")
-            }
-            let ao = try o.required("alphaPolicy").object(allowed: ["kind", "minimumAlpha"])
-            guard try ao.required("kind").string() == "excludeTransparent" else {
-                throw ColorGraphicsError(.invalidValue, at: "\(r.path)/alphaPolicy/kind", "only excludeTransparent is admitted")
-            }
-            let alpha = try ao.required("minimumAlpha").integer()
-            guard (0...255).contains(alpha) else { throw ColorGraphicsError(.invalidValue, at: "\(r.path)/alphaPolicy/minimumAlpha", "0…255") }
+            let pixelRegion = try region(o.required("region"))
+            let alpha = try alphaPolicy(o.required("alphaPolicy"))
             let so = try o.required("sampling").object(allowed: ["kind"])
             return .imagePopulation(ImagePopulation(imageID: try o.required("imageID").identifier(), algorithm: try o.required("algorithm").identifier(),
-                                                    algorithmVersion: try o.required("algorithmVersion").identifier(), region: regionText,
+                                                    algorithmVersion: try o.required("algorithmVersion").identifier(),
+                                                    region: pixelRegion?.text ?? "fullImage", pixelRegion: pixelRegion,
                                                     minimumAlpha: alpha, sampling: try so.required("kind").identifier(),
                                                     workingSpace: try o.required("workingSpace").identifier()))
         default:
             throw ColorGraphicsError(.invalidValue, at: "\(r.path)/kind", "basis is authorTarget or imagePopulation")
         }
+    }
+
+    /// `fullImage` (nil) or `pixelRect` with integer x, y, width, height.
+    static func region(_ r: JSONReader) throws(ColorGraphicsError) -> PixelRegion? {
+        let o = try r.object(allowed: ["kind", "x", "y", "width", "height"])
+        switch try o.required("kind").string() {
+        case "fullImage":
+            if o.has("x") || o.has("width") { throw r.fail(.invalidValue, "fullImage takes no rectangle") }
+            return nil
+        case "pixelRect":
+            return PixelRegion(x: try o.required("x").integer(), y: try o.required("y").integer(),
+                               width: try o.required("width").integer(), height: try o.required("height").integer())
+        default:
+            throw ColorGraphicsError(.invalidValue, at: "\(r.path)/kind", "region is fullImage or pixelRect")
+        }
+    }
+
+    static func alphaPolicy(_ r: JSONReader) throws(ColorGraphicsError) -> Int {
+        let o = try r.object(allowed: ["kind", "minimumAlpha"])
+        guard try o.required("kind").string() == "excludeTransparent" else {
+            throw ColorGraphicsError(.invalidValue, at: "\(r.path)/kind", "only excludeTransparent is admitted")
+        }
+        let alpha = try o.required("minimumAlpha")
+        let v = try alpha.integer()
+        guard (0...255).contains(v) else { throw alpha.fail(.invalidValue, "minimumAlpha is 0…255") }
+        return v
     }
 
     static func decodePathParameters(_ r: JSONReader, profile: ColorProfile) throws(ColorGraphicsError) -> ColorParameters {
@@ -207,6 +273,18 @@ extension ColorRequest {
                              neutral: try o.optional("neutralPolicy")?.enumeration(NeutralPolicy.self) ?? .separateList,
                              hueGuide: try o.optional("hueGuide")?.bool() ?? false,
                              labels: try labels(o.optional("labelFields"), allowed: swatchLabels.union([.hue]), default: [.name]))
+        case .imagePalette:
+            let o = try r.object(allowed: ["layout", "aspectPolicy", "labelFields", "showPopulation"])
+            return .imagePalette(layout: try o.optional("layout")?.enumeration(ImagePaletteLayout.self) ?? .imageAbove,
+                                 aspect: try o.optional("aspectPolicy")?.enumeration(AspectPolicy.self) ?? .fit,
+                                 labels: try labels(o.optional("labelFields"), allowed: [.hex, .rgb, .population, .share, .rank], default: [.hex, .population]),
+                                 showPopulation: try o.optional("showPopulation")?.bool() ?? true)
+        case .contrastMatrix:
+            let o = try r.object(allowed: ["layout", "labelFields", "showCriterion"])
+            return .contrastMatrix(layout: try o.optional("layout")?.enumeration(ContrastLayout.self) ?? .matrix,
+                                   labels: try labels(o.optional("labelFields"), allowed: [.foreground, .background, .ratio, .criterion],
+                                                      default: [.foreground, .background, .ratio]),
+                                   showCriterion: try o.optional("showCriterion")?.bool() ?? false)
         default:
             let o = try r.object(allowed: ["layout", "labelFields", "showGuide"])
             return .hueSpectrum(layout: try o.optional("layout")?.enumeration(SpectrumLayout.self) ?? .swatchStrip,

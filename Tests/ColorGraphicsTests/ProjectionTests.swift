@@ -51,7 +51,7 @@ func meta(_ g: SceneGroup, _ key: String) -> String? { g.metadata.first { $0.key
             let tiers = Self.admitted.filter { Self.profileName($0) == profile.rawValue }.map(\.tier)
             #expect(tiers.sorted() == ["advanced", "showcase", "simple"], "\(profile)")
         }
-        #expect(Self.admitted.count == 36)
+        #expect(Self.admitted.count == 42)
     }
 
     @Test func laterWavesAreReportedAsPlanned() {

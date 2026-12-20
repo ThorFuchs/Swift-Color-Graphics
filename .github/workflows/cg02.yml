@@ -1,4 +1,4 @@
-name: CG01–CG03 native engine
+name: CG01–CG03C native engine
 on:
   push:
     branches: [main]
@@ -20,7 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: swift --version
-      - name: Tests, including the 36 golden SVGs
+      - name: Tests, including the 42 golden SVGs
         run: swift test
       - name: Render every admitted specimen
         run: swift run color-graphics-render --catalog Examples/Catalog/R1/specimens.json --out /tmp/cg02

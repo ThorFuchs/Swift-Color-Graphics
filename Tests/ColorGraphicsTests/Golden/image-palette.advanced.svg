@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="460" viewBox="0 0 800 460" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg03c.1" data-profile="image-palette" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
+<title id="cg-title">Image palette of transparent-blocks (histogramRGB8): #FAFAF5 6, #1F5287 4, not shown 8 of 18</title>
+<desc id="cg-desc">Image transparent-blocks, 6×4 px, region full image: 18 eligible, 6 excluded&#10;#1 #FAFAF5: 6 px of 18 eligible (33.3 %)&#10;#2 #1F5287: 4 px of 18 eligible (22.2 %)&#10;Not shown: 8 of 18 eligible (44.4 %)</desc>
+<defs>
+<pattern id="cg-unavailable" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#F3F4F6"/><line x1="0" y1="0" x2="0" y2="8" stroke="#AEB6BF" stroke-width="3"/></pattern>
+</defs>
+<text x="24" y="36.35" font-size="13" font-weight="bold" fill="#1F2328">Image palette: transparent-blocks</text>
+<text x="24" y="51.45" font-size="11" fill="#59636E">histogramRGB8 candidate-1 · region full image · alpha ≥ 255 · all pixels · srgb</text>
+<text x="24" y="65.45" font-size="11" fill="#59636E">18 eligible · 6 excluded · 10 shown · 8 not shown · counts are exact pixel frequency</text>
+<g id="cg-image-transparent-blocks" data-image-id="transparent-blocks" data-width="6" data-height="4" data-region="x 0, y 0, 6×4" data-aspect="fit" data-source="Original synthetic pixel fixture; no external image">
+  <title>Source image transparent-blocks, 6×4 px</title>
+  <rect x="24" y="145" width="105" height="53" fill="url(#cg-unavailable)" data-unavailable="true"/>
+  <rect x="129" y="145" width="105" height="53" fill="#1F5287"/>
+  <rect x="234" y="145" width="105" height="53" fill="#FAFAF5"/>
+  <rect x="24" y="198" width="105" height="52" fill="url(#cg-unavailable)" data-unavailable="true"/>
+  <rect x="129" y="198" width="105" height="52" fill="#1F5287"/>
+  <rect x="234" y="198" width="105" height="52" fill="#FAFAF5"/>
+  <rect x="24" y="250" width="105" height="53" fill="#C17B60"/>
+  <rect x="129" y="250" width="105" height="53" fill="#A3B29A"/>
+  <rect x="234" y="250" width="105" height="53" fill="#FAFAF5"/>
+  <rect x="24" y="303" width="105" height="52" fill="#C17B60"/>
+  <rect x="129" y="303" width="105" height="52" fill="#A3B29A"/>
+  <rect x="234" y="303" width="105" height="52" fill="url(#cg-unavailable)" data-unavailable="true"/>
+  <rect x="24" y="145" width="315" height="210" fill="none" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="24" y="372" font-size="11" fill="#59636E">Shown: full image 6×4 px · hatched: excluded (alpha &lt; 255)</text>
+</g>
+<g id="cg-color-1-FAFAF5" data-rank="1" data-hex="#FAFAF5" data-count="6" data-eligible="18" data-population="exact pixel frequency">
+  <title>#1 #FAFAF5: 6 px of 18 eligible (33.3 %)</title>
+  <rect x="367" y="83" width="140" height="96" rx="6" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="523" y="121.35" font-size="13" font-weight="bold" fill="#1F2328">#FAFAF5</text>
+  <text x="523" y="136.93" font-size="11.5" fill="#59636E">6 px</text>
+  <rect x="523" y="145" width="200" height="6" fill="#EAEEF2"/>
+  <rect x="523" y="145" width="66.67" height="6" fill="#59636E"/>
+</g>
+<g id="cg-color-2-1F5287" data-rank="2" data-hex="#1F5287" data-count="4" data-eligible="18" data-population="exact pixel frequency">
+  <title>#2 #1F5287: 4 px of 18 eligible (22.2 %)</title>
+  <rect x="367" y="191" width="140" height="96" rx="6" fill="#1F5287" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="523" y="229.35" font-size="13" font-weight="bold" fill="#1F2328">#1F5287</text>
+  <text x="523" y="244.93" font-size="11.5" fill="#59636E">4 px</text>
+  <rect x="523" y="253" width="200" height="6" fill="#EAEEF2"/>
+  <rect x="523" y="253" width="44.44" height="6" fill="#59636E"/>
+</g>
+<g id="cg-residual" data-residual="8" data-eligible="18">
+  <title>Not shown: 8 of 18 eligible (44.4 %)</title>
+  <rect x="367" y="299" width="140" height="96" rx="6" fill="url(#cg-unavailable)" data-unavailable="true" stroke="#59636E" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="437" y="351" font-size="10" font-weight="bold" text-anchor="middle" fill="#59636E">NOT SHOWN</text>
+  <text x="523" y="337.35" font-size="13" font-weight="bold" fill="#1F2328">Not shown</text>
+  <text x="523" y="352.93" font-size="11.5" fill="#59636E">8 px</text>
+  <rect x="523" y="361" width="200" height="6" fill="#EAEEF2"/>
+  <rect x="523" y="361" width="88.89" height="6" fill="#59636E"/>
+</g>
+</svg>

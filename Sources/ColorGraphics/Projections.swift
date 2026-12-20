@@ -6,7 +6,7 @@ import ColorKit
 public enum ColorGraphicsEngine {
     /// The version of the scene output. It changes whenever an equal request
     /// can produce a different scene, so it belongs in every cache key.
-    public static let version = "color-graphics-cg03.1"
+    public static let version = "color-graphics-cg03c.1"
 
     /// Resolves and lays out a request.
     public static func scene(for request: ColorRequest, in context: ColorContext) throws(ColorGraphicsError) -> ColorScene {
@@ -56,6 +56,13 @@ public enum ColorGraphicsEngine {
         case .hueSpectrum(let h, let samples, let style, let labels, let guide):
             title = "Hue spectrum (HSL) from \(formatNumber(h.startHue, digits: 1))° over \(formatNumber(h.spanDegrees, digits: 1))°"
             try layout.hueSpectrum(h, samples: samples, layout: style, labels: labels, showGuide: guide)
+        case .imagePalette(let image, let result, let style, let aspect, let labels, let showPopulation):
+            title = "Image palette of \(image.id) (\(result.extraction.algorithm.rawValue)): " + result.colors.map { "\($0.rgb.hex) \($0.count)" }.joined(separator: ", ")
+                + (result.residualCount > 0 ? ", not shown \(result.residualCount)" : "") + " of \(result.eligibleCount)"
+            try layout.imagePalette(image: image, result: result, layout: style, aspect: aspect, labels: labels, showPopulation: showPopulation)
+        case .contrastMatrix(let pairs, let criterion, let style, let labels, let showCriterion):
+            title = "Contrast ratios of \(pairs.count) foregrounds on \(pairs.first?.count ?? 0) backgrounds" + (criterion.map { ", " + $0.summary } ?? "")
+            try layout.contrastMatrix(pairs: pairs, criterion: criterion, layout: style, labels: labels, showCriterion: showCriterion)
         }
         return ColorScene(width: spec.frame.width, height: spec.frame.height, title: title,
                           summary: layout.summary.joined(separator: "\n"), elements: layout.elements,

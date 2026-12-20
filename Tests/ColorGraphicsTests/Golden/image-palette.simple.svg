@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="500" viewBox="0 0 640 500" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg03c.1" data-profile="image-palette" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
+<title id="cg-title">Image palette of four-blocks (histogramRGB8): #1F5287 8, #A3B29A 6, #FAFAF5 6, #C17B60 4 of 24</title>
+<desc id="cg-desc">Image four-blocks, 6×4 px, region full image: 24 eligible, 0 excluded&#10;#1 #1F5287: 8 px of 24 eligible (33.3 %)&#10;#2 #A3B29A: 6 px of 24 eligible (25 %)&#10;#3 #FAFAF5: 6 px of 24 eligible (25 %)&#10;#4 #C17B60: 4 px of 24 eligible (16.7 %)</desc>
+<text x="24" y="36.35" font-size="13" font-weight="bold" fill="#1F2328">Image palette: four-blocks</text>
+<text x="24" y="51.45" font-size="11" fill="#59636E">histogramRGB8 candidate-1 · region full image · alpha ≥ 255 · all pixels · srgb</text>
+<text x="24" y="65.45" font-size="11" fill="#59636E">24 eligible · 0 excluded · 24 shown · 0 not shown · counts are exact pixel frequency</text>
+<g id="cg-image-four-blocks" data-image-id="four-blocks" data-width="6" data-height="4" data-region="x 0, y 0, 6×4" data-aspect="fit" data-source="Original synthetic pixel fixture; no external image">
+  <title>Source image four-blocks, 6×4 px</title>
+  <rect x="24" y="83" width="176" height="44" fill="#1F5287"/>
+  <rect x="200" y="83" width="88" height="44" fill="#FAFAF5"/>
+  <rect x="24" y="127" width="176" height="44" fill="#1F5287"/>
+  <rect x="200" y="127" width="88" height="44" fill="#FAFAF5"/>
+  <rect x="24" y="171" width="88" height="44" fill="#C17B60"/>
+  <rect x="112" y="171" width="132" height="44" fill="#A3B29A"/>
+  <rect x="244" y="171" width="44" height="44" fill="#FAFAF5"/>
+  <rect x="24" y="215" width="88" height="44" fill="#C17B60"/>
+  <rect x="112" y="215" width="132" height="44" fill="#A3B29A"/>
+  <rect x="244" y="215" width="44" height="44" fill="#FAFAF5"/>
+  <rect x="24" y="83" width="264" height="176" fill="none" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="24" y="276" font-size="11" fill="#59636E">Shown: full image 6×4 px</text>
+</g>
+<g id="cg-color-1-1F5287" data-rank="1" data-hex="#1F5287" data-count="8" data-eligible="24" data-population="exact pixel frequency">
+  <title>#1 #1F5287: 8 px of 24 eligible (33.3 %)</title>
+  <rect x="24" y="287" width="139" height="120" rx="6" fill="#1F5287" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <rect x="24" y="413" width="139" height="6" fill="#EAEEF2"/>
+  <rect x="24" y="413" width="46.33" height="6" fill="#59636E"/>
+  <text x="24" y="437.35" font-size="13" font-weight="bold" fill="#1F2328">#1F5287</text>
+  <text x="24" y="452.93" font-size="11.5" fill="#59636E">8 px</text>
+</g>
+<g id="cg-color-2-A3B29A" data-rank="2" data-hex="#A3B29A" data-count="6" data-eligible="24" data-population="exact pixel frequency">
+  <title>#2 #A3B29A: 6 px of 24 eligible (25 %)</title>
+  <rect x="175" y="287" width="139" height="120" rx="6" fill="#A3B29A" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <rect x="175" y="413" width="139" height="6" fill="#EAEEF2"/>
+  <rect x="175" y="413" width="34.75" height="6" fill="#59636E"/>
+  <text x="175" y="437.35" font-size="13" font-weight="bold" fill="#1F2328">#A3B29A</text>
+  <text x="175" y="452.93" font-size="11.5" fill="#59636E">6 px</text>
+</g>
+<g id="cg-color-3-FAFAF5" data-rank="3" data-hex="#FAFAF5" data-count="6" data-eligible="24" data-population="exact pixel frequency">
+  <title>#3 #FAFAF5: 6 px of 24 eligible (25 %)</title>
+  <rect x="326" y="287" width="139" height="120" rx="6" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <rect x="326" y="413" width="139" height="6" fill="#EAEEF2"/>
+  <rect x="326" y="413" width="34.75" height="6" fill="#59636E"/>
+  <text x="326" y="437.35" font-size="13" font-weight="bold" fill="#1F2328">#FAFAF5</text>
+  <text x="326" y="452.93" font-size="11.5" fill="#59636E">6 px</text>
+</g>
+<g id="cg-color-4-C17B60" data-rank="4" data-hex="#C17B60" data-count="4" data-eligible="24" data-population="exact pixel frequency">
+  <title>#4 #C17B60: 4 px of 24 eligible (16.7 %)</title>
+  <rect x="477" y="287" width="139" height="120" rx="6" fill="#C17B60" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <rect x="477" y="413" width="139" height="6" fill="#EAEEF2"/>
+  <rect x="477" y="413" width="23.17" height="6" fill="#59636E"/>
+  <text x="477" y="437.35" font-size="13" font-weight="bold" fill="#1F2328">#C17B60</text>
+  <text x="477" y="452.93" font-size="11.5" fill="#59636E">4 px</text>
+</g>
+</svg>

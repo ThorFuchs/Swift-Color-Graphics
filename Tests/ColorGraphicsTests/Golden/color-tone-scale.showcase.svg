@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="720" viewBox="0 0 480 720" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg03.1" data-profile="color-tone-scale" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="720" viewBox="0 0 480 720" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg03c.1" data-profile="color-tone-scale" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
 <title id="cg-title">Tone scale warm: 10, 30, 50, 70, 90</title>
 <desc id="cg-desc">warm: Author-defined levels&#10;warm 10: Paper (paper) #FAFAF5&#10;warm 30: Sand (sand) #D8C6AA&#10;warm 50: Golden (gold) #D9AC54&#10;warm 70: Terracotta (terra) #C17B60&#10;warm 90: Clay (clay) #A84540</desc>
 <text x="24" y="36.35" font-size="13" font-weight="bold" fill="#1F2328">warm</text>

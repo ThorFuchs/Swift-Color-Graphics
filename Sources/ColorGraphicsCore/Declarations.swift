@@ -141,16 +141,19 @@ public struct ColorContext: Hashable, Sendable {
     public private(set) var swatches: [Swatch]
     public private(set) var roleSchemas: [RoleSchema]
     public private(set) var roleModes: [RoleMode]
+    /// Decoded RGBA8 images the host bound for analysis (CG03B).
+    public private(set) var images: [BoundImage]
 
     /// Validates identity and references. Duplicate IDs, unknown roles,
     /// swatches or schemas are errors.
-    public init(swatches: [Swatch], roleSchemas: [RoleSchema] = [], roleModes: [RoleMode] = []) throws(ColorGraphicsError) {
+    public init(swatches: [Swatch], roleSchemas: [RoleSchema] = [], roleModes: [RoleMode] = [], images: [BoundImage] = []) throws(ColorGraphicsError) {
         guard swatches.count <= ColorGraphicsLimits.maximumSwatches else {
             throw ColorGraphicsError(.limitExceeded, at: "/swatches", "more than \(ColorGraphicsLimits.maximumSwatches) swatches")
         }
         self.swatches = swatches
         self.roleSchemas = roleSchemas
         self.roleModes = roleModes
+        self.images = images
         try validate()
     }
 
@@ -159,6 +162,8 @@ public struct ColorContext: Hashable, Sendable {
     public func schema(_ id: String) -> RoleSchema? { roleSchemas.first { $0.id == id } }
 
     public func mode(_ id: String) -> RoleMode? { roleModes.first { $0.id == id } }
+
+    public func image(_ id: String) -> BoundImage? { images.first { $0.id == id } }
 
     private var swatchIndex: [String: Int] {
         Dictionary(swatches.enumerated().map { ($0.element.id, $0.offset) }, uniquingKeysWith: { a, _ in a })
@@ -187,6 +192,10 @@ public struct ColorContext: Hashable, Sendable {
                     throw ColorGraphicsError(.unknownRole, at: "/roleSchemas/\(i)/pairs/\(j)/\(side)", "pair names undeclared role \"\(role)\"")
                 }
             }
+        }
+        var imageIDs = Set<String>()
+        for (i, image) in images.enumerated() where !imageIDs.insert(image.id).inserted {
+            throw ColorGraphicsError(.duplicateID, at: "/images/\(i)/id", "image \"\(image.id)\" is bound twice")
         }
         var modeIDs = Set<String>()
         for (i, mode) in roleModes.enumerated() {

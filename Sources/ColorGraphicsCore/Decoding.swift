@@ -65,7 +65,7 @@ extension ColorRequest {
         case "roleBoard":
             let o = try r.object(allowed: ["kind", "schemaID", "modeID"])
             return .roleBoard(schemaID: try o.required("schemaID").identifier(), modeID: try o.required("modeID").identifier())
-        case "colorProportion", "gradient", "grid", "toneScale", "hueWheel", "hueSpectrum":
+        case "colorProportion", "gradient", "grid", "toneScale", "hueWheel", "hueSpectrum", "imagePalette", "contrastMatrix":
             return try decodePathInput(r, kind: kind)
         default:
             let o = try r.object(allowed: ["kind", "schemaID", "modeIDs"])
@@ -124,7 +124,7 @@ extension ColorRequest {
             return .roleBoard(missingPolicy: try o.optional("missingPolicy")?.enumeration(MissingPolicy.self) ?? .strict,
                               groupOrder: order, showPairs: try o.optional("showPairs")?.bool() ?? false,
                               labels: try labels(o.optional("labelFields"), allowed: swatchLabels.union([.role]), default: [.role, .name, .hex]))
-        case .proportionStrip, .gradientBar, .gradientSamples, .grid, .toneScale, .hueWheel, .hueSpectrum:
+        case .proportionStrip, .gradientBar, .gradientSamples, .grid, .toneScale, .hueWheel, .hueSpectrum, .imagePalette, .contrastMatrix:
             return try decodePathParameters(r, profile: profile)
         case .themeMatrix:
             let o = try r.object(allowed: ["missingPolicy", "labelFields"])
@@ -138,14 +138,18 @@ extension ColorContext {
     /// Decodes swatches, role schemas and modes from a context document.
     /// Keys in `ignoring` (such as a fixture's specimen list) are skipped.
     public static func decode(_ json: JSONValue, ignoring: Set<String> = []) throws(ColorGraphicsError) -> ColorContext {
-        let o = try JSONReader(json, at: "").object(allowed: Set(["swatches", "roleSchemas", "roleModes"]).union(ignoring))
+        let o = try JSONReader(json, at: "").object(allowed: Set(["swatches", "roleSchemas", "roleModes", "images"]).union(ignoring))
         var swatches: [Swatch] = []
         for s in try o.required("swatches").array(maximum: ColorGraphicsLimits.maximumSwatches) { swatches.append(try decodeSwatch(s)) }
         var schemas: [RoleSchema] = []
         for s in try o.optional("roleSchemas")?.array() ?? [] { schemas.append(try decodeSchema(s)) }
         var modes: [RoleMode] = []
         for m in try o.optional("roleModes")?.array() ?? [] { modes.append(try decodeMode(m)) }
-        return try ColorContext(swatches: swatches, roleSchemas: schemas, roleModes: modes)
+        var images: [BoundImage] = []
+        if !ignoring.contains("images") {
+            for i in try o.optional("images")?.array(maximum: 64) ?? [] { images.append(try BoundImage.decode(i)) }
+        }
+        return try ColorContext(swatches: swatches, roleSchemas: schemas, roleModes: modes, images: images)
     }
 
     static func decodeColor(_ r: JSONReader) throws(ColorGraphicsError) -> Color {
@@ -252,7 +256,7 @@ public struct ColorSpecimenCatalog: Sendable {
 
     public static func decode(_ data: Data) throws(ColorGraphicsError) -> ColorSpecimenCatalog {
         let json = try JSONValue.parse(data)
-        let context = try ColorContext.decode(json, ignoring: ["schemaVersion", "status", "note", "specimens", "images"])
+        let context = try ColorContext.decode(json, ignoring: ["schemaVersion", "status", "note", "specimens"])
         var specimens: [ColorSpecimen] = []
         guard case .object(let root) = json, let list = root["specimens"] else {
             throw ColorGraphicsError(.missingField, at: "/specimens", "missing field \"specimens\"")

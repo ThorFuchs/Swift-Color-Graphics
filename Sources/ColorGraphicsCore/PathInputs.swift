@@ -129,8 +129,10 @@ public struct ImagePopulation: Hashable, Sendable {
     public var imageID: String
     public var algorithm: String
     public var algorithmVersion: String
-    /// `fullImage` or `x,y,width,height`.
+    /// `fullImage` or the rectangle as text.
     public var region: String
+    /// nil for the full image.
+    public var pixelRegion: PixelRegion?
     public var minimumAlpha: Int
     /// Such as `allPixels`.
     public var sampling: String

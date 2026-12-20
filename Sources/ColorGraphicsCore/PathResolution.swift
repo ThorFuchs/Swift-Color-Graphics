@@ -66,6 +66,57 @@ extension ColorResolver {
         case (.hueSpectrum(let h), .hueSpectrum(let layout, let labels, let guide)):
             return try hueSpectrum(h, layout: layout, labels: labels, showGuide: guide)
 
+        case (.imagePalette(let input), .imagePalette(let layout, let aspect, let labels, let showPopulation)):
+            guard let image = context.image(input.imageID) else {
+                throw ColorGraphicsError(.unknownImage, at: "/input/imageID", "image \"\(input.imageID)\" is not bound in the context")
+            }
+            let result = try PaletteExtractor.extract(image, input.extraction)
+            if input.extraction.algorithm == .medianCutRGB8 {
+                notes.append(ColorDiagnostic(.note, .clusterPopulation, at: "/input/extraction/algorithm",
+                                             "median-cut representatives are synthesised means; counts are cluster populations, not pixels of that exact colour"))
+            }
+            return .imagePalette(image: image, result: result, layout: layout, aspect: aspect, labels: labels, showPopulation: showPopulation)
+
+        case (.contrastMatrix(let m), .contrastMatrix(let layout, let labels, let showCriterion)):
+            guard !m.foregrounds.isEmpty, !m.backgrounds.isEmpty else {
+                throw ColorGraphicsError(.invalidValue, at: "/input", "at least one foreground and one background")
+            }
+            guard m.foregrounds.count * m.backgrounds.count <= 64 else {
+                throw ColorGraphicsError(.limitExceeded, at: "/input", "at most 64 pairs")
+            }
+            if layout == .pairCards, m.foregrounds.count * m.backgrounds.count > 12 {
+                throw ColorGraphicsError(.limitExceeded, at: "/parameters/layout", "pairCards shows at most 12 pairs; use matrix")
+            }
+            if showCriterion, m.criterion == nil {
+                throw ColorGraphicsError(.invalidValue, at: "/parameters/showCriterion", "no criterion to show; the input criterion is none")
+            }
+            for (name, ids) in [("foregrounds", m.foregrounds), ("backgrounds", m.backgrounds)] {
+                for (i, id) in ids.enumerated() where ids[..<i].contains(id) {
+                    throw ColorGraphicsError(.duplicateID, at: "/input/\(name)/\(i)", "\"\(id)\" is listed twice")
+                }
+            }
+            let fgs = try swatches(m.foregrounds, in: context, at: "/input/foregrounds", notes: &notes)
+            let bgs = try swatches(m.backgrounds, in: context, at: "/input/backgrounds", notes: &notes)
+            var withoutRatio: [String] = []
+            for s in fgs + bgs {
+                if case .color = s.appearance { continue }
+                if !withoutRatio.contains(s.swatch.id) { withoutRatio.append(s.swatch.id) }
+            }
+            if !withoutRatio.isEmpty {
+                notes.append(ColorDiagnostic(.note, .noContrastRatio, at: "/input",
+                                             "no ratio for \(withoutRatio.joined(separator: ", ")): only literal opaque colours are measured, never previews"))
+            }
+            let pairs = fgs.map { fg in
+                bgs.map { bg -> ContrastPair in
+                    guard case .color(let f) = fg.appearance, case .color(let b) = bg.appearance else {
+                        return ContrastPair(foreground: fg, background: bg, ratio: nil, meetsCriterion: nil)
+                    }
+                    let ratio = ContrastMetric.ratio(f, b)
+                    return ContrastPair(foreground: fg, background: bg, ratio: ratio, meetsCriterion: m.criterion?.isMet(by: ratio))
+                }
+            }
+            return .contrastMatrix(pairs: pairs, criterion: m.criterion, layout: layout, labels: labels, showCriterion: showCriterion)
+
         default:
             throw ColorGraphicsError(.invalidValue, at: "/parameters", "parameters do not belong to \(request.profile.rawValue)")
         }
@@ -157,12 +208,53 @@ extension ColorResolver {
             throw ColorGraphicsError(.invalidValue, at: "/parameters/showResidual",
                                      "hiding a residual of \(formatNumber(p.residual)) would make the shown shares look complete")
         }
-        if case .imagePopulation(let image) = p.basis {
-            notes.append(ColorDiagnostic(.note, .unverifiedPopulation, at: "/input/basis",
-                                         "shares of image \(image.imageID) are drawn as supplied; the extraction (\(image.algorithm) \(image.algorithmVersion)) is not re-run before CG03B"))
+        if case .imagePopulation(let population) = p.basis {
+            try verify(population, p, shares: shares, in: context, notes: &notes)
         }
         return .proportionStrip(basis: p.basis, denominator: p.denominator, shares: shares, residual: p.residual,
                                 orientation: orientation, labels: labels)
+    }
+
+    /// Re-runs an exact histogram basis against the bound image: every
+    /// weight must be the exact frequency of its swatch's RGB8 value, the
+    /// denominator the eligible population and the residual the rest.
+    static func verify(_ population: ImagePopulation, _ p: ProportionInput, shares: [ResolvedShare],
+                       in context: ColorContext, notes: inout [ColorDiagnostic]) throws(ColorGraphicsError) {
+        guard let image = context.image(population.imageID) else {
+            notes.append(ColorDiagnostic(.note, .unverifiedPopulation, at: "/input/basis/imageID",
+                                         "image \(population.imageID) is not bound; shares are drawn as supplied, not re-counted"))
+            return
+        }
+        guard population.algorithm == PaletteAlgorithm.histogramRGB8.rawValue, population.algorithmVersion == PaletteExtraction.admittedVersion,
+              population.sampling == "allPixels", population.workingSpace == "srgb" else {
+            notes.append(ColorDiagnostic(.note, .unverifiedPopulation, at: "/input/basis",
+                                         "only histogramRGB8 \(PaletteExtraction.admittedVersion) over all pixels in srgb is re-counted; shares are drawn as supplied"))
+            return
+        }
+        let h = try PaletteExtractor.histogram(image, region: population.pixelRegion, minimumAlpha: population.minimumAlpha)
+        let counts = Dictionary(uniqueKeysWithValues: h.entries.map { ($0.rgb, $0.count) })
+        let eligible = h.entries.reduce(0) { $0 + $1.count }
+        guard p.denominator == Double(eligible) else {
+            throw ColorGraphicsError(.populationMismatch, at: "/input/denominator",
+                                     "image \(image.id) has \(eligible) eligible pixels in \(h.region.text); the denominator is \(formatNumber(p.denominator))")
+        }
+        for (i, share) in shares.enumerated() {
+            guard case .color(let v) = share.swatch.appearance else {
+                throw ColorGraphicsError(.populationMismatch, at: "/input/entries/\(i)/swatch",
+                                         "\"\(share.swatch.swatch.id)\" has no literal colour to count in the image")
+            }
+            let key = RGB8(v.bytes[0], v.bytes[1], v.bytes[2])
+            let found = counts[key] ?? 0
+            guard Double(found) == share.weight else {
+                throw ColorGraphicsError(.populationMismatch, at: "/input/entries/\(i)/weight",
+                                         "\(key.hex) occurs \(found) times in \(image.id), the weight is \(formatNumber(share.weight))")
+            }
+        }
+        let shown = shares.reduce(0.0) { $0 + $1.weight }
+        guard p.residual == Double(eligible) - shown else {
+            throw ColorGraphicsError(.populationMismatch, at: "/input/residual",
+                                     "the rest of the eligible pixels is \(formatNumber(Double(eligible) - shown)), the residual is \(formatNumber(p.residual))")
+        }
     }
 
     static func hueSpectrum(_ h: HueSpectrumInput, layout: SpectrumLayout, labels: [LabelField], showGuide: Bool) throws(ColorGraphicsError) -> ColorSpec.Content {

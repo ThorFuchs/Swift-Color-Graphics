@@ -55,7 +55,7 @@ public struct ResolvedSwatch: Hashable, Sendable {
             case .preview: return "preview only"
             case .unavailable: return "unavailable"
             }
-        case .role, .position, .index, .share, .count, .hue:
+        case .role, .position, .index, .share, .count, .hue, .population, .rank, .foreground, .background, .ratio, .criterion:
             // Contextual fields: the projection supplies them.
             return ""
         }
@@ -127,6 +127,10 @@ public struct ColorSpec: Hashable, Sendable {
         case hueWheel(entries: [HueEntry], relations: [HueRelation], radial: RadialPolicy, neutral: NeutralPolicy,
                       hueGuide: Bool, labels: [LabelField])
         case hueSpectrum(HueSpectrumInput, samples: [HueSample], layout: SpectrumLayout, labels: [LabelField], showGuide: Bool)
+        case imagePalette(image: BoundImage, result: PaletteExtractionResult, layout: ImagePaletteLayout, aspect: AspectPolicy,
+                          labels: [LabelField], showPopulation: Bool)
+        /// Rows are foregrounds, columns backgrounds.
+        case contrastMatrix(pairs: [[ContrastPair]], criterion: ContrastCriterion?, layout: ContrastLayout, labels: [LabelField], showCriterion: Bool)
     }
 
     public let profile: ColorProfile

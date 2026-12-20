@@ -59,7 +59,7 @@ do {
         }
         print("rendered \(rendered) specimens, \(planned) belong to later waves")
     } else if let contextPath = options["context"], let requestPath = options["request"] {
-        let context = try ColorContext.decode(JSONValue.parse(read(contextPath)), ignoring: ["schemaVersion", "status", "note", "specimens", "images"])
+        let context = try ColorContext.decode(JSONValue.parse(read(contextPath)), ignoring: ["schemaVersion", "status", "note", "specimens"])
         let request = try ColorRequest.decode(read(requestPath))
         let scene = try ColorGraphicsEngine.scene(for: request, in: context)
         report("request", scene.diagnostics)
