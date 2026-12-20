@@ -6,7 +6,7 @@ import ColorKit
 public enum ColorGraphicsEngine {
     /// The version of the scene output. It changes whenever an equal request
     /// can produce a different scene, so it belongs in every cache key.
-    public static let version = "color-graphics-cg02.1"
+    public static let version = "color-graphics-cg03.1"
 
     /// Resolves and lays out a request.
     public static func scene(for request: ColorRequest, in context: ColorContext) throws(ColorGraphicsError) -> ColorScene {
@@ -34,6 +34,28 @@ public enum ColorGraphicsEngine {
         case .themeMatrix(let schema, let modes, let labels):
             title = "Theme matrix of \(schema.id) v\(schema.version): " + modes.map(\.mode.id).joined(separator: ", ")
             try layout.themeMatrix(schema: schema, modes: modes, labels: labels)
+        case .proportionStrip(let basis, let denominator, let shares, let residual, let orientation, let labels):
+            title = "Colour proportions: " + shares.map { "\($0.swatch.text(.name)) \(formatNumber($0.weight / denominator * 100, digits: 1)) %" }.joined(separator: ", ")
+                + (residual > 0 ? ", unassigned \(formatNumber(residual / denominator * 100, digits: 1)) %" : "")
+            try layout.proportion(basis: basis, denominator: denominator, shares: shares, residual: residual, orientation: orientation, labels: labels)
+        case .gradientBar(let g, let orientation, let showStops, let ticks):
+            title = "Colour gradient (\(g.interpolation.rawValue)): " + g.stops.map { $0.swatch.text(.name) }.joined(separator: " → ")
+            try layout.gradientBar(g, orientation: orientation, showStops: showStops, ticks: ticks)
+        case .gradientSamples(let g, let samples, let labels, let orientation):
+            title = "\(samples.count) samples of a colour gradient (\(g.interpolation.rawValue)): " + g.stops.map { $0.swatch.text(.name) }.joined(separator: " → ")
+            try layout.gradientSamples(g, samples: samples, labels: labels, orientation: orientation)
+        case .grid(let cells, let rowKeys, let columnKeys, let labels):
+            title = "Colour grid, \(rowKeys.count) × \(columnKeys.count)"
+            try layout.grid(cells, rowKeys: rowKeys, columnKeys: columnKeys, labels: labels)
+        case .toneScale(let family, let meaning, let steps, let orientation, let labels):
+            title = "Tone scale \(family): " + steps.map { formatNumber($0.index, digits: 6) }.joined(separator: ", ")
+            try layout.toneScale(family: family, indexMeaning: meaning, steps: steps, orientation: orientation, labels: labels)
+        case .hueWheel(let entries, let relations, let radial, let neutral, let guide, let labels):
+            title = "Hue wheel (HSL): " + entries.map { $0.swatch.text(.name) }.joined(separator: ", ")
+            try layout.hueWheel(entries: entries, relations: relations, radial: radial, neutral: neutral, hueGuide: guide, labels: labels)
+        case .hueSpectrum(let h, let samples, let style, let labels, let guide):
+            title = "Hue spectrum (HSL) from \(formatNumber(h.startHue, digits: 1))° over \(formatNumber(h.spanDegrees, digits: 1))°"
+            try layout.hueSpectrum(h, samples: samples, layout: style, labels: labels, showGuide: guide)
         }
         return ColorScene(width: spec.frame.width, height: spec.frame.height, title: title,
                           summary: layout.summary.joined(separator: "\n"), elements: layout.elements,
@@ -141,7 +163,7 @@ struct Layout {
         case .unavailable?, nil:
             out.append(.rect(SceneRect(x: x, y: y, width: w, height: h, cornerRadius: radius, fill: .unavailable,
                                        stroke: s == nil ? Style.missingStroke : Style.chipStroke)))
-            if h >= 20, w >= 48 {
+            if h >= 20, w >= 48, !missingText.isEmpty {
                 let size = min(11, max(8, h / 4))
                 out.append(text(missingText, x: x + w / 2, baseline: y + h / 2 + size * 0.35, size: size, bold: true,
                                 color: Style.muted, anchor: .middle, maxWidth: w - 8))

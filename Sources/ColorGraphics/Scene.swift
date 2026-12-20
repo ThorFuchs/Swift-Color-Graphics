@@ -8,6 +8,23 @@ public enum SceneFill: Hashable, Sendable {
     case color(String)
     /// The unavailable marker: a hatched fill that can't be mistaken for a colour.
     case unavailable
+    /// A linear gradient across the shape's bounding box.
+    case gradient(SceneGradient)
+}
+
+/// A linear gradient whose stops interpolate in encoded sRGB, as SVG does.
+/// A path in another model is approximated with extra stops by the projection,
+/// which records the approximation as a diagnostic.
+public struct SceneGradient: Hashable, Sendable {
+    public struct Stop: Hashable, Sendable {
+        /// 0…1 along the gradient.
+        public var offset: Double
+        /// `#RRGGBB`.
+        public var color: String
+    }
+
+    public var vertical: Bool
+    public var stops: [Stop]
 }
 
 public struct SceneStroke: Hashable, Sendable {
@@ -41,6 +58,8 @@ public struct SceneText: Hashable, Sendable {
     public var bold: Bool
     public var anchor: TextAnchor
     public var color: String
+    /// A white outline under the glyphs, for text drawn over lines.
+    public var halo = false
 }
 
 public struct SceneLine: Hashable, Sendable {
@@ -68,8 +87,30 @@ public struct SceneGroup: Hashable, Sendable {
     }
 }
 
+public enum PathCommand: Hashable, Sendable {
+    case move(Double, Double)
+    case line(Double, Double)
+    /// A circular arc of radius `r` to (`x`, `y`).
+    case arc(r: Double, large: Bool, sweep: Bool, x: Double, y: Double)
+    case close
+}
+
+public struct ScenePath: Hashable, Sendable {
+    public var commands: [PathCommand]
+    public var fill: SceneFill
+    public var stroke: SceneStroke?
+}
+
+public struct SceneCircle: Hashable, Sendable {
+    public var cx, cy, r: Double
+    public var fill: SceneFill
+    public var stroke: SceneStroke?
+}
+
 public indirect enum SceneElement: Hashable, Sendable {
     case rect(SceneRect)
+    case path(ScenePath)
+    case circle(SceneCircle)
     case text(SceneText)
     case line(SceneLine)
     case group(SceneGroup)

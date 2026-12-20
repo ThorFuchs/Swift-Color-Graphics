@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg03.1" data-profile="color-gradient-samples" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
+<title id="cg-title">5 samples of a colour gradient (srgb-encoded): Deep Blue → Ice</title>
+<desc id="cg-desc">Sample 1 at t = 0: #143357&#10;Sample 2 at t = 0.25: #4A627F&#10;Sample 3 at t = 0.5: #7F92A8&#10;Sample 4 at t = 0.75: #B4C2D0&#10;Sample 5 at t = 1: #EAF1F8</desc>
+<defs>
+<linearGradient id="cg-gradient-1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#143357"/><stop offset="1" stop-color="#EAF1F8"/></linearGradient>
+</defs>
+<g id="cg-gradient" data-interpolation="srgb-encoded">
+  <title>Gradient path the samples are taken from</title>
+  <rect x="24" y="24" width="592" height="18" fill="url(#cg-gradient-1)" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+</g>
+<line x1="24" y1="42" x2="24" y2="50" stroke="#1F2328" stroke-width="1.5"/>
+<line x1="172" y1="42" x2="172" y2="50" stroke="#1F2328" stroke-width="1.5"/>
+<line x1="320" y1="42" x2="320" y2="50" stroke="#1F2328" stroke-width="1.5"/>
+<line x1="468" y1="42" x2="468" y2="50" stroke="#1F2328" stroke-width="1.5"/>
+<line x1="616" y1="42" x2="616" y2="50" stroke="#1F2328" stroke-width="1.5"/>
+<g id="cg-sample-1" data-position="0" data-hex="#143357">
+  <title>Sample 1 at t = 0: #143357</title>
+  <rect x="24" y="62" width="108.8" height="220" rx="6" fill="#143357" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="24" y="302.35" font-size="13" font-weight="bold" fill="#1F2328">t = 0</text>
+  <text x="24" y="317.93" font-size="11.5" fill="#59636E">#143357</text>
+</g>
+<g id="cg-sample-2" data-position="0.25" data-hex="#4A627F">
+  <title>Sample 2 at t = 0.25: #4A627F</title>
+  <rect x="144.8" y="62" width="108.8" height="220" rx="6" fill="#4A627F" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="144.8" y="302.35" font-size="13" font-weight="bold" fill="#1F2328">t = 0.25</text>
+  <text x="144.8" y="317.93" font-size="11.5" fill="#59636E">#4A627F</text>
+</g>
+<g id="cg-sample-3" data-position="0.5" data-hex="#7F92A8">
+  <title>Sample 3 at t = 0.5: #7F92A8</title>
+  <rect x="265.6" y="62" width="108.8" height="220" rx="6" fill="#7F92A8" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="265.6" y="302.35" font-size="13" font-weight="bold" fill="#1F2328">t = 0.5</text>
+  <text x="265.6" y="317.93" font-size="11.5" fill="#59636E">#7F92A8</text>
+</g>
+<g id="cg-sample-4" data-position="0.75" data-hex="#B4C2D0">
+  <title>Sample 4 at t = 0.75: #B4C2D0</title>
+  <rect x="386.4" y="62" width="108.8" height="220" rx="6" fill="#B4C2D0" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="386.4" y="302.35" font-size="13" font-weight="bold" fill="#1F2328">t = 0.75</text>
+  <text x="386.4" y="317.93" font-size="11.5" fill="#59636E">#B4C2D0</text>
+</g>
+<g id="cg-sample-5" data-position="1" data-hex="#EAF1F8">
+  <title>Sample 5 at t = 1: #EAF1F8</title>
+  <rect x="507.2" y="62" width="108.8" height="220" rx="6" fill="#EAF1F8" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="507.2" y="302.35" font-size="13" font-weight="bold" fill="#1F2328">t = 1</text>
+  <text x="507.2" y="317.93" font-size="11.5" fill="#59636E">#EAF1F8</text>
+</g>
+<text x="24" y="372.45" font-size="11" fill="#59636E">Interpolation: encoded sRGB (srgb-encoded), drawn exactly · 5 samples</text>
+</svg>

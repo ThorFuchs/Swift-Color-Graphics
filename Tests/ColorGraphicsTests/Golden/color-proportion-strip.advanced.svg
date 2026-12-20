@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg03.1" data-profile="color-proportion-strip" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
+<title id="cg-title">Colour proportions: Ocean Blue 33.3 %, Paper 25 %, Sage 25 %, unassigned 16.7 %</title>
+<desc id="cg-desc">Ocean Blue 33.3 % (8 of 24)&#10;Paper 25 % (6 of 24)&#10;Sage 25 % (6 of 24)&#10;Unassigned 16.7 % (4 of 24)</desc>
+<defs>
+<pattern id="cg-unavailable" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#F3F4F6"/><line x1="0" y1="0" x2="0" y2="8" stroke="#AEB6BF" stroke-width="3"/></pattern>
+</defs>
+<text x="24" y="36.35" font-size="13" font-weight="bold" fill="#1F2328">Measured image population: four-blocks</text>
+<text x="24" y="51.45" font-size="11" fill="#59636E">histogramRGB8 candidate-1 · region fullImage · alpha ≥ 255 · allPixels · srgb</text>
+<text x="24" y="65.45" font-size="11" fill="#59636E">Denominator: 24 eligible samples</text>
+<g id="cg-share-1-ocean" data-position="1" data-weight="8" data-denominator="24" data-swatch-id="ocean" data-name="Ocean Blue" data-hex="#1F5287">
+  <title>Ocean Blue 33.3 % (8 of 24)</title>
+  <rect x="24" y="83" width="197.33" height="96" fill="#1F5287" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="26" y="201.35" font-size="13" font-weight="bold" fill="#1F2328">Ocean Blue</text>
+  <text x="26" y="216.93" font-size="11.5" fill="#59636E">33.3 %</text>
+  <text x="26" y="231.93" font-size="11.5" fill="#59636E">8 of 24</text>
+</g>
+<g id="cg-share-2-paper" data-position="2" data-weight="6" data-denominator="24" data-swatch-id="paper" data-name="Paper" data-hex="#FAFAF5">
+  <title>Paper 25 % (6 of 24)</title>
+  <rect x="221.33" y="83" width="148" height="96" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="223.33" y="201.35" font-size="13" font-weight="bold" fill="#1F2328">Paper</text>
+  <text x="223.33" y="216.93" font-size="11.5" fill="#59636E">25 %</text>
+  <text x="223.33" y="231.93" font-size="11.5" fill="#59636E">6 of 24</text>
+</g>
+<g id="cg-share-3-sage" data-position="3" data-weight="6" data-denominator="24" data-swatch-id="sage" data-name="Sage" data-hex="#A3B29A">
+  <title>Sage 25 % (6 of 24)</title>
+  <rect x="369.33" y="83" width="148" height="96" fill="#A3B29A" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="371.33" y="201.35" font-size="13" font-weight="bold" fill="#1F2328">Sage</text>
+  <text x="371.33" y="216.93" font-size="11.5" fill="#59636E">25 %</text>
+  <text x="371.33" y="231.93" font-size="11.5" fill="#59636E">6 of 24</text>
+</g>
+<g id="cg-residual" data-residual="4" data-denominator="24">
+  <title>Unassigned 16.7 % (4 of 24)</title>
+  <rect x="517.33" y="83" width="98.67" height="96" fill="url(#cg-unavailable)" data-unavailable="true" stroke="#59636E" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="566.67" y="134.85" font-size="11" font-weight="bold" text-anchor="middle" fill="#59636E">UNASSIGNED</text>
+  <text x="519.33" y="201.35" font-size="13" font-weight="bold" fill="#1F2328">Unassigned</text>
+  <text x="519.33" y="216.93" font-size="11.5" fill="#59636E">16.7 %</text>
+  <text x="519.33" y="231.93" font-size="11.5" fill="#59636E">4 of 24</text>
+</g>
+</svg>

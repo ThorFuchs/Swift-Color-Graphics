@@ -1,6 +1,6 @@
-# CG01 + CG02 — As built
+# CG01–CG03 — As built
 
-2026-12-19 · First executable waves of the [qualification plan](Qualification.md) and its [R1 extension](Qualification-R1.md). R0/R1 design documents, catalogues and examples are unchanged; this note records what is implemented and what is still open.
+2026-12-19, extended 2026-12-20 with CG02B and CG03 · Executable waves of the [qualification plan](Qualification.md) and its [R1 extension](Qualification-R1.md). R0/R1 design documents, catalogues and examples are unchanged; this note records what is implemented and what is still open.
 
 ## Package
 
@@ -35,13 +35,27 @@ Dependencies: Swift-Color `from: 0.1.1` (`ColorKit`) only. The scaffold's unused
 
 Layout is deterministic: Helvetica Core 14 AFM widths (taken over from Swift-Composition-Graphics) measure every label, long labels are shortened with an ellipsis and reported as `label-truncated` notes, and a frame that cannot hold the content fails with `layout-overflow`. The scene receipt records engine version (`color-graphics-cg02.1`), profile, Swift-Color reference (`xyz-d50.bradford.v1`), output profile (`srgb`), font profile and unit.
 
+## CG02B and CG03 projections (2026-12-20)
+
+| Profile | Layouts | Notes |
+| --- | --- | --- |
+| `color-proportion-strip` | horizontal bar with legend, vertical bar with nudged labels | Entries + residual must equal the denominator (relative tolerance 1e-9); nothing is renormalised. A non-zero residual is a hatched "Unassigned" segment and cannot be hidden. Basis is stated: author target ("not a measurement") or measured image population with algorithm, region, alpha, sampling and denominator; the extraction itself is not re-run before CG03B (`unverified-population` note). |
+| `color-gradient-bar` | horizontal, vertical; stop markers; parameter ticks | Interpolation through Swift-Color's `ColorGradient` (`srgb` / `linearSRGB`). Domain only [0, 1]; stops strictly increasing from 0 to 1, literal colours only. `srgb-encoded` is written as an exact SVG gradient; `srgb-linear` as 32 encoded stops per interval with the largest midpoint deviation reported (`gradient-approximation`). |
+| `color-gradient-samples` | strip with reference bar and sample ticks | `uniformEndpoints` gives i/(n−1); explicit positions are strictly increasing and must match `sampleCount` (2…256). |
+| `direct-color-grid` | row and column keys, cells with labels | Rectangular only; key counts match; keys unique; `null` is a hatched MISSING cell, never black, white or transparent. |
+| `color-tone-scale` | horizontal, vertical; equal spacing | Keys are labels, strictly increasing as declared; spacing never implies luminance. |
+| `color-hue-wheel` | ring or saturation radius; neutrals in the centre or a separate list; optional HSL guide | HSL of encoded sRGB (CSS Color 4). 0° at the top, clockwise. Achromatic swatches have no hue and are never placed at red. Relations are dashed author annotations ("not a harmony claim"). Swatches without a colour fail. |
+| `color-hue-spectrum` | swatch strip, ring, rainbow arc | start in [0, 360), signed span up to 360°; `includeBoth` divides by n−1, `excludeFinal` by n; a full turn with `includeBoth` fails (duplicate seam). Powerless hue (S = 0, L = 0 or 1) fails. Continuous intervals are drawn as 1° bands filled at their midpoints, recorded as `gradient-approximation`. |
+
+Engine version is now `color-graphics-cg03.1`. Label fields are checked per profile (`share`, `count`, `position`, `index`, `hue` only where they apply).
+
 ## Evidence
 
-- `swift test` (Swift 6.4.2, Linux): 42 tests in 9 suites, including independent codec vectors (all 256 channel values, endpoints, `#1F5287` → 31/82/135), opacity vectors (encoded 0.5 → 128; linear 0.5 → 0.7353570 → 188), strict decoding and reference failures, role/alias/mode cases, frame containment of every element and byte-equal goldens for all 15 Simple/Advanced/Showcase specimens (`Tests/ColorGraphicsTests/Golden`, refresh with `UPDATE_GOLDEN=1 swift test` and review the diff).
-- Visual review of all 15 renders (Chromium). CI (`.github/workflows/cg02.yml`) runs the catalogue validators, Linux tests and renders, and macOS tests plus an iOS Simulator build.
+- `swift test` (Swift 6.4.2, Linux): 58 tests in 13 suites, including independent codec vectors (all 256 channel values, endpoints, `#1F5287` → 31/82/135), opacity vectors (encoded 0.5 → 128; linear 0.5 → 0.7353570 → 188), strict decoding and reference failures, role/alias/mode cases, frame containment of every element and byte-equal goldens for all 36 Simple/Advanced/Showcase specimens of the twelve admitted profiles; CG03 adds independent vectors for encoded and linear-light interpolation, HSL forward/inverse, end policies, backwards spans and every negative case listed above (`Tests/ColorGraphicsTests/Golden`, refresh with `UPDATE_GOLDEN=1 swift test` and review the diff).
+- Visual review of all 36 renders (Chromium). CI (`.github/workflows/cg02.yml`) runs the catalogue validators, Linux tests and renders, and macOS tests plus an iOS Simulator build.
 
 ## Open
 
-- CG02B proportion strip, CG03 gradients/grid/tone scale/hue wheel/spectrum, CG03B image palette, CG03C contrast, CG04 catalogues and DTCG, CG05 renderer qualification (PDF, real fonts, DiagramKit adapter).
+- CG03B image palette (exact RGB8 histogram) and re-verification of measured proportion bases, CG03C contrast, CG04 catalogues and DTCG, CG05 renderer qualification (PDF, real fonts, DiagramKit adapter).
 - Text is measured with Helvetica metrics and written with a Helvetica/Arial stack; real fonts from Swift-Fonts/Swift-Typography wait for the shared font-provider API.
 - The scene's neutral sheet colours (ink, rules) are fixed constants; design-token styling of the frame comes with the DiagramKit/DesignTokens integration. Swatch colours themselves are never restyled.

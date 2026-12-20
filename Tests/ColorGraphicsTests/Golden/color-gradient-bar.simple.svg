@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg03.1" data-profile="color-gradient-bar" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
+<title id="cg-title">Colour gradient (srgb-encoded): Deep Blue → Ice</title>
+<desc id="cg-desc">Stop 1 at 0: Deep Blue (deep) #143357&#10;Stop 2 at 1: Ice (ice) #EAF1F8</desc>
+<defs>
+<linearGradient id="cg-gradient-1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#143357"/><stop offset="1" stop-color="#EAF1F8"/></linearGradient>
+</defs>
+<g id="cg-gradient" data-interpolation="srgb-encoded">
+  <title>Gradient path</title>
+  <rect x="24" y="135.5" width="592" height="140" fill="url(#cg-gradient-1)" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+</g>
+<g id="cg-stop-1-deep" data-position="0" data-swatch-id="deep" data-name="Deep Blue" data-hex="#143357">
+  <title>Stop 1 at 0: Deep Blue (deep) #143357</title>
+  <line x1="24" y1="129.5" x2="24" y2="275.5" stroke="#1F2328" stroke-width="1.5"/>
+  <text x="24" y="90.85" font-size="13" font-weight="bold" fill="#1F2328">Deep Blue</text>
+  <text x="24" y="106.43" font-size="11.5" fill="#59636E">#143357</text>
+  <text x="24" y="121.43" font-size="11.5" fill="#59636E">at 0</text>
+</g>
+<g id="cg-stop-2-ice" data-position="1" data-swatch-id="ice" data-name="Ice" data-hex="#EAF1F8">
+  <title>Stop 2 at 1: Ice (ice) #EAF1F8</title>
+  <line x1="616" y1="129.5" x2="616" y2="275.5" stroke="#1F2328" stroke-width="1.5"/>
+  <text x="616" y="90.85" font-size="13" font-weight="bold" text-anchor="end" fill="#1F2328">Ice</text>
+  <text x="616" y="106.43" font-size="11.5" text-anchor="end" fill="#59636E">#EAF1F8</text>
+  <text x="616" y="121.43" font-size="11.5" text-anchor="end" fill="#59636E">at 1</text>
+</g>
+<line x1="24" y1="275.5" x2="24" y2="281.5" stroke="#1F2328" stroke-width="1"/>
+<text x="24" y="295.5" font-size="11" fill="#59636E">t = 0</text>
+<line x1="320" y1="275.5" x2="320" y2="281.5" stroke="#1F2328" stroke-width="1"/>
+<text x="320" y="295.5" font-size="11" text-anchor="middle" fill="#59636E">t = 0.5</text>
+<line x1="616" y1="275.5" x2="616" y2="281.5" stroke="#1F2328" stroke-width="1"/>
+<text x="616" y="295.5" font-size="11" text-anchor="end" fill="#59636E">t = 1</text>
+<text x="24" y="372.45" font-size="11" fill="#59636E">Interpolation: encoded sRGB (srgb-encoded), drawn exactly</text>
+</svg>

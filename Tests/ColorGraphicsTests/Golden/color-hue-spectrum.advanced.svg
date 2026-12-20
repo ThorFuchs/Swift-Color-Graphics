@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="620" viewBox="0 0 620 620" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg03.1" data-profile="color-hue-spectrum" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
+<title id="cg-title">Hue spectrum (HSL) from 0° over 360°</title>
+<desc id="cg-desc">HSL hue 0° → 360° (increasing) · S 0.72 · L 0.5 · 12 samples, final end excluded Digital hue order in sRGB, not a physical or wavelength spectrum.&#10;Hue 0°: #DB2424&#10;Hue 30°: #DB8024&#10;Hue 60°: #DBDB24&#10;Hue 90°: #80DB24&#10;Hue 120°: #24DB24&#10;Hue 150°: #24DB80&#10;Hue 180°: #24DBDB&#10;Hue 210°: #2480DB&#10;Hue 240°: #2424DB&#10;Hue 270°: #8024DB&#10;Hue 300°: #DB24DB&#10;Hue 330°: #DB2480</desc>
+<text x="24" y="578.45" font-size="11" fill="#59636E">HSL hue 0° → 360° (increasing) · S 0.72 · L 0.5 · 12 samples, final end excluded</text>
+<text x="24" y="592.45" font-size="11" fill="#59636E">Digital hue order in sRGB, not a physical or wavelength spectrum.</text>
+<g id="cg-hue-1" data-t="0" data-hsl-hue="0" data-hex="#DB2424">
+  <title>Hue 0°: #DB2424</title>
+  <path d="M257.2 94.95 A204 204 0 0 1 362.8 94.95 L348.02 150.12 A146.88 146.88 0 0 0 271.98 150.12 Z" fill="#DB2424" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="310" y="58.35" font-size="13" font-weight="bold" text-anchor="middle" fill="#1F2328">0°</text>
+  <text x="310" y="73.93" font-size="11.5" text-anchor="middle" fill="#59636E">#DB2424</text>
+</g>
+<g id="cg-hue-2" data-t="0.083333333" data-hsl-hue="30" data-hex="#DB8024">
+  <title>Hue 30°: #DB8024</title>
+  <path d="M362.8 94.95 A204 204 0 0 1 454.25 147.75 L413.86 188.14 A146.88 146.88 0 0 0 348.02 150.12 Z" fill="#DB8024" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="417" y="87.02" font-size="13" font-weight="bold" fill="#1F2328">30°</text>
+  <text x="417" y="102.6" font-size="11.5" fill="#59636E">#DB8024</text>
+</g>
+<g id="cg-hue-3" data-t="0.166666667" data-hsl-hue="60" data-hex="#DBDB24">
+  <title>Hue 60°: #DBDB24</title>
+  <path d="M454.25 147.75 A204 204 0 0 1 507.05 239.2 L451.88 253.98 A146.88 146.88 0 0 0 413.86 188.14 Z" fill="#DBDB24" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="495.33" y="165.35" font-size="13" font-weight="bold" fill="#1F2328">60°</text>
+  <text x="495.33" y="180.93" font-size="11.5" fill="#59636E">#DBDB24</text>
+</g>
+<g id="cg-hue-4" data-t="0.25" data-hsl-hue="90" data-hex="#80DB24">
+  <title>Hue 90°: #80DB24</title>
+  <path d="M507.05 239.2 A204 204 0 0 1 507.05 344.8 L451.88 330.02 A146.88 146.88 0 0 0 451.88 253.98 Z" fill="#80DB24" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="524" y="288.35" font-size="13" font-weight="bold" fill="#1F2328">90°</text>
+  <text x="524" y="303.93" font-size="11.5" fill="#59636E">#80DB24</text>
+</g>
+<g id="cg-hue-5" data-t="0.333333333" data-hsl-hue="120" data-hex="#24DB24">
+  <title>Hue 120°: #24DB24</title>
+  <path d="M507.05 344.8 A204 204 0 0 1 454.25 436.25 L413.86 395.86 A146.88 146.88 0 0 0 451.88 330.02 Z" fill="#24DB24" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="495.33" y="411.35" font-size="13" font-weight="bold" fill="#1F2328">120°</text>
+  <text x="495.33" y="426.92" font-size="11.5" fill="#59636E">#24DB24</text>
+</g>
+<g id="cg-hue-6" data-t="0.416666667" data-hsl-hue="150" data-hex="#24DB80">
+  <title>Hue 150°: #24DB80</title>
+  <path d="M454.25 436.25 A204 204 0 0 1 362.8 489.05 L348.02 433.88 A146.88 146.88 0 0 0 413.86 395.86 Z" fill="#24DB80" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="417" y="489.68" font-size="13" font-weight="bold" fill="#1F2328">150°</text>
+  <text x="417" y="505.25" font-size="11.5" fill="#59636E">#24DB80</text>
+</g>
+<g id="cg-hue-7" data-t="0.5" data-hsl-hue="180" data-hex="#24DBDB">
+  <title>Hue 180°: #24DBDB</title>
+  <path d="M362.8 489.05 A204 204 0 0 1 257.2 489.05 L271.98 433.88 A146.88 146.88 0 0 0 348.02 433.88 Z" fill="#24DBDB" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="310" y="518.35" font-size="13" font-weight="bold" text-anchor="middle" fill="#1F2328">180°</text>
+  <text x="310" y="533.92" font-size="11.5" text-anchor="middle" fill="#59636E">#24DBDB</text>
+</g>
+<g id="cg-hue-8" data-t="0.583333333" data-hsl-hue="210" data-hex="#2480DB">
+  <title>Hue 210°: #2480DB</title>
+  <path d="M257.2 489.05 A204 204 0 0 1 165.75 436.25 L206.14 395.86 A146.88 146.88 0 0 0 271.98 433.88 Z" fill="#2480DB" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="203" y="489.68" font-size="13" font-weight="bold" text-anchor="end" fill="#1F2328">210°</text>
+  <text x="203" y="505.25" font-size="11.5" text-anchor="end" fill="#59636E">#2480DB</text>
+</g>
+<g id="cg-hue-9" data-t="0.666666667" data-hsl-hue="240" data-hex="#2424DB">
+  <title>Hue 240°: #2424DB</title>
+  <path d="M165.75 436.25 A204 204 0 0 1 112.95 344.8 L168.12 330.02 A146.88 146.88 0 0 0 206.14 395.86 Z" fill="#2424DB" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="124.67" y="411.35" font-size="13" font-weight="bold" text-anchor="end" fill="#1F2328">240°</text>
+  <text x="124.67" y="426.93" font-size="11.5" text-anchor="end" fill="#59636E">#2424DB</text>
+</g>
+<g id="cg-hue-10" data-t="0.75" data-hsl-hue="270" data-hex="#8024DB">
+  <title>Hue 270°: #8024DB</title>
+  <path d="M112.95 344.8 A204 204 0 0 1 112.95 239.2 L168.12 253.98 A146.88 146.88 0 0 0 168.12 330.02 Z" fill="#8024DB" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="96" y="288.35" font-size="13" font-weight="bold" text-anchor="end" fill="#1F2328">270°</text>
+  <text x="96" y="303.93" font-size="11.5" text-anchor="end" fill="#59636E">#8024DB</text>
+</g>
+<g id="cg-hue-11" data-t="0.833333333" data-hsl-hue="300" data-hex="#DB24DB">
+  <title>Hue 300°: #DB24DB</title>
+  <path d="M112.95 239.2 A204 204 0 0 1 165.75 147.75 L206.14 188.14 A146.88 146.88 0 0 0 168.12 253.98 Z" fill="#DB24DB" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="124.67" y="165.35" font-size="13" font-weight="bold" text-anchor="end" fill="#1F2328">300°</text>
+  <text x="124.67" y="180.93" font-size="11.5" text-anchor="end" fill="#59636E">#DB24DB</text>
+</g>
+<g id="cg-hue-12" data-t="0.916666667" data-hsl-hue="330" data-hex="#DB2480">
+  <title>Hue 330°: #DB2480</title>
+  <path d="M165.75 147.75 A204 204 0 0 1 257.2 94.95 L271.98 150.12 A146.88 146.88 0 0 0 206.14 188.14 Z" fill="#DB2480" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="203" y="87.02" font-size="13" font-weight="bold" text-anchor="end" fill="#1F2328">330°</text>
+  <text x="203" y="102.6" font-size="11.5" text-anchor="end" fill="#59636E">#DB2480</text>
+</g>
+<g id="cg-hue-guide" data-angle-convention="0-top-clockwise">
+  <title>Hue guide</title>
+  <circle cx="310" cy="292" r="140.88" fill="none" stroke="#D0D7DE" stroke-width="1" stroke-dasharray="2 3"/>
+  <text x="310" y="296" font-size="11" text-anchor="middle" fill="#59636E">0° at top, clockwise</text>
+</g>
+</svg>

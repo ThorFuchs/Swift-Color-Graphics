@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg03.1" data-profile="color-tone-scale" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
+<title id="cg-title">Tone scale ocean: 50, 100, 400, 700, 950</title>
+<desc id="cg-desc">ocean: Author-defined tone keys, not a luminance measurement&#10;ocean 50: Ice (ice) #EAF1F8&#10;ocean 100: Mist (mist) #CBDDF0&#10;ocean 400: Sky (sky) #679DCC&#10;ocean 700: Ocean Blue (ocean) #1F5287&#10;ocean 950: Deep Blue (deep) #143357</desc>
+<text x="24" y="36.35" font-size="13" font-weight="bold" fill="#1F2328">ocean</text>
+<text x="24" y="51.45" font-size="11" fill="#59636E">Author-defined tone keys, not a luminance measurement</text>
+<g id="cg-step-50-ice" data-index="50" data-swatch-id="ice" data-name="Ice" data-hex="#EAF1F8">
+  <title>ocean 50: Ice (ice) #EAF1F8</title>
+  <rect x="24" y="67" width="108.8" height="220" rx="6" fill="#EAF1F8" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="24" y="307.35" font-size="13" font-weight="bold" fill="#1F2328">50</text>
+  <text x="24" y="322.93" font-size="11.5" fill="#59636E">Ice</text>
+  <text x="24" y="337.93" font-size="11.5" fill="#59636E">#EAF1F8</text>
+</g>
+<g id="cg-step-100-mist" data-index="100" data-swatch-id="mist" data-name="Mist" data-hex="#CBDDF0">
+  <title>ocean 100: Mist (mist) #CBDDF0</title>
+  <rect x="144.8" y="67" width="108.8" height="220" rx="6" fill="#CBDDF0" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="144.8" y="307.35" font-size="13" font-weight="bold" fill="#1F2328">100</text>
+  <text x="144.8" y="322.93" font-size="11.5" fill="#59636E">Mist</text>
+  <text x="144.8" y="337.93" font-size="11.5" fill="#59636E">#CBDDF0</text>
+</g>
+<g id="cg-step-400-sky" data-index="400" data-swatch-id="sky" data-name="Sky" data-hex="#679DCC">
+  <title>ocean 400: Sky (sky) #679DCC</title>
+  <rect x="265.6" y="67" width="108.8" height="220" rx="6" fill="#679DCC" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="265.6" y="307.35" font-size="13" font-weight="bold" fill="#1F2328">400</text>
+  <text x="265.6" y="322.93" font-size="11.5" fill="#59636E">Sky</text>
+  <text x="265.6" y="337.93" font-size="11.5" fill="#59636E">#679DCC</text>
+</g>
+<g id="cg-step-700-ocean" data-index="700" data-swatch-id="ocean" data-name="Ocean Blue" data-hex="#1F5287">
+  <title>ocean 700: Ocean Blue (ocean) #1F5287</title>
+  <rect x="386.4" y="67" width="108.8" height="220" rx="6" fill="#1F5287" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="386.4" y="307.35" font-size="13" font-weight="bold" fill="#1F2328">700</text>
+  <text x="386.4" y="322.93" font-size="11.5" fill="#59636E">Ocean Blue</text>
+  <text x="386.4" y="337.93" font-size="11.5" fill="#59636E">#1F5287</text>
+</g>
+<g id="cg-step-950-deep" data-index="950" data-swatch-id="deep" data-name="Deep Blue" data-hex="#143357">
+  <title>ocean 950: Deep Blue (deep) #143357</title>
+  <rect x="507.2" y="67" width="108.8" height="220" rx="6" fill="#143357" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="507.2" y="307.35" font-size="13" font-weight="bold" fill="#1F2328">950</text>
+  <text x="507.2" y="322.93" font-size="11.5" fill="#59636E">Deep Blue</text>
+  <text x="507.2" y="337.93" font-size="11.5" fill="#59636E">#143357</text>
+</g>
+</svg>

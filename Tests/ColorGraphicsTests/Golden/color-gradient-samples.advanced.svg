@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg03.1" data-profile="color-gradient-samples" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
+<title id="cg-title">4 samples of a colour gradient (srgb-linear): Terracotta → Sand → Paper</title>
+<desc id="cg-desc">Sample 1 at t = 0: #C17B60&#10;Sample 2 at t = 0.12: #C79277&#10;Sample 3 at t = 0.6: #DFD2BC&#10;Sample 4 at t = 1: #FAFAF5</desc>
+<defs>
+<linearGradient id="cg-gradient-1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C17B60"/><stop offset="0.015625" stop-color="#C27E63"/><stop offset="0.03125" stop-color="#C38167"/><stop offset="0.046875" stop-color="#C3846A"/><stop offset="0.0625" stop-color="#C4876D"/><stop offset="0.078125" stop-color="#C58A70"/><stop offset="0.09375" stop-color="#C68D73"/><stop offset="0.109375" stop-color="#C69075"/><stop offset="0.125" stop-color="#C79378"/><stop offset="0.140625" stop-color="#C8957B"/><stop offset="0.15625" stop-color="#C9987D"/><stop offset="0.171875" stop-color="#C99A80"/><stop offset="0.1875" stop-color="#CA9D82"/><stop offset="0.203125" stop-color="#CB9F85"/><stop offset="0.21875" stop-color="#CBA187"/><stop offset="0.234375" stop-color="#CCA489"/><stop offset="0.25" stop-color="#CDA68B"/><stop offset="0.265625" stop-color="#CEA88D"/><stop offset="0.28125" stop-color="#CEAA90"/><stop offset="0.296875" stop-color="#CFAD92"/><stop offset="0.3125" stop-color="#D0AF94"/><stop offset="0.328125" stop-color="#D0B196"/><stop offset="0.34375" stop-color="#D1B398"/><stop offset="0.359375" stop-color="#D2B59A"/><stop offset="0.375" stop-color="#D3B79C"/><stop offset="0.390625" stop-color="#D3B99E"/><stop offset="0.40625" stop-color="#D4BB9F"/><stop offset="0.421875" stop-color="#D5BDA1"/><stop offset="0.4375" stop-color="#D5BFA3"/><stop offset="0.453125" stop-color="#D6C1A5"/><stop offset="0.46875" stop-color="#D7C2A7"/><stop offset="0.484375" stop-color="#D7C4A8"/><stop offset="0.5" stop-color="#D8C6AA"/><stop offset="0.515625" stop-color="#D9C8AD"/><stop offset="0.53125" stop-color="#DACAB0"/><stop offset="0.546875" stop-color="#DBCCB3"/><stop offset="0.5625" stop-color="#DDCDB6"/><stop offset="0.578125" stop-color="#DECFB8"/><stop offset="0.59375" stop-color="#DFD1BB"/><stop offset="0.609375" stop-color="#E0D3BE"/><stop offset="0.625" stop-color="#E1D5C0"/><stop offset="0.640625" stop-color="#E2D6C3"/><stop offset="0.65625" stop-color="#E3D8C6"/><stop offset="0.671875" stop-color="#E4DAC8"/><stop offset="0.6875" stop-color="#E6DBCA"/><stop offset="0.703125" stop-color="#E7DDCD"/><stop offset="0.71875" stop-color="#E8DFCF"/><stop offset="0.734375" stop-color="#E9E0D2"/><stop offset="0.75" stop-color="#EAE2D4"/><stop offset="0.765625" stop-color="#EBE4D6"/><stop offset="0.78125" stop-color="#ECE5D8"/><stop offset="0.796875" stop-color="#EDE7DB"/><stop offset="0.8125" stop-color="#EEE8DD"/><stop offset="0.828125" stop-color="#EFEADF"/><stop offset="0.84375" stop-color="#F0EBE1"/><stop offset="0.859375" stop-color="#F1EDE3"/><stop offset="0.875" stop-color="#F2EEE5"/><stop offset="0.890625" stop-color="#F3F0E7"/><stop offset="0.90625" stop-color="#F4F1E9"/><stop offset="0.921875" stop-color="#F5F3EB"/><stop offset="0.9375" stop-color="#F6F4ED"/><stop offset="0.953125" stop-color="#F7F6EF"/><stop offset="0.96875" stop-color="#F8F7F1"/><stop offset="0.984375" stop-color="#F9F9F3"/><stop offset="1" stop-color="#FAFAF5"/></linearGradient>
+</defs>
+<g id="cg-gradient" data-interpolation="srgb-linear">
+  <title>Gradient path the samples are taken from</title>
+  <rect x="24" y="24" width="592" height="18" fill="url(#cg-gradient-1)" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+</g>
+<line x1="24" y1="42" x2="24" y2="50" stroke="#1F2328" stroke-width="1.5"/>
+<line x1="95.04" y1="42" x2="95.04" y2="50" stroke="#1F2328" stroke-width="1.5"/>
+<line x1="379.2" y1="42" x2="379.2" y2="50" stroke="#1F2328" stroke-width="1.5"/>
+<line x1="616" y1="42" x2="616" y2="50" stroke="#1F2328" stroke-width="1.5"/>
+<g id="cg-sample-1" data-position="0" data-hex="#C17B60">
+  <title>Sample 1 at t = 0: #C17B60</title>
+  <rect x="24" y="62" width="139" height="220" rx="6" fill="#C17B60" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="24" y="302.35" font-size="13" font-weight="bold" fill="#1F2328">t = 0</text>
+  <text x="24" y="317.93" font-size="11.5" fill="#59636E">#C17B60</text>
+</g>
+<g id="cg-sample-2" data-position="0.12" data-hex="#C79277">
+  <title>Sample 2 at t = 0.12: #C79277</title>
+  <rect x="175" y="62" width="139" height="220" rx="6" fill="#C79277" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="175" y="302.35" font-size="13" font-weight="bold" fill="#1F2328">t = 0.12</text>
+  <text x="175" y="317.93" font-size="11.5" fill="#59636E">#C79277</text>
+</g>
+<g id="cg-sample-3" data-position="0.6" data-hex="#DFD2BC">
+  <title>Sample 3 at t = 0.6: #DFD2BC</title>
+  <rect x="326" y="62" width="139" height="220" rx="6" fill="#DFD2BC" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="326" y="302.35" font-size="13" font-weight="bold" fill="#1F2328">t = 0.6</text>
+  <text x="326" y="317.93" font-size="11.5" fill="#59636E">#DFD2BC</text>
+</g>
+<g id="cg-sample-4" data-position="1" data-hex="#FAFAF5">
+  <title>Sample 4 at t = 1: #FAFAF5</title>
+  <rect x="477" y="62" width="139" height="220" rx="6" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="477" y="302.35" font-size="13" font-weight="bold" fill="#1F2328">t = 1</text>
+  <text x="477" y="317.93" font-size="11.5" fill="#59636E">#FAFAF5</text>
+</g>
+<text x="24" y="372.45" font-size="11" fill="#59636E">Interpolation: linear-light sRGB (srgb-linear), drawn with 32 stops per interval · 4 samples</text>
+</svg>

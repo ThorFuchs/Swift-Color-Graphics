@@ -1,4 +1,4 @@
-name: CG01–CG02 native engine
+name: CG01–CG03 native engine
 on:
   push:
     branches: [main]
@@ -20,13 +20,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: swift --version
-      - name: Tests, including the 15 golden SVGs
+      - name: Tests, including the 36 golden SVGs
         run: swift test
       - name: Render every admitted specimen
         run: swift run color-graphics-render --catalog Examples/Catalog/R1/specimens.json --out /tmp/cg02
       - uses: actions/upload-artifact@v4
         with:
-          name: cg02-specimens
+          name: cg03-specimens
           path: /tmp/cg02
           if-no-files-found: error
   apple:

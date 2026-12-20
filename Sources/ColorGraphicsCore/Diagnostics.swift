@@ -41,6 +41,10 @@ public struct ColorDiagnostic: Hashable, Sendable, Codable, CustomStringConverti
         case outOfGamut = "out-of-gamut"
         case labelTruncated = "label-truncated"
         case layoutOverflow = "layout-overflow"
+        case achromaticHue = "achromatic-hue"
+        case missingCell = "missing-cell"
+        case unverifiedPopulation = "unverified-population"
+        case gradientApproximation = "gradient-approximation"
     }
 
     public var severity: Severity
