@@ -6,12 +6,14 @@ import Foundation
 
 // color-graphics-render
 //   --catalog <specimens.json> --out <dir> [--specimen <id>]   render every admitted specimen
-//   --context <context.json> --request <request.json> [--out <file.svg>]
+//   --context <context.json> --request <request.json> [--out <file.svg>] [--bind css-named-color]
+//   --context <context.json> --export-dtcg <tokens.json> [--bind css-named-color]
 // Diagnostics go to standard error; the exit status is 1 if anything failed.
 
 let usage = """
 usage: color-graphics-render --catalog <specimens.json> --out <dir> [--specimen <id>]
-       color-graphics-render --context <context.json> --request <request.json> [--out <file.svg>]
+       color-graphics-render --context <context.json> --request <request.json> [--out <file.svg>] [--bind css-named-color]
+       color-graphics-render --context <context.json> --export-dtcg <tokens.json> [--bind css-named-color]
 """
 
 var options: [String: String] = [:]
@@ -58,8 +60,22 @@ do {
             }
         }
         print("rendered \(rendered) specimens, \(planned) belong to later waves")
-    } else if let contextPath = options["context"], let requestPath = options["request"] {
-        let context = try ColorContext.decode(JSONValue.parse(read(contextPath)), ignoring: ["schemaVersion", "status", "note", "specimens"])
+    } else if let contextPath = options["context"], options["export-dtcg"] != nil || options["request"] != nil {
+        var context = try ColorContext.decode(JSONValue.parse(read(contextPath)), ignoring: ["schemaVersion", "status", "note", "specimens"])
+        switch options["bind"] {
+        case nil: break
+        case "css-named-color": context = try context.binding([ColorCatalog.cssNamedColors()])
+        case let other?:
+            FileHandle.standardError.write(Data("unknown catalogue \(other); built in: css-named-color\n".utf8))
+            exit(2)
+        }
+        if let out = options["export-dtcg"] {
+            let (document, notes) = try DTCG.export(context)
+            report("export", notes)
+            try Data((document.serialized() + "\n").utf8).write(to: URL(fileURLWithPath: out))
+            exit(0)
+        }
+        let requestPath = options["request"]!
         let request = try ColorRequest.decode(read(requestPath))
         let scene = try ColorGraphicsEngine.scene(for: request, in: context)
         report("request", scene.diagnostics)

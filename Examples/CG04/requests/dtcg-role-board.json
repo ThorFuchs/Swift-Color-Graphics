@@ -1,0 +1,24 @@
+{
+ "schemaVersion": 1,
+ "profile": "color-role-board",
+ "input": {
+  "kind": "roleBoard",
+  "schemaID": "harbour-ui",
+  "modeID": "dark"
+ },
+ "frame": {
+  "width": 760,
+  "height": 520,
+  "unit": "pt",
+  "padding": 24
+ },
+ "parameters": {
+  "missingPolicy": "strict",
+  "showPairs": true,
+  "labelFields": [
+   "role",
+   "name",
+   "hex"
+  ]
+ }
+}

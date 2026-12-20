@@ -1,0 +1,197 @@
+{
+ "version": "2025.10",
+ "name": "Harbour brand (fictional)",
+ "sets": {
+  "palette": {
+   "sources": [
+    {
+     "color": {
+      "$type": "color",
+      "harbour": {
+       "100": {
+        "$value": {
+         "colorSpace": "srgb",
+         "components": [
+          0.9019607843137255,
+          0.9333333333333333,
+          0.9647058823529412
+         ],
+         "hex": "#E6EEF6"
+        },
+        "$description": "Harbour 100"
+       },
+       "500": {
+        "$value": {
+         "colorSpace": "srgb",
+         "components": [
+          0.12156862745098039,
+          0.3215686274509804,
+          0.5294117647058824
+         ],
+         "hex": "#1F5287"
+        },
+        "$description": "Harbour 500"
+       },
+       "800": {
+        "$value": {
+         "colorSpace": "srgb",
+         "components": [
+          0.0784313725490196,
+          0.2,
+          0.3411764705882353
+         ],
+         "hex": "#143357"
+        },
+        "$description": "Harbour 800"
+       }
+      },
+      "sand": {
+       "100": {
+        "$value": {
+         "colorSpace": "srgb",
+         "components": [
+          0.9647058823529412,
+          0.9450980392156862,
+          0.9058823529411765
+         ],
+         "hex": "#F6F1E7"
+        },
+        "$description": "Sand 100"
+       },
+       "700": {
+        "$value": {
+         "colorSpace": "srgb",
+         "components": [
+          0.4196078431372549,
+          0.3568627450980392,
+          0.24313725490196078
+         ],
+         "hex": "#6B5B3E"
+        },
+        "$description": "Sand 700"
+       }
+      },
+      "ink": {
+       "$value": {
+        "colorSpace": "srgb",
+        "components": [
+         0.09019607843137255,
+         0.12156862745098039,
+         0.14901960784313725
+        ],
+        "hex": "#171F26"
+       },
+       "$description": "Ink"
+      },
+      "white": {
+       "$value": {
+        "colorSpace": "srgb",
+        "components": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "hex": "#FFFFFF"
+       },
+       "$description": "White"
+      },
+      "coral": {
+       "$value": {
+        "colorSpace": "srgb",
+        "components": [
+         0.788235294117647,
+         0.3333333333333333,
+         0.23921568627450981
+        ],
+        "hex": "#C9553D"
+       },
+       "$description": "Coral"
+      }
+     },
+     "space": {
+      "$type": "dimension",
+      "gutter": {
+       "$value": {
+        "value": 16,
+        "unit": "px"
+       }
+      }
+     }
+    }
+   ]
+  }
+ },
+ "modifiers": {
+  "theme": {
+   "default": "light",
+   "contexts": {
+    "light": [
+     {
+      "role": {
+       "$type": "color",
+       "primary": {
+        "$value": "{color.harbour.500}"
+       },
+       "onPrimary": {
+        "$value": "{color.white}"
+       },
+       "surface": {
+        "$value": "{color.sand.100}"
+       },
+       "onSurface": {
+        "$value": "{color.ink}"
+       },
+       "accent": {
+        "$value": "{color.coral}"
+       },
+       "outline": {
+        "$value": "{role.onSurface}"
+       }
+      }
+     }
+    ],
+    "dark": [
+     {
+      "role": {
+       "$type": "color",
+       "primary": {
+        "$value": "{color.harbour.100}"
+       },
+       "onPrimary": {
+        "$value": "{color.harbour.800}"
+       },
+       "surface": {
+        "$value": {
+         "colorSpace": "srgb",
+         "components": [
+          0.06274509803921569,
+          0.08627450980392157,
+          0.10980392156862745
+         ],
+         "hex": "#10161C"
+        }
+       },
+       "onSurface": {
+        "$value": "{color.harbour.100}"
+       },
+       "accent": {
+        "$value": "{color.coral}"
+       },
+       "outline": {
+        "$value": "{color.sand.700}"
+       }
+      }
+     }
+    ]
+   }
+  }
+ },
+ "resolutionOrder": [
+  {
+   "$ref": "#/sets/palette"
+  },
+  {
+   "$ref": "#/modifiers/theme"
+  }
+ ]
+}

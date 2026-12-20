@@ -1,0 +1,25 @@
+{
+ "schemaVersion": 1,
+ "profile": "color-theme-matrix",
+ "input": {
+  "kind": "themeMatrix",
+  "schemaID": "harbour-ui",
+  "modeIDs": [
+   "light",
+   "dark"
+  ]
+ },
+ "frame": {
+  "width": 760,
+  "height": 520,
+  "unit": "pt",
+  "padding": 24
+ },
+ "parameters": {
+  "missingPolicy": "strict",
+  "labelFields": [
+   "role",
+   "hex"
+  ]
+ }
+}

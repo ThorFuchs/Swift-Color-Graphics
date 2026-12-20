@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg03c.1" data-profile="color-role-board" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
+<title id="cg-title">Colour roles of harbour-ui v1, mode dark</title>
+<desc id="cg-desc">Brand:&#10;Primary Harbour 100 (color.harbour.100) #E6EEF6&#10;On Primary Harbour 800 (color.harbour.800) #143357&#10;Accent Coral (color.coral) #C9553D&#10;Surface:&#10;Surface (no name) (role.surface@dark) #10161C&#10;On Surface Harbour 100 (color.harbour.100) #E6EEF6&#10;Outline Sand 700 (color.sand.700) #6B5B3E&#10;Pairs:&#10;On Primary on Primary&#10;On Surface on Surface</desc>
+<text x="24" y="37" font-size="13" font-weight="bold" fill="#1F2328">Brand</text>
+<g id="cg-role-primary" data-role="primary" data-mode="dark" data-required="true" data-swatch-id="color.harbour.100" data-name="Harbour 100" data-hex="#E6EEF6">
+  <title>Primary Harbour 100 (color.harbour.100) #E6EEF6</title>
+  <rect x="24" y="47" width="169" height="80" rx="6" fill="#E6EEF6" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="24" y="147.35" font-size="13" font-weight="bold" fill="#1F2328">Primary</text>
+  <text x="24" y="162.93" font-size="11.5" fill="#59636E">Harbour 100</text>
+  <text x="24" y="177.93" font-size="11.5" fill="#59636E">#E6EEF6</text>
+</g>
+<g id="cg-role-onPrimary" data-role="onPrimary" data-mode="dark" data-required="true" data-swatch-id="color.harbour.800" data-name="Harbour 800" data-hex="#143357">
+  <title>On Primary Harbour 800 (color.harbour.800) #143357</title>
+  <rect x="205" y="47" width="169" height="80" rx="6" fill="#143357" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="205" y="147.35" font-size="13" font-weight="bold" fill="#1F2328">On Primary</text>
+  <text x="205" y="162.93" font-size="11.5" fill="#59636E">Harbour 800</text>
+  <text x="205" y="177.93" font-size="11.5" fill="#59636E">#143357</text>
+</g>
+<g id="cg-role-accent" data-role="accent" data-mode="dark" data-required="false" data-swatch-id="color.coral" data-name="Coral" data-hex="#C9553D">
+  <title>Accent Coral (color.coral) #C9553D</title>
+  <rect x="386" y="47" width="169" height="80" rx="6" fill="#C9553D" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="386" y="147.35" font-size="13" font-weight="bold" fill="#1F2328">Accent (optional)</text>
+  <text x="386" y="162.93" font-size="11.5" fill="#59636E">Coral</text>
+  <text x="386" y="177.93" font-size="11.5" fill="#59636E">#C9553D</text>
+</g>
+<text x="24" y="207" font-size="13" font-weight="bold" fill="#1F2328">Surface</text>
+<g id="cg-role-surface" data-role="surface" data-mode="dark" data-required="true" data-swatch-id="role.surface@dark" data-hex="#10161C">
+  <title>Surface (no name) (role.surface@dark) #10161C</title>
+  <rect x="24" y="217" width="169" height="80" rx="6" fill="#10161C" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="24" y="317.35" font-size="13" font-weight="bold" fill="#1F2328">Surface</text>
+  <text x="24" y="332.93" font-size="11.5" fill="#59636E">(no name)</text>
+  <text x="24" y="347.93" font-size="11.5" fill="#59636E">#10161C</text>
+</g>
+<g id="cg-role-onSurface" data-role="onSurface" data-mode="dark" data-required="true" data-swatch-id="color.harbour.100" data-name="Harbour 100" data-hex="#E6EEF6">
+  <title>On Surface Harbour 100 (color.harbour.100) #E6EEF6</title>
+  <rect x="205" y="217" width="169" height="80" rx="6" fill="#E6EEF6" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="205" y="317.35" font-size="13" font-weight="bold" fill="#1F2328">On Surface</text>
+  <text x="205" y="332.93" font-size="11.5" fill="#59636E">Harbour 100</text>
+  <text x="205" y="347.93" font-size="11.5" fill="#59636E">#E6EEF6</text>
+</g>
+<g id="cg-role-outline" data-role="outline" data-mode="dark" data-required="false" data-swatch-id="color.sand.700" data-name="Sand 700" data-hex="#6B5B3E">
+  <title>Outline Sand 700 (color.sand.700) #6B5B3E</title>
+  <rect x="386" y="217" width="169" height="80" rx="6" fill="#6B5B3E" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="386" y="317.35" font-size="13" font-weight="bold" fill="#1F2328">Outline (optional)</text>
+  <text x="386" y="332.93" font-size="11.5" fill="#59636E">Sand 700</text>
+  <text x="386" y="347.93" font-size="11.5" fill="#59636E">#6B5B3E</text>
+</g>
+<text x="24" y="377" font-size="13" font-weight="bold" fill="#1F2328">Foreground / background pairs</text>
+<g id="cg-pair-onPrimary-on-primary" data-foreground-role="onPrimary" data-background-role="primary" data-foreground-hex="#143357" data-background-hex="#E6EEF6">
+  <title>On Primary on Primary</title>
+  <rect x="24" y="387" width="169" height="40" rx="6" fill="#E6EEF6" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="36" y="413.5" font-size="18" font-weight="bold" fill="#143357">Aa</text>
+  <text x="68" y="411.5" font-size="12" fill="#143357">On Primary</text>
+  <text x="24" y="443.93" font-size="11.5" fill="#59636E">On Primary on Primary</text>
+</g>
+<g id="cg-pair-onSurface-on-surface" data-foreground-role="onSurface" data-background-role="surface" data-foreground-hex="#E6EEF6" data-background-hex="#10161C">
+  <title>On Surface on Surface</title>
+  <rect x="205" y="387" width="169" height="40" rx="6" fill="#10161C" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="217" y="413.5" font-size="18" font-weight="bold" fill="#E6EEF6">Aa</text>
+  <text x="249" y="411.5" font-size="12" fill="#E6EEF6">On Surface</text>
+  <text x="205" y="443.93" font-size="11.5" fill="#59636E">On Surface on Surface</text>
+</g>
+<text x="24" y="462" font-size="10" fill="#59636E">Pair previews show assignments only; they are not contrast or accessibility assessments.</text>
+</svg>

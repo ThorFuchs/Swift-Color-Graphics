@@ -1,0 +1,27 @@
+{
+ "namespace": "css-named-color",
+ "edition": "css-color-4",
+ "importer": "import_css_named_colors.py 1",
+ "sources": [
+  {
+   "name": "@webref/css",
+   "version": "8.8.4",
+   "integrity": "sha512-LPQjIPnD+ThecXKrFfebxj3nwRyCGo1u/ktvqrXu3UzBnyrYG8+dhdvp2cx43XE/K+n5rkC7zHbpWDm49GQZjw==",
+   "use": "names (<named-color>, css-color-4)"
+  },
+  {
+   "name": "color-name",
+   "version": "2.1.1",
+   "integrity": "sha512-p2FdgwVx1a9yWBHP2wI0VgShkDpgN4kZISkxdNipGBJWpa5G6b04OINlVWCyJj0JmfvcPrgqt95E9k8yvaOJFg==",
+   "use": "sRGB values"
+  }
+ ],
+ "rights": {
+  "disposition": "admitted",
+  "license": "W3C Software and Document License (names and values as specified); color-name MIT",
+  "note": "Names and sRGB values of a public web standard; no vendor or commercial catalogue data."
+ },
+ "entryCount": 148,
+ "file": "Sources/ColorGraphicsCore/Resources/css-named-color.json",
+ "sha256": "1ed944a72dd2ee47e4fcc8fae0851a45559b193aa65321b497f197726c7ab621"
+}

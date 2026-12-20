@@ -47,6 +47,14 @@ public enum SwatchValue: Hashable, Sendable {
     case reference(CatalogRef, preview: Color?)
 }
 
+extension SwatchValue {
+    /// The literal colour, nil for a reference.
+    public var literal: Color? {
+        if case .color(let c) = self { return c }
+        return nil
+    }
+}
+
 /// A colour (or colour reference) with its own identity.
 ///
 /// Two swatches with equal colours are still two swatches: identity is the
@@ -143,10 +151,13 @@ public struct ColorContext: Hashable, Sendable {
     public private(set) var roleModes: [RoleMode]
     /// Decoded RGBA8 images the host bound for analysis (CG03B).
     public private(set) var images: [BoundImage]
+    /// Colour catalogues references resolve against (CG04).
+    public private(set) var catalogs: [ColorCatalog]
 
     /// Validates identity and references. Duplicate IDs, unknown roles,
     /// swatches or schemas are errors.
-    public init(swatches: [Swatch], roleSchemas: [RoleSchema] = [], roleModes: [RoleMode] = [], images: [BoundImage] = []) throws(ColorGraphicsError) {
+    public init(swatches: [Swatch], roleSchemas: [RoleSchema] = [], roleModes: [RoleMode] = [], images: [BoundImage] = [],
+                catalogs: [ColorCatalog] = []) throws(ColorGraphicsError) {
         guard swatches.count <= ColorGraphicsLimits.maximumSwatches else {
             throw ColorGraphicsError(.limitExceeded, at: "/swatches", "more than \(ColorGraphicsLimits.maximumSwatches) swatches")
         }
@@ -154,6 +165,7 @@ public struct ColorContext: Hashable, Sendable {
         self.roleSchemas = roleSchemas
         self.roleModes = roleModes
         self.images = images
+        self.catalogs = catalogs
         try validate()
     }
 
@@ -164,6 +176,21 @@ public struct ColorContext: Hashable, Sendable {
     public func mode(_ id: String) -> RoleMode? { roleModes.first { $0.id == id } }
 
     public func image(_ id: String) -> BoundImage? { images.first { $0.id == id } }
+
+    /// The catalogue of exactly this namespace and edition.
+    public func catalog(_ namespace: String, edition: String) -> ColorCatalog? {
+        catalogs.first { $0.namespace == namespace && $0.edition == edition }
+    }
+
+    /// A copy with more catalogues bound.
+    public func binding(_ more: [ColorCatalog]) throws(ColorGraphicsError) -> ColorContext {
+        try ColorContext(swatches: swatches, roleSchemas: roleSchemas, roleModes: roleModes, images: images, catalogs: catalogs + more)
+    }
+
+    /// A copy with more swatches (for example a catalogue's reference swatches).
+    public func adding(_ more: [Swatch]) throws(ColorGraphicsError) -> ColorContext {
+        try ColorContext(swatches: swatches + more, roleSchemas: roleSchemas, roleModes: roleModes, images: images, catalogs: catalogs)
+    }
 
     private var swatchIndex: [String: Int] {
         Dictionary(swatches.enumerated().map { ($0.element.id, $0.offset) }, uniquingKeysWith: { a, _ in a })
@@ -196,6 +223,10 @@ public struct ColorContext: Hashable, Sendable {
         var imageIDs = Set<String>()
         for (i, image) in images.enumerated() where !imageIDs.insert(image.id).inserted {
             throw ColorGraphicsError(.duplicateID, at: "/images/\(i)/id", "image \"\(image.id)\" is bound twice")
+        }
+        var catalogKeys = Set<String>()
+        for (i, c) in catalogs.enumerated() where !catalogKeys.insert("\(c.namespace)@\(c.edition)").inserted {
+            throw ColorGraphicsError(.duplicateID, at: "/catalogs/\(i)", "catalogue \(c.namespace) \(c.edition) is bound twice")
         }
         var modeIDs = Set<String>()
         for (i, mode) in roleModes.enumerated() {

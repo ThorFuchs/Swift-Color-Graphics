@@ -1,0 +1,45 @@
+{
+ "schemaVersion": 1,
+ "profile": "color-contrast-matrix",
+ "input": {
+  "kind": "contrastMatrix",
+  "foregrounds": [
+   "css-midnightblue",
+   "css-tomato"
+  ],
+  "backgrounds": [
+   "css-ivory",
+   "css-gold",
+   "css-gray"
+  ],
+  "metric": {
+   "id": "wcag22-relative-luminance-contrast",
+   "version": "candidate-1",
+   "workingSpace": "srgb",
+   "compositing": {
+    "kind": "opaqueOnly"
+   }
+  },
+  "criterion": {
+   "kind": "wcag22-text",
+   "level": "AA",
+   "textSizeClass": "normal"
+  }
+ },
+ "frame": {
+  "width": 820,
+  "height": 460,
+  "unit": "pt",
+  "padding": 24
+ },
+ "parameters": {
+  "layout": "matrix",
+  "labelFields": [
+   "foreground",
+   "background",
+   "ratio",
+   "criterion"
+  ],
+  "showCriterion": true
+ }
+}

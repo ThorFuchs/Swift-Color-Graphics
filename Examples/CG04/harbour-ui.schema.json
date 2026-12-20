@@ -1,0 +1,53 @@
+{
+ "id": "harbour-ui",
+ "version": 1,
+ "authority": "fictional author-defined schema",
+ "roles": [
+  {
+   "id": "primary",
+   "label": "Primary",
+   "group": "Brand",
+   "required": true
+  },
+  {
+   "id": "onPrimary",
+   "label": "On Primary",
+   "group": "Brand",
+   "required": true
+  },
+  {
+   "id": "accent",
+   "label": "Accent",
+   "group": "Brand",
+   "required": false
+  },
+  {
+   "id": "surface",
+   "label": "Surface",
+   "group": "Surface",
+   "required": true
+  },
+  {
+   "id": "onSurface",
+   "label": "On Surface",
+   "group": "Surface",
+   "required": true
+  },
+  {
+   "id": "outline",
+   "label": "Outline",
+   "group": "Surface",
+   "required": false
+  }
+ ],
+ "pairs": [
+  {
+   "foreground": "onPrimary",
+   "background": "primary"
+  },
+  {
+   "foreground": "onSurface",
+   "background": "surface"
+  }
+ ]
+}

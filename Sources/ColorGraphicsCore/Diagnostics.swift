@@ -50,6 +50,11 @@ public struct ColorDiagnostic: Hashable, Sendable, Codable, CustomStringConverti
         case populationMismatch = "population-mismatch"
         case clusterPopulation = "cluster-population"
         case noContrastRatio = "no-contrast-ratio"
+        case unknownCatalogEntry = "unknown-catalog-entry"
+        case catalogEditionMismatch = "catalog-edition-mismatch"
+        case missingProvenance = "missing-provenance"
+        case rightsNotAdmitted = "rights-not-admitted"
+        case unsupportedToken = "unsupported-token"
     }
 
     public var severity: Severity

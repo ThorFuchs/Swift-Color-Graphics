@@ -1,0 +1,30 @@
+{
+ "schemaVersion": 1,
+ "profile": "color-table",
+ "input": {
+  "kind": "colorTable",
+  "swatches": [
+   "css-rebeccapurple",
+   "css-steelblue",
+   "css-gray",
+   "css-grey",
+   "css-navy-level3"
+  ]
+ },
+ "frame": {
+  "width": 820,
+  "height": 360,
+  "unit": "pt",
+  "padding": 24
+ },
+ "parameters": {
+  "columns": [
+   "swatch",
+   "name",
+   "hex",
+   "catalog",
+   "entryID",
+   "resolution"
+  ]
+ }
+}

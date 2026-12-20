@@ -28,7 +28,7 @@ let package = Package(
     targets: [
         .target(name: "ColorGraphicsCore", dependencies: [
             .product(name: "ColorKit", package: "Swift-Color"),
-        ]),
+        ], resources: [.copy("Resources/css-named-color.json")]),
         .target(name: "ColorGraphics", dependencies: ["ColorGraphicsCore"]),
         .target(name: "ColorGraphicsSVG", dependencies: ["ColorGraphics"]),
         .executableTarget(name: "ColorGraphicsRender", dependencies: ["ColorGraphicsCore", "ColorGraphics", "ColorGraphicsSVG"]),
