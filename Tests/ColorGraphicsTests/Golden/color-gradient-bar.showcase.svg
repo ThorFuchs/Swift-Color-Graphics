@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="720" viewBox="0 0 480 720" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg03c.1" data-profile="color-gradient-bar" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="720" viewBox="0 0 480 720" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg05.1" data-profile="color-gradient-bar" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
 <title id="cg-title">Colour gradient (srgb-encoded): Deep Blue → Teal → Sage → Sand</title>
 <desc id="cg-desc">Stop 1 at 0: Deep Blue (deep) #143357&#10;Stop 2 at 0.25: Teal (teal) #379D99&#10;Stop 3 at 0.6: Sage (sage) #A3B29A&#10;Stop 4 at 1: Sand (sand) #D8C6AA</desc>
 <defs>

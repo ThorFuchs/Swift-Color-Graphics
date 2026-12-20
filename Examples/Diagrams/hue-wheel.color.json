@@ -1,0 +1,151 @@
+{
+ "context": {
+  "swatches": [
+   {
+    "id": "ocean",
+    "name": "Ocean Blue",
+    "color": {
+     "space": "srgb",
+     "components": [
+      0.12156862745098039,
+      0.3215686274509804,
+      0.5294117647058824
+     ]
+    },
+    "source": {
+     "kind": "author",
+     "encoding": "hex-srgb",
+     "text": "#1F5287"
+    }
+   },
+   {
+    "id": "paper",
+    "name": "Paper",
+    "color": {
+     "space": "srgb",
+     "components": [
+      0.9803921568627451,
+      0.9803921568627451,
+      0.9607843137254902
+     ]
+    },
+    "source": {
+     "kind": "author",
+     "encoding": "hex-srgb",
+     "text": "#FAFAF5"
+    }
+   },
+   {
+    "id": "terra",
+    "name": "Terracotta",
+    "color": {
+     "space": "srgb",
+     "components": [
+      0.7568627450980392,
+      0.4823529411764706,
+      0.3764705882352941
+     ]
+    },
+    "source": {
+     "kind": "author",
+     "encoding": "hex-srgb",
+     "text": "#C17B60"
+    }
+   },
+   {
+    "id": "gold",
+    "name": "Golden",
+    "color": {
+     "space": "srgb",
+     "components": [
+      0.8509803921568627,
+      0.6745098039215687,
+      0.32941176470588235
+     ]
+    },
+    "source": {
+     "kind": "author",
+     "encoding": "hex-srgb",
+     "text": "#D9AC54"
+    }
+   },
+   {
+    "id": "violet",
+    "name": "Violet",
+    "color": {
+     "space": "srgb",
+     "components": [
+      0.5058823529411764,
+      0.44313725490196076,
+      0.6784313725490196
+     ]
+    },
+    "source": {
+     "kind": "author",
+     "encoding": "hex-srgb",
+     "text": "#8171AD"
+    }
+   },
+   {
+    "id": "teal",
+    "name": "Teal",
+    "color": {
+     "space": "srgb",
+     "components": [
+      0.21568627450980393,
+      0.615686274509804,
+      0.6
+     ]
+    },
+    "source": {
+     "kind": "author",
+     "encoding": "hex-srgb",
+     "text": "#379D99"
+    }
+   }
+  ]
+ },
+ "request": {
+  "schemaVersion": 1,
+  "profile": "color-hue-wheel",
+  "input": {
+   "kind": "hueWheel",
+   "swatches": [
+    "ocean",
+    "gold",
+    "terra",
+    "teal",
+    "violet",
+    "paper"
+   ],
+   "relations": [
+    {
+     "from": "ocean",
+     "to": "gold",
+     "label": "Brand contrast pair"
+    },
+    {
+     "from": "teal",
+     "to": "violet",
+     "label": "Accent relationship"
+    }
+   ]
+  },
+  "frame": {
+   "width": 760,
+   "height": 620,
+   "unit": "pt",
+   "padding": 24
+  },
+  "parameters": {
+   "model": "hsl-srgb",
+   "radialPolicy": "saturation",
+   "neutralPolicy": "separateList",
+   "hueGuide": true,
+   "labelFields": [
+    "name",
+    "hex"
+   ]
+  }
+ }
+}

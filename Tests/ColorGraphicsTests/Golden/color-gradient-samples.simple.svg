@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg03c.1" data-profile="color-gradient-samples" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg05.1" data-profile="color-gradient-samples" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
 <title id="cg-title">5 samples of a colour gradient (srgb-encoded): Deep Blue → Ice</title>
 <desc id="cg-desc">Sample 1 at t = 0: #143357&#10;Sample 2 at t = 0.25: #4A627F&#10;Sample 3 at t = 0.5: #7F92A8&#10;Sample 4 at t = 0.75: #B4C2D0&#10;Sample 5 at t = 1: #EAF1F8</desc>
 <defs>

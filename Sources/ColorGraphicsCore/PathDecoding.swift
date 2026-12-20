@@ -114,6 +114,30 @@ extension ColorRequest {
                 algorithm: try x.required("algorithm").enumeration(PaletteAlgorithm.self), maxColors: try x.required("maxColors").integer(),
                 region: try region(x.required("region")), minimumAlpha: try alphaPolicy(x.required("alphaPolicy")))))
 
+        case "visionPreview":
+            let o = try r.object(allowed: ["kind", "swatches", "model", "modes"])
+            let m = try o.required("model")
+            let mo = try m.object(allowed: ["id", "revision", "workingSpace", "outputPolicy"])
+            guard try mo.required("id").string() == MachadoModel.id, try mo.required("revision").string() == MachadoModel.revision,
+                  try mo.required("workingSpace").string() == "srgb", try mo.required("outputPolicy").string() == "qualified-preview-only" else {
+                throw m.fail(.invalidValue, "only \(MachadoModel.id) \(MachadoModel.revision) on srgb with outputPolicy qualified-preview-only is admitted")
+            }
+            var modes: [VisionMode] = []
+            for mr in try o.required("modes").array(maximum: 12) {
+                guard case .object(let f) = mr.value, case .string(let kind)? = f["kind"] else { throw mr.fail(.missingField, "a mode needs a \"kind\"") }
+                if kind == "original" {
+                    _ = try mr.object(allowed: ["kind"])
+                    modes.append(.original)
+                } else {
+                    let mo = try mr.object(allowed: ["kind", "severity"])
+                    guard let d = VisionDeficiency(rawValue: kind) else {
+                        throw ColorGraphicsError(.invalidValue, at: "\(mr.path)/kind", "mode is original, protan, deutan or tritan")
+                    }
+                    modes.append(.simulated(d, severity: try mo.required("severity").number()))
+                }
+            }
+            return .visionPreview(VisionPreviewInput(swatches: try identifiers(o.required("swatches")), modes: modes))
+
         case "contrastMatrix":
             let o = try r.object(allowed: ["kind", "foregrounds", "backgrounds", "metric", "criterion"])
             let m = try o.required("metric")
@@ -279,6 +303,11 @@ extension ColorRequest {
                                  aspect: try o.optional("aspectPolicy")?.enumeration(AspectPolicy.self) ?? .fit,
                                  labels: try labels(o.optional("labelFields"), allowed: [.hex, .rgb, .population, .share, .rank], default: [.hex, .population]),
                                  showPopulation: try o.optional("showPopulation")?.bool() ?? true)
+        case .visionPreview:
+            let o = try r.object(allowed: ["layout", "labelFields", "showMode"])
+            return .visionPreview(layout: try o.optional("layout")?.enumeration(VisionLayout.self) ?? .rows,
+                                  labels: try labels(o.optional("labelFields"), allowed: [.name, .id, .hex, .mode, .severity], default: [.name, .mode]),
+                                  showMode: try o.optional("showMode")?.bool() ?? true)
         case .contrastMatrix:
             let o = try r.object(allowed: ["layout", "labelFields", "showCriterion"])
             return .contrastMatrix(layout: try o.optional("layout")?.enumeration(ContrastLayout.self) ?? .matrix,

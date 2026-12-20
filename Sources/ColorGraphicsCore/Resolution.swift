@@ -58,7 +58,7 @@ public struct ResolvedSwatch: Hashable, Sendable {
             case .preview: return "preview only"
             case .unavailable: return "unavailable"
             }
-        case .role, .position, .index, .share, .count, .hue, .population, .rank, .foreground, .background, .ratio, .criterion:
+        case .role, .position, .index, .share, .count, .hue, .population, .rank, .foreground, .background, .ratio, .criterion, .mode, .severity:
             // Contextual fields: the projection supplies them.
             return ""
         }
@@ -134,6 +134,8 @@ public struct ColorSpec: Hashable, Sendable {
                           labels: [LabelField], showPopulation: Bool)
         /// Rows are foregrounds, columns backgrounds.
         case contrastMatrix(pairs: [[ContrastPair]], criterion: ContrastCriterion?, layout: ContrastLayout, labels: [LabelField], showCriterion: Bool)
+        /// Outer index = mode, inner = swatch, in input order.
+        case visionPreview(cells: [[VisionCell]], layout: VisionLayout, labels: [LabelField], showMode: Bool)
     }
 
     public let profile: ColorProfile

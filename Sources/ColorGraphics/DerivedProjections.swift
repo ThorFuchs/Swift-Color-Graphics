@@ -314,3 +314,87 @@ extension Layout {
         group("pair-\(p.foreground.swatch.id)-on-\(p.background.swatch.id)", title: title, metadata: meta, children: children)
     }
 }
+
+// MARK: Colour-vision preview (CG05)
+
+extension Layout {
+    mutating func visionPreview(cells: [[VisionCell]], layout style: VisionLayout, labels: [LabelField], showMode: Bool) throws(ColorGraphicsError) {
+        let header = [LabelLine(text: "Colour-vision preview · \(MachadoModel.id) (\(MachadoModel.revision))", bold: true, size: Style.headingSize, color: Style.ink),
+                      caption("Matrices on linear-light sRGB, clipped to the sRGB cube; severity as tabulated by the model", y: 0)]
+        let headerH = captionBlock(header, top: top) + 12
+        let footer = [caption("A modelled approximation for one standard observer: not how every person with this deficiency sees,", y: 0, size: 10.5),
+                      caption("no clinical assessment and no proof that a palette is safe for colour-blind readers.", y: 0, size: 10.5)]
+        let footerH = Self.blockHeight(footer)
+        var footerOut: [SceneElement] = []
+        _ = labelBlock(footer, x: left, top: top + height - footerH, maxWidth: width, into: &footerOut)
+        elements += footerOut
+
+        let modes = cells.map { $0[0].mode }
+        let swatches = cells[0].map(\.swatch)
+        func modeLines(_ m: VisionMode) -> [LabelLine] {
+            var out: [String] = []
+            if showMode || labels.contains(.mode) { out.append(m.label) }
+            if labels.contains(.severity) || showMode, let s = m.severityText { out.append(s) }
+            return lines(out.isEmpty ? [m.label] : out)
+        }
+        func swatchHead(_ s: ResolvedSwatch) -> [LabelLine] {
+            var out: [String] = []
+            if labels.contains(.name) { out.append(s.text(.name)) }
+            if labels.contains(.id) { out.append(s.swatch.id) }
+            return lines(out.isEmpty ? [s.text(.name)] : out)
+        }
+        let showHex = labels.contains(.hex)
+        let hexH = showHex ? Style.lineHeight(Style.secondarySize) + 4 : 0
+        let y0 = top + headerH, available = height - headerH - footerH - 14
+        let gap = 10.0
+        // Rows layout: modes are rows; columns layout: modes are columns.
+        let rowItems = style == .rows ? modes.count : swatches.count
+        let colItems = style == .rows ? swatches.count : modes.count
+        let rowHeads = style == .rows ? modes.map(modeLines) : swatches.map(swatchHead)
+        let colHeads = style == .rows ? swatches.map(swatchHead) : modes.map(modeLines)
+        let headW = min(170, max(110, (rowHeads.flatMap { $0 }.map { HelveticaMetrics.width(of: $0.text, size: $0.size, bold: $0.bold) }.max() ?? 0) + 12))
+        let headH = (colHeads.map { Self.blockHeight($0) }.max() ?? 0) + 8
+        let cellW = (width - headW - gap * Double(colItems)) / Double(colItems)
+        let cellH = min((available - headH - gap * Double(rowItems)) / Double(rowItems), 120)
+        guard cellW >= 44, cellH - hexH >= 22 else { throw overflow("a \(rowItems) × \(colItems) vision preview") }
+        for (j, head) in colHeads.enumerated() {
+            var out: [SceneElement] = []
+            _ = labelBlock(head, x: left + headW + gap + Double(j) * (cellW + gap), top: y0, maxWidth: cellW, into: &out)
+            elements += out
+        }
+        for (i, head) in rowHeads.enumerated() {
+            var out: [SceneElement] = []
+            let y = y0 + headH + gap + Double(i) * (cellH + gap)
+            _ = labelBlock(head, x: left, top: y + (cellH - hexH - Self.blockHeight(head)) / 2, maxWidth: headW - 8, into: &out)
+            elements += out
+        }
+        for (m, row) in cells.enumerated() {
+            for (s, cell) in row.enumerated() {
+                let (i, j) = style == .rows ? (m, s) : (s, m)
+                let x = left + headW + gap + Double(j) * (cellW + gap)
+                let y = y0 + headH + gap + Double(i) * (cellH + gap)
+                var children: [SceneElement] = []
+                let chipH = cellH - hexH
+                if let v = cell.value {
+                    children.append(.rect(SceneRect(x: x, y: y, width: cellW, height: chipH, cornerRadius: 6, fill: .color(v.hex), stroke: Style.chipStroke)))
+                } else {
+                    children.append(.rect(SceneRect(x: x, y: y, width: cellW, height: chipH, cornerRadius: 6, fill: .unavailable, stroke: Style.missingStroke)))
+                    if chipH >= 20, cellW >= 60 {
+                        children.append(text("NOT SIMULATED", x: x + cellW / 2, baseline: y + chipH / 2 + 4, size: 9, bold: true, color: Style.muted, anchor: .middle, maxWidth: cellW - 8))
+                    }
+                }
+                if showHex {
+                    children.append(text(cell.value?.hex ?? "—", x: x, baseline: y + chipH + 4 + Style.secondarySize, size: Style.secondarySize, color: Style.muted, maxWidth: cellW))
+                }
+                let modeText = [cell.mode.label, cell.mode.severityText].compactMap { $0 }.joined(separator: " ")
+                let title = "\(cell.swatch.text(.name)), \(modeText): \(cell.value?.hex ?? "not simulated")"
+                var meta: [SceneGroup.Metadata] = [.init("swatch-id", cell.swatch.swatch.id), .init("mode", modeText)]
+                if let v = cell.value { meta.append(.init("hex", v.hex)) }
+                if case .simulated = cell.mode { meta.append(.init("model", "\(MachadoModel.id)@\(MachadoModel.revision)")) }
+                if cell.excursion > 1e-9 { meta.append(.init("clipped-by", formatNumber(cell.excursion, digits: 6))) }
+                summary.append(title)
+                group("vision-\(m + 1)-\(cell.swatch.swatch.id)", title: title, metadata: meta, children: children)
+            }
+        }
+    }
+}

@@ -1,0 +1,154 @@
+{
+ "context": {
+  "swatches": [
+   {
+    "id": "ocean",
+    "name": "Ocean Blue",
+    "color": {
+     "space": "srgb",
+     "components": [
+      0.12156862745098039,
+      0.3215686274509804,
+      0.5294117647058824
+     ]
+    },
+    "source": {
+     "kind": "author",
+     "encoding": "hex-srgb",
+     "text": "#1F5287"
+    }
+   },
+   {
+    "id": "paper",
+    "name": "Paper",
+    "color": {
+     "space": "srgb",
+     "components": [
+      0.9803921568627451,
+      0.9803921568627451,
+      0.9607843137254902
+     ]
+    },
+    "source": {
+     "kind": "author",
+     "encoding": "hex-srgb",
+     "text": "#FAFAF5"
+    }
+   },
+   {
+    "id": "ink",
+    "name": "Ink",
+    "color": {
+     "space": "srgb",
+     "components": [
+      0.09019607843137255,
+      0.12156862745098039,
+      0.14901960784313725
+     ]
+    },
+    "source": {
+     "kind": "author",
+     "encoding": "hex-srgb",
+     "text": "#171F26"
+    }
+   },
+   {
+    "id": "sand",
+    "name": "Sand",
+    "color": {
+     "space": "srgb",
+     "components": [
+      0.8470588235294118,
+      0.7764705882352941,
+      0.6666666666666666
+     ]
+    },
+    "source": {
+     "kind": "author",
+     "encoding": "hex-srgb",
+     "text": "#D8C6AA"
+    }
+   },
+   {
+    "id": "terra",
+    "name": "Terracotta",
+    "color": {
+     "space": "srgb",
+     "components": [
+      0.7568627450980392,
+      0.4823529411764706,
+      0.3764705882352941
+     ]
+    },
+    "source": {
+     "kind": "author",
+     "encoding": "hex-srgb",
+     "text": "#C17B60"
+    }
+   },
+   {
+    "id": "white",
+    "name": "White",
+    "color": {
+     "space": "srgb",
+     "components": [
+      1,
+      1,
+      1
+     ]
+    },
+    "source": {
+     "kind": "author",
+     "encoding": "hex-srgb",
+     "text": "#FFFFFF"
+    }
+   }
+  ]
+ },
+ "request": {
+  "schemaVersion": 1,
+  "profile": "color-contrast-matrix",
+  "input": {
+   "kind": "contrastMatrix",
+   "foregrounds": [
+    "ink",
+    "ocean",
+    "terra"
+   ],
+   "backgrounds": [
+    "white",
+    "paper",
+    "sand"
+   ],
+   "metric": {
+    "id": "wcag22-relative-luminance-contrast",
+    "version": "candidate-1",
+    "workingSpace": "srgb",
+    "compositing": {
+     "kind": "opaqueOnly"
+    }
+   },
+   "criterion": {
+    "kind": "wcag22-text",
+    "level": "AA",
+    "textSizeClass": "normal"
+   }
+  },
+  "frame": {
+   "width": 820,
+   "height": 620,
+   "unit": "pt",
+   "padding": 24
+  },
+  "parameters": {
+   "layout": "matrix",
+   "labelFields": [
+    "foreground",
+    "background",
+    "ratio",
+    "criterion"
+   ],
+   "showCriterion": true
+  }
+ }
+}

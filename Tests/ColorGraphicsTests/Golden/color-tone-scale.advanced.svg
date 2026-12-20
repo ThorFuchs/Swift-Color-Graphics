@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg03c.1" data-profile="color-tone-scale" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg05.1" data-profile="color-tone-scale" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
 <title id="cg-title">Tone scale ocean: 50, 100, 400, 700, 950</title>
 <desc id="cg-desc">ocean: Author-defined tone keys, not a luminance measurement&#10;ocean 50: Ice (ice) #EAF1F8&#10;ocean 100: Mist (mist) #CBDDF0&#10;ocean 400: Sky (sky) #679DCC&#10;ocean 700: Ocean Blue (ocean) #1F5287&#10;ocean 950: Deep Blue (deep) #143357</desc>
 <text x="24" y="36.35" font-size="13" font-weight="bold" fill="#1F2328">ocean</text>

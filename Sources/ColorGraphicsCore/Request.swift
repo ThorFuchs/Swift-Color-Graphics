@@ -17,6 +17,7 @@ public enum ColorProfile: String, Hashable, Sendable, CaseIterable, Codable {
     case hueSpectrum = "color-hue-spectrum"
     case imagePalette = "image-palette"
     case contrastMatrix = "color-contrast-matrix"
+    case visionPreview = "color-vision-preview"
 
     /// The input kind the profile reads.
     public var inputKind: String {
@@ -34,6 +35,7 @@ public enum ColorProfile: String, Hashable, Sendable, CaseIterable, Codable {
         case .hueSpectrum: "hueSpectrum"
         case .imagePalette: "imagePalette"
         case .contrastMatrix: "contrastMatrix"
+        case .visionPreview: "visionPreview"
         }
     }
 
@@ -45,13 +47,12 @@ public enum ColorProfile: String, Hashable, Sendable, CaseIterable, Codable {
         case .gradientBar, .gradientSamples, .grid, .toneScale, .hueWheel, .hueSpectrum: "CG03"
         case .imagePalette: "CG03B"
         case .contrastMatrix: "CG03C"
+        case .visionPreview: "CG05"
         }
     }
 
     /// Catalogued profiles that are not implemented yet, with their wave.
-    public static let planned: [String: String] = [
-        "color-vision-preview": "CG05",
-    ]
+    public static let planned: [String: String] = [:]
 }
 
 /// The drawing area.
@@ -100,6 +101,8 @@ public enum LabelField: String, Hashable, Sendable, CaseIterable {
     case rank
     /// Contrast pair fields.
     case foreground, background, ratio, criterion
+    /// Vision preview fields.
+    case mode, severity
 }
 
 /// A named subset of a palette.
@@ -130,6 +133,7 @@ public enum ColorInput: Hashable, Sendable {
     case hueSpectrum(HueSpectrumInput)
     case imagePalette(ImagePaletteInput)
     case contrastMatrix(ContrastMatrixInput)
+    case visionPreview(VisionPreviewInput)
 
     public var kind: String {
         switch self {
@@ -146,6 +150,7 @@ public enum ColorInput: Hashable, Sendable {
         case .hueSpectrum: "hueSpectrum"
         case .imagePalette: "imagePalette"
         case .contrastMatrix: "contrastMatrix"
+        case .visionPreview: "visionPreview"
         }
     }
 }
@@ -189,6 +194,7 @@ public enum ColorParameters: Hashable, Sendable {
     case hueSpectrum(layout: SpectrumLayout, labels: [LabelField], showGuide: Bool)
     case imagePalette(layout: ImagePaletteLayout, aspect: AspectPolicy, labels: [LabelField], showPopulation: Bool)
     case contrastMatrix(layout: ContrastLayout, labels: [LabelField], showCriterion: Bool)
+    case visionPreview(layout: VisionLayout, labels: [LabelField], showMode: Bool)
 }
 
 /// One request to draw one colour graphic.
@@ -210,7 +216,7 @@ public struct ColorRequest: Hashable, Sendable {
         case (.swatch, .swatch), (.palette, .palette), (.table, .table), (.roleBoard, .roleBoard), (.themeMatrix, .themeMatrix),
              (.proportionStrip, .proportionStrip), (.gradientBar, .gradientBar), (.gradientSamples, .gradientSamples),
              (.grid, .grid), (.toneScale, .toneScale), (.hueWheel, .hueWheel), (.hueSpectrum, .hueSpectrum),
-             (.imagePalette, .imagePalette), (.contrastMatrix, .contrastMatrix): true
+             (.imagePalette, .imagePalette), (.contrastMatrix, .contrastMatrix), (.visionPreview, .visionPreview): true
         default: false
         }
         guard matches else { throw ColorGraphicsError(.invalidValue, at: "/parameters", "parameters do not belong to \(profile.rawValue)") }
