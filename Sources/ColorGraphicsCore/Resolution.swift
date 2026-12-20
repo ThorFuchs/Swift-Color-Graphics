@@ -36,6 +36,7 @@ public struct ResolvedSwatch: Hashable, Sendable {
         case .hex:
             switch appearance {
             case .color(let v):
+                if case .reference = swatch.value { return v.hex }
                 // Prefer the author's literal; validation proved it equal.
                 if let s = swatch.source, s.encoding == "hex-srgb", let text = s.text { return text.uppercased() }
                 return v.hex
@@ -51,7 +52,9 @@ public struct ResolvedSwatch: Hashable, Sendable {
             return ref.entryID
         case .resolution:
             switch appearance {
-            case .color: return "literal"
+            case .color:
+                if case .reference = swatch.value { return "catalogue definition" }
+                return "literal"
             case .preview: return "preview only"
             case .unavailable: return "unavailable"
             }
@@ -193,11 +196,41 @@ public enum ColorResolver {
         case .color(let c): appearance = .color(try SRGBCodec.encode(c, at: path))
         case .reference(_, let preview?): appearance = .preview(try SRGBCodec.encode(preview, at: path))
         case .reference(let ref, nil):
-            appearance = .unavailable
-            notes.append(ColorDiagnostic(.note, .unavailablePreview, at: path,
-                                         "\(ref.namespace)/\(ref.entryID) has no approved preview; drawn as unavailable"))
+            appearance = try catalogAppearance(ref, in: context, at: path, notes: &notes)
         }
         return ResolvedSwatch(swatch: s, appearance: appearance)
+    }
+
+    /// A reference without its own preview, resolved against a bound catalogue
+    /// of exactly its namespace and edition.
+    static func catalogAppearance(_ ref: CatalogRef, in context: ColorContext, at path: String,
+                                  notes: inout [ColorDiagnostic]) throws(ColorGraphicsError) -> SwatchAppearance {
+        guard let catalog = context.catalog(ref.namespace, edition: ref.edition) else {
+            let others = context.catalogs.filter { $0.namespace == ref.namespace }.map(\.edition)
+            if others.isEmpty {
+                notes.append(ColorDiagnostic(.note, .unavailablePreview, at: path,
+                                             "\(ref.namespace)/\(ref.entryID) has no approved preview; drawn as unavailable"))
+            } else {
+                notes.append(ColorDiagnostic(.warning, .catalogEditionMismatch, at: path,
+                                             "\(ref.namespace) is bound as \(others.joined(separator: ", ")), the reference names \(ref.edition); no other edition is substituted"))
+            }
+            return .unavailable
+        }
+        guard let entry = catalog.entry(ref.entryID) else {
+            throw ColorGraphicsError(.unknownCatalogEntry, at: path, "\(ref.namespace) \(ref.edition) has no entry \"\(ref.entryID)\"")
+        }
+        if let conditions = ref.conditions {
+            notes.append(ColorDiagnostic(.note, .unavailablePreview, at: path,
+                                         "\(ref.namespace) \(ref.edition) records no conditions; \(ref.entryID) under \"\(conditions)\" is drawn as unavailable"))
+            return .unavailable
+        }
+        guard let color = entry.color else {
+            notes.append(ColorDiagnostic(.note, .unavailablePreview, at: path,
+                                         "\(ref.namespace) \(ref.edition) is reference-only; \(ref.entryID) has no value"))
+            return .unavailable
+        }
+        let value = try SRGBCodec.encode(color, at: path)
+        return catalog.entryKind == .definition ? .color(value) : .preview(value)
     }
 
     static func swatches(_ ids: [String], in context: ColorContext, at path: String, notes: inout [ColorDiagnostic]) throws(ColorGraphicsError) -> [ResolvedSwatch] {

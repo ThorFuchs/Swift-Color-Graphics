@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg03c.1" data-profile="color-palette" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
+<title id="cg-title">Colour palette: Midnight Blue, Steel Blue, Teal, Gold, Tomato, Rebecca Purple, Gray, Ivory</title>
+<desc id="cg-desc">1. Midnight Blue (css-midnightblue) #191970 css-named-color css-color-4 midnightblue&#10;2. Steel Blue (css-steelblue) #4682B4 css-named-color css-color-4 steelblue&#10;3. Teal (css-teal) #008080 css-named-color css-color-4 teal&#10;4. Gold (css-gold) #FFD700 css-named-color css-color-4 gold&#10;5. Tomato (css-tomato) #FF6347 css-named-color css-color-4 tomato&#10;6. Rebecca Purple (css-rebeccapurple) #663399 css-named-color css-color-4 rebeccapurple&#10;7. Gray (css-gray) #808080 css-named-color css-color-4 gray&#10;8. Ivory (css-ivory) #FFFFF0 css-named-color css-color-4 ivory</desc>
+<g id="cg-swatch-1-css-midnightblue" data-position="1" data-swatch-id="css-midnightblue" data-name="Midnight Blue" data-hex="#191970" data-catalog="css-named-color@css-color-4/midnightblue">
+  <title>Midnight Blue (css-midnightblue) #191970 css-named-color css-color-4 midnightblue</title>
+  <rect x="24" y="24" width="229.33" height="47.67" rx="6" fill="#191970" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="24" y="92.02" font-size="13" font-weight="bold" fill="#1F2328">Midnight Blue</text>
+  <text x="24" y="107.59" font-size="11.5" fill="#59636E">#191970</text>
+  <text x="24" y="122.59" font-size="11.5" fill="#59636E">midnightblue</text>
+</g>
+<g id="cg-swatch-2-css-steelblue" data-position="2" data-swatch-id="css-steelblue" data-name="Steel Blue" data-hex="#4682B4" data-catalog="css-named-color@css-color-4/steelblue">
+  <title>Steel Blue (css-steelblue) #4682B4 css-named-color css-color-4 steelblue</title>
+  <rect x="265.33" y="24" width="229.33" height="47.67" rx="6" fill="#4682B4" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="265.33" y="92.02" font-size="13" font-weight="bold" fill="#1F2328">Steel Blue</text>
+  <text x="265.33" y="107.59" font-size="11.5" fill="#59636E">#4682B4</text>
+  <text x="265.33" y="122.59" font-size="11.5" fill="#59636E">steelblue</text>
+</g>
+<g id="cg-swatch-3-css-teal" data-position="3" data-swatch-id="css-teal" data-name="Teal" data-hex="#008080" data-catalog="css-named-color@css-color-4/teal">
+  <title>Teal (css-teal) #008080 css-named-color css-color-4 teal</title>
+  <rect x="506.67" y="24" width="229.33" height="47.67" rx="6" fill="#008080" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="506.67" y="92.02" font-size="13" font-weight="bold" fill="#1F2328">Teal</text>
+  <text x="506.67" y="107.59" font-size="11.5" fill="#59636E">#008080</text>
+  <text x="506.67" y="122.59" font-size="11.5" fill="#59636E">teal</text>
+</g>
+<g id="cg-swatch-4-css-gold" data-position="4" data-swatch-id="css-gold" data-name="Gold" data-hex="#FFD700" data-catalog="css-named-color@css-color-4/gold">
+  <title>Gold (css-gold) #FFD700 css-named-color css-color-4 gold</title>
+  <rect x="24" y="138.67" width="229.33" height="47.67" rx="6" fill="#FFD700" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="24" y="206.68" font-size="13" font-weight="bold" fill="#1F2328">Gold</text>
+  <text x="24" y="222.26" font-size="11.5" fill="#59636E">#FFD700</text>
+  <text x="24" y="237.26" font-size="11.5" fill="#59636E">gold</text>
+</g>
+<g id="cg-swatch-5-css-tomato" data-position="5" data-swatch-id="css-tomato" data-name="Tomato" data-hex="#FF6347" data-catalog="css-named-color@css-color-4/tomato">
+  <title>Tomato (css-tomato) #FF6347 css-named-color css-color-4 tomato</title>
+  <rect x="265.33" y="138.67" width="229.33" height="47.67" rx="6" fill="#FF6347" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="265.33" y="206.68" font-size="13" font-weight="bold" fill="#1F2328">Tomato</text>
+  <text x="265.33" y="222.26" font-size="11.5" fill="#59636E">#FF6347</text>
+  <text x="265.33" y="237.26" font-size="11.5" fill="#59636E">tomato</text>
+</g>
+<g id="cg-swatch-6-css-rebeccapurple" data-position="6" data-swatch-id="css-rebeccapurple" data-name="Rebecca Purple" data-hex="#663399" data-catalog="css-named-color@css-color-4/rebeccapurple">
+  <title>Rebecca Purple (css-rebeccapurple) #663399 css-named-color css-color-4 rebeccapurple</title>
+  <rect x="506.67" y="138.67" width="229.33" height="47.67" rx="6" fill="#663399" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="506.67" y="206.68" font-size="13" font-weight="bold" fill="#1F2328">Rebecca Purple</text>
+  <text x="506.67" y="222.26" font-size="11.5" fill="#59636E">#663399</text>
+  <text x="506.67" y="237.26" font-size="11.5" fill="#59636E">rebeccapurple</text>
+</g>
+<g id="cg-swatch-7-css-gray" data-position="7" data-swatch-id="css-gray" data-name="Gray" data-hex="#808080" data-catalog="css-named-color@css-color-4/gray">
+  <title>Gray (css-gray) #808080 css-named-color css-color-4 gray</title>
+  <rect x="24" y="253.33" width="229.33" height="47.67" rx="6" fill="#808080" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="24" y="321.35" font-size="13" font-weight="bold" fill="#1F2328">Gray</text>
+  <text x="24" y="336.93" font-size="11.5" fill="#59636E">#808080</text>
+  <text x="24" y="351.93" font-size="11.5" fill="#59636E">gray</text>
+</g>
+<g id="cg-swatch-8-css-ivory" data-position="8" data-swatch-id="css-ivory" data-name="Ivory" data-hex="#FFFFF0" data-catalog="css-named-color@css-color-4/ivory">
+  <title>Ivory (css-ivory) #FFFFF0 css-named-color css-color-4 ivory</title>
+  <rect x="265.33" y="253.33" width="229.33" height="47.67" rx="6" fill="#FFFFF0" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="265.33" y="321.35" font-size="13" font-weight="bold" fill="#1F2328">Ivory</text>
+  <text x="265.33" y="336.93" font-size="11.5" fill="#59636E">#FFFFF0</text>
+  <text x="265.33" y="351.93" font-size="11.5" fill="#59636E">ivory</text>
+</g>
+</svg>

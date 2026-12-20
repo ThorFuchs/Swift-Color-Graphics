@@ -1,0 +1,31 @@
+{
+ "schemaVersion": 1,
+ "profile": "color-palette",
+ "input": {
+  "kind": "palette",
+  "swatches": [
+   "css-midnightblue",
+   "css-steelblue",
+   "css-teal",
+   "css-gold",
+   "css-tomato",
+   "css-rebeccapurple",
+   "css-gray",
+   "css-ivory"
+  ]
+ },
+ "frame": {
+  "width": 760,
+  "height": 380,
+  "unit": "pt",
+  "padding": 24
+ },
+ "parameters": {
+  "layout": "grid",
+  "labelFields": [
+   "name",
+   "hex",
+   "entryID"
+  ]
+ }
+}

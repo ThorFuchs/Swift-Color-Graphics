@@ -1,0 +1,637 @@
+{
+ "namespace": "css-named-color",
+ "edition": "css-color-4",
+ "title": "CSS Color Module Level 4 named colours",
+ "authority": "W3C",
+ "entryKind": "definition",
+ "lock": {
+  "importer": "import_css_named_colors.py 1",
+  "sources": [
+   {
+    "name": "@webref/css",
+    "version": "8.8.4",
+    "integrity": "sha512-LPQjIPnD+ThecXKrFfebxj3nwRyCGo1u/ktvqrXu3UzBnyrYG8+dhdvp2cx43XE/K+n5rkC7zHbpWDm49GQZjw==",
+    "use": "names (<named-color>, css-color-4)"
+   },
+   {
+    "name": "color-name",
+    "version": "2.1.1",
+    "integrity": "sha512-p2FdgwVx1a9yWBHP2wI0VgShkDpgN4kZISkxdNipGBJWpa5G6b04OINlVWCyJj0JmfvcPrgqt95E9k8yvaOJFg==",
+    "use": "sRGB values"
+   }
+  ]
+ },
+ "rights": {
+  "disposition": "admitted",
+  "license": "W3C Software and Document License (names and values as specified); color-name MIT",
+  "note": "Names and sRGB values of a public web standard; no vendor or commercial catalogue data."
+ },
+ "exclusions": [
+  {
+   "entryID": "transparent",
+   "reason": "not an opaque colour"
+  },
+  {
+   "entryID": "currentcolor",
+   "reason": "a keyword, not a colour"
+  },
+  {
+   "entryID": "system-colors",
+   "reason": "user-agent dependent (<system-color>)"
+  }
+ ],
+ "entries": [
+  {
+   "entryID": "aliceblue",
+   "hex": "#F0F8FF"
+  },
+  {
+   "entryID": "antiquewhite",
+   "hex": "#FAEBD7"
+  },
+  {
+   "entryID": "aqua",
+   "hex": "#00FFFF"
+  },
+  {
+   "entryID": "aquamarine",
+   "hex": "#7FFFD4"
+  },
+  {
+   "entryID": "azure",
+   "hex": "#F0FFFF"
+  },
+  {
+   "entryID": "beige",
+   "hex": "#F5F5DC"
+  },
+  {
+   "entryID": "bisque",
+   "hex": "#FFE4C4"
+  },
+  {
+   "entryID": "black",
+   "hex": "#000000"
+  },
+  {
+   "entryID": "blanchedalmond",
+   "hex": "#FFEBCD"
+  },
+  {
+   "entryID": "blue",
+   "hex": "#0000FF"
+  },
+  {
+   "entryID": "blueviolet",
+   "hex": "#8A2BE2"
+  },
+  {
+   "entryID": "brown",
+   "hex": "#A52A2A"
+  },
+  {
+   "entryID": "burlywood",
+   "hex": "#DEB887"
+  },
+  {
+   "entryID": "cadetblue",
+   "hex": "#5F9EA0"
+  },
+  {
+   "entryID": "chartreuse",
+   "hex": "#7FFF00"
+  },
+  {
+   "entryID": "chocolate",
+   "hex": "#D2691E"
+  },
+  {
+   "entryID": "coral",
+   "hex": "#FF7F50"
+  },
+  {
+   "entryID": "cornflowerblue",
+   "hex": "#6495ED"
+  },
+  {
+   "entryID": "cornsilk",
+   "hex": "#FFF8DC"
+  },
+  {
+   "entryID": "crimson",
+   "hex": "#DC143C"
+  },
+  {
+   "entryID": "cyan",
+   "hex": "#00FFFF"
+  },
+  {
+   "entryID": "darkblue",
+   "hex": "#00008B"
+  },
+  {
+   "entryID": "darkcyan",
+   "hex": "#008B8B"
+  },
+  {
+   "entryID": "darkgoldenrod",
+   "hex": "#B8860B"
+  },
+  {
+   "entryID": "darkgray",
+   "hex": "#A9A9A9"
+  },
+  {
+   "entryID": "darkgreen",
+   "hex": "#006400"
+  },
+  {
+   "entryID": "darkgrey",
+   "hex": "#A9A9A9"
+  },
+  {
+   "entryID": "darkkhaki",
+   "hex": "#BDB76B"
+  },
+  {
+   "entryID": "darkmagenta",
+   "hex": "#8B008B"
+  },
+  {
+   "entryID": "darkolivegreen",
+   "hex": "#556B2F"
+  },
+  {
+   "entryID": "darkorange",
+   "hex": "#FF8C00"
+  },
+  {
+   "entryID": "darkorchid",
+   "hex": "#9932CC"
+  },
+  {
+   "entryID": "darkred",
+   "hex": "#8B0000"
+  },
+  {
+   "entryID": "darksalmon",
+   "hex": "#E9967A"
+  },
+  {
+   "entryID": "darkseagreen",
+   "hex": "#8FBC8F"
+  },
+  {
+   "entryID": "darkslateblue",
+   "hex": "#483D8B"
+  },
+  {
+   "entryID": "darkslategray",
+   "hex": "#2F4F4F"
+  },
+  {
+   "entryID": "darkslategrey",
+   "hex": "#2F4F4F"
+  },
+  {
+   "entryID": "darkturquoise",
+   "hex": "#00CED1"
+  },
+  {
+   "entryID": "darkviolet",
+   "hex": "#9400D3"
+  },
+  {
+   "entryID": "deeppink",
+   "hex": "#FF1493"
+  },
+  {
+   "entryID": "deepskyblue",
+   "hex": "#00BFFF"
+  },
+  {
+   "entryID": "dimgray",
+   "hex": "#696969"
+  },
+  {
+   "entryID": "dimgrey",
+   "hex": "#696969"
+  },
+  {
+   "entryID": "dodgerblue",
+   "hex": "#1E90FF"
+  },
+  {
+   "entryID": "firebrick",
+   "hex": "#B22222"
+  },
+  {
+   "entryID": "floralwhite",
+   "hex": "#FFFAF0"
+  },
+  {
+   "entryID": "forestgreen",
+   "hex": "#228B22"
+  },
+  {
+   "entryID": "fuchsia",
+   "hex": "#FF00FF"
+  },
+  {
+   "entryID": "gainsboro",
+   "hex": "#DCDCDC"
+  },
+  {
+   "entryID": "ghostwhite",
+   "hex": "#F8F8FF"
+  },
+  {
+   "entryID": "gold",
+   "hex": "#FFD700"
+  },
+  {
+   "entryID": "goldenrod",
+   "hex": "#DAA520"
+  },
+  {
+   "entryID": "gray",
+   "hex": "#808080"
+  },
+  {
+   "entryID": "green",
+   "hex": "#008000"
+  },
+  {
+   "entryID": "greenyellow",
+   "hex": "#ADFF2F"
+  },
+  {
+   "entryID": "grey",
+   "hex": "#808080"
+  },
+  {
+   "entryID": "honeydew",
+   "hex": "#F0FFF0"
+  },
+  {
+   "entryID": "hotpink",
+   "hex": "#FF69B4"
+  },
+  {
+   "entryID": "indianred",
+   "hex": "#CD5C5C"
+  },
+  {
+   "entryID": "indigo",
+   "hex": "#4B0082"
+  },
+  {
+   "entryID": "ivory",
+   "hex": "#FFFFF0"
+  },
+  {
+   "entryID": "khaki",
+   "hex": "#F0E68C"
+  },
+  {
+   "entryID": "lavender",
+   "hex": "#E6E6FA"
+  },
+  {
+   "entryID": "lavenderblush",
+   "hex": "#FFF0F5"
+  },
+  {
+   "entryID": "lawngreen",
+   "hex": "#7CFC00"
+  },
+  {
+   "entryID": "lemonchiffon",
+   "hex": "#FFFACD"
+  },
+  {
+   "entryID": "lightblue",
+   "hex": "#ADD8E6"
+  },
+  {
+   "entryID": "lightcoral",
+   "hex": "#F08080"
+  },
+  {
+   "entryID": "lightcyan",
+   "hex": "#E0FFFF"
+  },
+  {
+   "entryID": "lightgoldenrodyellow",
+   "hex": "#FAFAD2"
+  },
+  {
+   "entryID": "lightgray",
+   "hex": "#D3D3D3"
+  },
+  {
+   "entryID": "lightgreen",
+   "hex": "#90EE90"
+  },
+  {
+   "entryID": "lightgrey",
+   "hex": "#D3D3D3"
+  },
+  {
+   "entryID": "lightpink",
+   "hex": "#FFB6C1"
+  },
+  {
+   "entryID": "lightsalmon",
+   "hex": "#FFA07A"
+  },
+  {
+   "entryID": "lightseagreen",
+   "hex": "#20B2AA"
+  },
+  {
+   "entryID": "lightskyblue",
+   "hex": "#87CEFA"
+  },
+  {
+   "entryID": "lightslategray",
+   "hex": "#778899"
+  },
+  {
+   "entryID": "lightslategrey",
+   "hex": "#778899"
+  },
+  {
+   "entryID": "lightsteelblue",
+   "hex": "#B0C4DE"
+  },
+  {
+   "entryID": "lightyellow",
+   "hex": "#FFFFE0"
+  },
+  {
+   "entryID": "lime",
+   "hex": "#00FF00"
+  },
+  {
+   "entryID": "limegreen",
+   "hex": "#32CD32"
+  },
+  {
+   "entryID": "linen",
+   "hex": "#FAF0E6"
+  },
+  {
+   "entryID": "magenta",
+   "hex": "#FF00FF"
+  },
+  {
+   "entryID": "maroon",
+   "hex": "#800000"
+  },
+  {
+   "entryID": "mediumaquamarine",
+   "hex": "#66CDAA"
+  },
+  {
+   "entryID": "mediumblue",
+   "hex": "#0000CD"
+  },
+  {
+   "entryID": "mediumorchid",
+   "hex": "#BA55D3"
+  },
+  {
+   "entryID": "mediumpurple",
+   "hex": "#9370DB"
+  },
+  {
+   "entryID": "mediumseagreen",
+   "hex": "#3CB371"
+  },
+  {
+   "entryID": "mediumslateblue",
+   "hex": "#7B68EE"
+  },
+  {
+   "entryID": "mediumspringgreen",
+   "hex": "#00FA9A"
+  },
+  {
+   "entryID": "mediumturquoise",
+   "hex": "#48D1CC"
+  },
+  {
+   "entryID": "mediumvioletred",
+   "hex": "#C71585"
+  },
+  {
+   "entryID": "midnightblue",
+   "hex": "#191970"
+  },
+  {
+   "entryID": "mintcream",
+   "hex": "#F5FFFA"
+  },
+  {
+   "entryID": "mistyrose",
+   "hex": "#FFE4E1"
+  },
+  {
+   "entryID": "moccasin",
+   "hex": "#FFE4B5"
+  },
+  {
+   "entryID": "navajowhite",
+   "hex": "#FFDEAD"
+  },
+  {
+   "entryID": "navy",
+   "hex": "#000080"
+  },
+  {
+   "entryID": "oldlace",
+   "hex": "#FDF5E6"
+  },
+  {
+   "entryID": "olive",
+   "hex": "#808000"
+  },
+  {
+   "entryID": "olivedrab",
+   "hex": "#6B8E23"
+  },
+  {
+   "entryID": "orange",
+   "hex": "#FFA500"
+  },
+  {
+   "entryID": "orangered",
+   "hex": "#FF4500"
+  },
+  {
+   "entryID": "orchid",
+   "hex": "#DA70D6"
+  },
+  {
+   "entryID": "palegoldenrod",
+   "hex": "#EEE8AA"
+  },
+  {
+   "entryID": "palegreen",
+   "hex": "#98FB98"
+  },
+  {
+   "entryID": "paleturquoise",
+   "hex": "#AFEEEE"
+  },
+  {
+   "entryID": "palevioletred",
+   "hex": "#DB7093"
+  },
+  {
+   "entryID": "papayawhip",
+   "hex": "#FFEFD5"
+  },
+  {
+   "entryID": "peachpuff",
+   "hex": "#FFDAB9"
+  },
+  {
+   "entryID": "peru",
+   "hex": "#CD853F"
+  },
+  {
+   "entryID": "pink",
+   "hex": "#FFC0CB"
+  },
+  {
+   "entryID": "plum",
+   "hex": "#DDA0DD"
+  },
+  {
+   "entryID": "powderblue",
+   "hex": "#B0E0E6"
+  },
+  {
+   "entryID": "purple",
+   "hex": "#800080"
+  },
+  {
+   "entryID": "rebeccapurple",
+   "hex": "#663399"
+  },
+  {
+   "entryID": "red",
+   "hex": "#FF0000"
+  },
+  {
+   "entryID": "rosybrown",
+   "hex": "#BC8F8F"
+  },
+  {
+   "entryID": "royalblue",
+   "hex": "#4169E1"
+  },
+  {
+   "entryID": "saddlebrown",
+   "hex": "#8B4513"
+  },
+  {
+   "entryID": "salmon",
+   "hex": "#FA8072"
+  },
+  {
+   "entryID": "sandybrown",
+   "hex": "#F4A460"
+  },
+  {
+   "entryID": "seagreen",
+   "hex": "#2E8B57"
+  },
+  {
+   "entryID": "seashell",
+   "hex": "#FFF5EE"
+  },
+  {
+   "entryID": "sienna",
+   "hex": "#A0522D"
+  },
+  {
+   "entryID": "silver",
+   "hex": "#C0C0C0"
+  },
+  {
+   "entryID": "skyblue",
+   "hex": "#87CEEB"
+  },
+  {
+   "entryID": "slateblue",
+   "hex": "#6A5ACD"
+  },
+  {
+   "entryID": "slategray",
+   "hex": "#708090"
+  },
+  {
+   "entryID": "slategrey",
+   "hex": "#708090"
+  },
+  {
+   "entryID": "snow",
+   "hex": "#FFFAFA"
+  },
+  {
+   "entryID": "springgreen",
+   "hex": "#00FF7F"
+  },
+  {
+   "entryID": "steelblue",
+   "hex": "#4682B4"
+  },
+  {
+   "entryID": "tan",
+   "hex": "#D2B48C"
+  },
+  {
+   "entryID": "teal",
+   "hex": "#008080"
+  },
+  {
+   "entryID": "thistle",
+   "hex": "#D8BFD8"
+  },
+  {
+   "entryID": "tomato",
+   "hex": "#FF6347"
+  },
+  {
+   "entryID": "turquoise",
+   "hex": "#40E0D0"
+  },
+  {
+   "entryID": "violet",
+   "hex": "#EE82EE"
+  },
+  {
+   "entryID": "wheat",
+   "hex": "#F5DEB3"
+  },
+  {
+   "entryID": "white",
+   "hex": "#FFFFFF"
+  },
+  {
+   "entryID": "whitesmoke",
+   "hex": "#F5F5F5"
+  },
+  {
+   "entryID": "yellow",
+   "hex": "#FFFF00"
+  },
+  {
+   "entryID": "yellowgreen",
+   "hex": "#9ACD32"
+  }
+ ]
+}

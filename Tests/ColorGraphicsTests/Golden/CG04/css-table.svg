@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="360" viewBox="0 0 820 360" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg03c.1" data-profile="color-table" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
+<title id="cg-title">Colour table with 5 rows</title>
+<desc id="cg-desc">1. Rebecca Purple (css-rebeccapurple) #663399 css-named-color css-color-4 rebeccapurple&#10;2. Steel Blue (css-steelblue) #4682B4 css-named-color css-color-4 steelblue&#10;3. Gray (css-gray) #808080 css-named-color css-color-4 gray&#10;4. Grey (css-grey) #808080 css-named-color css-color-4 grey&#10;5. Navy (CSS 3 edition) (css-navy-level3) unavailable css-named-color css-color-3 navy</desc>
+<defs>
+<pattern id="cg-unavailable" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#F3F4F6"/><line x1="0" y1="0" x2="0" y2="8" stroke="#AEB6BF" stroke-width="3"/></pattern>
+</defs>
+<text x="24" y="41" font-size="11" font-weight="bold" fill="#59636E">Swatch</text>
+<text x="80" y="41" font-size="11" font-weight="bold" fill="#59636E">Name</text>
+<text x="232.74" y="41" font-size="11" font-weight="bold" fill="#59636E">Hex</text>
+<text x="321.04" y="41" font-size="11" font-weight="bold" fill="#59636E">Catalogue</text>
+<text x="543.77" y="41" font-size="11" font-weight="bold" fill="#59636E">Entry</text>
+<text x="653.57" y="41" font-size="11" font-weight="bold" fill="#59636E">Resolution</text>
+<line x1="24" y1="50" x2="796" y2="50" stroke="#1F2328" stroke-width="1" stroke-opacity="0.6"/>
+<g id="cg-row-1-css-rebeccapurple" data-row="1" data-swatch-id="css-rebeccapurple" data-name="Rebecca Purple" data-hex="#663399" data-catalog="css-named-color@css-color-4/rebeccapurple">
+  <title>Rebecca Purple (css-rebeccapurple) #663399 css-named-color css-color-4 rebeccapurple</title>
+  <rect x="24" y="54" width="44" height="28" rx="4" fill="#663399" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="80" y="72.2" font-size="12" fill="#1F2328">Rebecca Purple</text>
+  <text x="232.74" y="72.2" font-size="12" fill="#1F2328">#663399</text>
+  <text x="321.04" y="72.2" font-size="12" fill="#1F2328">css-named-color ed. css-color-4</text>
+  <text x="543.77" y="72.2" font-size="12" fill="#1F2328">rebeccapurple</text>
+  <text x="653.57" y="72.2" font-size="12" fill="#1F2328">catalogue definition</text>
+  <line x1="24" y1="86" x2="796" y2="86" stroke="#D0D7DE" stroke-width="1"/>
+</g>
+<g id="cg-row-2-css-steelblue" data-row="2" data-swatch-id="css-steelblue" data-name="Steel Blue" data-hex="#4682B4" data-catalog="css-named-color@css-color-4/steelblue">
+  <title>Steel Blue (css-steelblue) #4682B4 css-named-color css-color-4 steelblue</title>
+  <rect x="24" y="90" width="44" height="28" rx="4" fill="#4682B4" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="80" y="108.2" font-size="12" fill="#1F2328">Steel Blue</text>
+  <text x="232.74" y="108.2" font-size="12" fill="#1F2328">#4682B4</text>
+  <text x="321.04" y="108.2" font-size="12" fill="#1F2328">css-named-color ed. css-color-4</text>
+  <text x="543.77" y="108.2" font-size="12" fill="#1F2328">steelblue</text>
+  <text x="653.57" y="108.2" font-size="12" fill="#1F2328">catalogue definition</text>
+  <line x1="24" y1="122" x2="796" y2="122" stroke="#D0D7DE" stroke-width="1"/>
+</g>
+<g id="cg-row-3-css-gray" data-row="3" data-swatch-id="css-gray" data-name="Gray" data-hex="#808080" data-catalog="css-named-color@css-color-4/gray">
+  <title>Gray (css-gray) #808080 css-named-color css-color-4 gray</title>
+  <rect x="24" y="126" width="44" height="28" rx="4" fill="#808080" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="80" y="144.2" font-size="12" fill="#1F2328">Gray</text>
+  <text x="232.74" y="144.2" font-size="12" fill="#1F2328">#808080</text>
+  <text x="321.04" y="144.2" font-size="12" fill="#1F2328">css-named-color ed. css-color-4</text>
+  <text x="543.77" y="144.2" font-size="12" fill="#1F2328">gray</text>
+  <text x="653.57" y="144.2" font-size="12" fill="#1F2328">catalogue definition</text>
+  <line x1="24" y1="158" x2="796" y2="158" stroke="#D0D7DE" stroke-width="1"/>
+</g>
+<g id="cg-row-4-css-grey" data-row="4" data-swatch-id="css-grey" data-name="Grey" data-hex="#808080" data-catalog="css-named-color@css-color-4/grey">
+  <title>Grey (css-grey) #808080 css-named-color css-color-4 grey</title>
+  <rect x="24" y="162" width="44" height="28" rx="4" fill="#808080" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="80" y="180.2" font-size="12" fill="#1F2328">Grey</text>
+  <text x="232.74" y="180.2" font-size="12" fill="#1F2328">#808080</text>
+  <text x="321.04" y="180.2" font-size="12" fill="#1F2328">css-named-color ed. css-color-4</text>
+  <text x="543.77" y="180.2" font-size="12" fill="#1F2328">grey</text>
+  <text x="653.57" y="180.2" font-size="12" fill="#1F2328">catalogue definition</text>
+  <line x1="24" y1="194" x2="796" y2="194" stroke="#D0D7DE" stroke-width="1"/>
+</g>
+<g id="cg-row-5-css-navy-level3" data-row="5" data-swatch-id="css-navy-level3" data-name="Navy (CSS 3 edition)" data-resolution="unavailable" data-catalog="css-named-color@css-color-3/navy">
+  <title>Navy (CSS 3 edition) (css-navy-level3) unavailable css-named-color css-color-3 navy</title>
+  <rect x="24" y="198" width="44" height="28" rx="4" fill="url(#cg-unavailable)" data-unavailable="true" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="80" y="216.2" font-size="12" fill="#1F2328">Navy (CSS 3 edition)</text>
+  <text x="232.74" y="216.2" font-size="12" fill="#1F2328">no preview</text>
+  <text x="321.04" y="216.2" font-size="12" fill="#1F2328">css-named-color ed. css-color-3</text>
+  <text x="543.77" y="216.2" font-size="12" fill="#1F2328">navy</text>
+  <text x="653.57" y="216.2" font-size="12" fill="#1F2328">unavailable</text>
+  <line x1="24" y1="230" x2="796" y2="230" stroke="#D0D7DE" stroke-width="1"/>
+</g>
+</svg>

@@ -1,6 +1,6 @@
-# CG01–CG03C — As built
+# CG01–CG04 — As built
 
-2026-12-19, extended 2026-12-20 with CG02B, CG03, CG03B and CG03C · Executable waves of the [qualification plan](Qualification.md) and its [R1 extension](Qualification-R1.md). R0/R1 design documents, catalogues and examples are unchanged; this note records what is implemented and what is still open.
+2026-12-19, extended 2026-12-20 with CG02B, CG03, CG03B, CG03C and CG04 · Executable waves of the [qualification plan](Qualification.md) and its [R1 extension](Qualification-R1.md). R0/R1 design documents, catalogues and examples are unchanged; this note records what is implemented and what is still open.
 
 ## Package
 
@@ -61,13 +61,20 @@ Proportion strips with an `imagePopulation` basis are now re-counted when the im
 
 Engine version is now `color-graphics-cg03c.1`. Label fields are checked per profile (`share`, `count`, `position`, `index`, `hue` only where they apply).
 
+## CG04 catalogues and DTCG (2026-12-20)
+
+- **Bound catalogues.** `ColorCatalog` (namespace, exact edition, entry kind, pinned sources with integrity, rights, entries) is bound in `ColorContext.catalogs`. A reference without its own preview resolves against exactly its namespace and edition: `definition` entries are colours (resolution text "catalogue definition", measured by contrast), `preview` entries are previews; another edition of the same namespace gives a `catalog-edition-mismatch` warning and stays unavailable; a missing entry is `unknown-catalog-entry`; conditions the catalogue does not record stay unavailable. Unpinned sources (`missing-provenance`) and values in a reference-only catalogue (`rights-not-admitted`) are rejected. Wire form: [Catalogs/README.md](../Catalogs/README.md).
+- **CSS named colours.** Built-in catalogue `css-named-color` / `css-color-4` with 148 entries, imported deterministically from W3C webref 8.8.4 (names) and color-name 2.1.1 (values), both pinned by npm integrity; the importer fails if the name sets differ. A manifest locks the file by SHA-256 (`tools/check_catalog_locks.py` in CI). No commercial catalogue data.
+- **DTCG 2025.10 adapter** (`DTCG`): token documents → swatches (dotted path IDs, `$type` inherited from groups, curly aliases with cycle/depth checks, alias tokens recorded as `{path}` sources, non-colour tokens skipped and counted); resolver documents (inline `sets`, `modifiers`, `resolutionOrder`) → one role mode per modifier context, role tokens under a chosen group (role aliases stay aliases, literal role values become `path@context` swatches, swatches differing per context become `path@context`). Rejected: non-sRGB spaces, `none` components, alpha ≠ 1, hex not matching components, JSON-pointer `$ref`, external sources. Export writes swatches as colour tokens (8-bit values exact) and modes as a resolver with modifier `mode`; catalogue references keep their identity in `$extensions["org.thorfuchs.color-graphics"]`, references without a colour are skipped with a note. Deterministic text output (sorted keys). CLI: `--export-dtcg`, `--bind css-named-color`.
+- **Examples**: `Examples/CG04` (context of CSS references, fictional "Harbour" DTCG resolver with light/dark, five requests; goldens in `Tests/ColorGraphicsTests/Golden/CG04`).
+
 ## Evidence
 
-- `swift test` (Swift 6.4.2, Linux): 70 tests in 15 suites, including independent codec vectors (all 256 channel values, endpoints, `#1F5287` → 31/82/135), opacity vectors (encoded 0.5 → 128; linear 0.5 → 0.7353570 → 188), strict decoding and reference failures, role/alias/mode cases, frame containment of every element and byte-equal goldens for all 42 Simple/Advanced/Showcase specimens of the fourteen admitted profiles; CG03 adds independent vectors for encoded and linear-light interpolation, HSL forward/inverse, end policies, backwards spans and every negative case listed above; CG03B/C add histogram ties, alpha and region cases, pinned median-cut vectors, population re-counting, and contrast vectors (21:1, 1:1, symmetry, #767676/#777777 on white = 4.54/4.47, truncation at the 4.5 threshold) (`Tests/ColorGraphicsTests/Golden`, refresh with `UPDATE_GOLDEN=1 swift test` and review the diff).
+- `swift test` (Swift 6.4.2, Linux): 80 tests in 18 suites, including independent codec vectors (all 256 channel values, endpoints, `#1F5287` → 31/82/135), opacity vectors (encoded 0.5 → 128; linear 0.5 → 0.7353570 → 188), strict decoding and reference failures, role/alias/mode cases, frame containment of every element and byte-equal goldens for all 42 Simple/Advanced/Showcase specimens of the fourteen admitted profiles; CG03 adds independent vectors for encoded and linear-light interpolation, HSL forward/inverse, end policies, backwards spans and every negative case listed above; CG03B/C add histogram ties, alpha and region cases, pinned median-cut vectors, population re-counting, and contrast vectors (21:1, 1:1, symmetry, #767676/#777777 on white = 4.54/4.47, truncation at the 4.5 threshold); CG04 adds the CSS lock and independent named-colour values, edition and entry failures, preview catalogues, DTCG failures and an exact export/import round trip of the R1 context, plus 5 CG04 goldens (`Tests/ColorGraphicsTests/Golden`, refresh with `UPDATE_GOLDEN=1 swift test` and review the diff).
 - Visual review of all 42 renders (Chromium). CI (`.github/workflows/cg02.yml`) runs the catalogue validators, Linux tests and renders, and macOS tests plus an iOS Simulator build.
 
 ## Open
 
-- Image decoding stays on the host (ICC, orientation, formats); CG04 catalogues and DTCG, CG05 renderer qualification (PDF, real fonts, DiagramKit adapter) and the colour-vision preview.
+- Image decoding stays on the host (ICC, orientation, formats). Further palette packs (ColorBrewer, Open Color, Tailwind) need their own rights review and lock; CG05 renderer qualification (PDF, real fonts, DiagramKit adapter) and the colour-vision preview.
 - Text is measured with Helvetica metrics and written with a Helvetica/Arial stack; real fonts from Swift-Fonts/Swift-Typography wait for the shared font-provider API.
 - The scene's neutral sheet colours (ink, rules) are fixed constants; design-token styling of the frame comes with the DiagramKit/DesignTokens integration. Swatch colours themselves are never restyled.

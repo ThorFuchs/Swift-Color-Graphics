@@ -138,7 +138,7 @@ extension ColorContext {
     /// Decodes swatches, role schemas and modes from a context document.
     /// Keys in `ignoring` (such as a fixture's specimen list) are skipped.
     public static func decode(_ json: JSONValue, ignoring: Set<String> = []) throws(ColorGraphicsError) -> ColorContext {
-        let o = try JSONReader(json, at: "").object(allowed: Set(["swatches", "roleSchemas", "roleModes", "images"]).union(ignoring))
+        let o = try JSONReader(json, at: "").object(allowed: Set(["swatches", "roleSchemas", "roleModes", "images", "catalogs"]).union(ignoring))
         var swatches: [Swatch] = []
         for s in try o.required("swatches").array(maximum: ColorGraphicsLimits.maximumSwatches) { swatches.append(try decodeSwatch(s)) }
         var schemas: [RoleSchema] = []
@@ -149,7 +149,9 @@ extension ColorContext {
         if !ignoring.contains("images") {
             for i in try o.optional("images")?.array(maximum: 64) ?? [] { images.append(try BoundImage.decode(i)) }
         }
-        return try ColorContext(swatches: swatches, roleSchemas: schemas, roleModes: modes, images: images)
+        var catalogs: [ColorCatalog] = []
+        for c in try o.optional("catalogs")?.array(maximum: 16) ?? [] { catalogs.append(try ColorCatalog.decode(c)) }
+        return try ColorContext(swatches: swatches, roleSchemas: schemas, roleModes: modes, images: images, catalogs: catalogs)
     }
 
     static func decodeColor(_ r: JSONReader) throws(ColorGraphicsError) -> Color {
@@ -204,6 +206,11 @@ extension ColorContext {
             throw ColorGraphicsError(.invalidValue, at: r.path, "a swatch has exactly one of \"color\" and \"catalogRef\"")
         }
         return Swatch(id: id, name: try o.optional("name")?.string(), value: value, source: source)
+    }
+
+    /// Decodes one role schema document.
+    public static func decodeRoleSchema(_ json: JSONValue) throws(ColorGraphicsError) -> RoleSchema {
+        try decodeSchema(JSONReader(json, at: ""))
     }
 
     static func decodeSchema(_ r: JSONReader) throws(ColorGraphicsError) -> RoleSchema {

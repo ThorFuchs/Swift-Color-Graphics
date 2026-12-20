@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg03c.1" data-profile="color-theme-matrix" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
+<title id="cg-title">Theme matrix of harbour-ui v1: light, dark</title>
+<desc id="cg-desc">light: Primary Harbour 500 (color.harbour.500) #1F5287&#10;dark: Primary Harbour 100 (color.harbour.100) #E6EEF6&#10;light: On Primary White (color.white) #FFFFFF&#10;dark: On Primary Harbour 800 (color.harbour.800) #143357&#10;light: Accent Coral (color.coral) #C9553D&#10;dark: Accent Coral (color.coral) #C9553D&#10;light: Surface Sand 100 (color.sand.100) #F6F1E7&#10;dark: Surface (no name) (role.surface@dark) #10161C&#10;light: On Surface Ink (color.ink) #171F26&#10;dark: On Surface Harbour 100 (color.harbour.100) #E6EEF6&#10;light: Outline Ink (color.ink) #171F26 alias of onSurface&#10;dark: Outline Sand 700 (color.sand.700) #6B5B3E</desc>
+<text x="133.49" y="42" font-size="13" font-weight="bold" fill="#1F2328">light</text>
+<text x="441.75" y="42" font-size="13" font-weight="bold" fill="#1F2328">dark</text>
+<line x1="24" y1="50" x2="736" y2="50" stroke="#1F2328" stroke-width="1" stroke-opacity="0.6"/>
+<text x="24" y="85" font-size="12.5" font-weight="bold" fill="#1F2328">Primary</text>
+<text x="24" y="99" font-size="11.5" fill="#59636E">Brand</text>
+<g id="cg-cell-light-primary" data-role="primary" data-mode="light" data-required="true" data-swatch-id="color.harbour.500" data-name="Harbour 500" data-hex="#1F5287">
+  <title>light: Primary Harbour 500 (color.harbour.500) #1F5287</title>
+  <rect x="133.49" y="59" width="56" height="54" rx="4" fill="#1F5287" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="199.49" y="89.4" font-size="12" font-weight="bold" fill="#1F2328">#1F5287</text>
+</g>
+<g id="cg-cell-dark-primary" data-role="primary" data-mode="dark" data-required="true" data-swatch-id="color.harbour.100" data-name="Harbour 100" data-hex="#E6EEF6">
+  <title>dark: Primary Harbour 100 (color.harbour.100) #E6EEF6</title>
+  <rect x="441.75" y="59" width="56" height="54" rx="4" fill="#E6EEF6" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="507.75" y="89.4" font-size="12" font-weight="bold" fill="#1F2328">#E6EEF6</text>
+</g>
+<line x1="24" y1="118" x2="736" y2="118" stroke="#D0D7DE" stroke-width="1"/>
+<text x="24" y="149" font-size="12.5" font-weight="bold" fill="#1F2328">On Primary</text>
+<text x="24" y="163" font-size="11.5" fill="#59636E">Brand</text>
+<g id="cg-cell-light-onPrimary" data-role="onPrimary" data-mode="light" data-required="true" data-swatch-id="color.white" data-name="White" data-hex="#FFFFFF">
+  <title>light: On Primary White (color.white) #FFFFFF</title>
+  <rect x="133.49" y="123" width="56" height="54" rx="4" fill="#FFFFFF" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="199.49" y="153.4" font-size="12" font-weight="bold" fill="#1F2328">#FFFFFF</text>
+</g>
+<g id="cg-cell-dark-onPrimary" data-role="onPrimary" data-mode="dark" data-required="true" data-swatch-id="color.harbour.800" data-name="Harbour 800" data-hex="#143357">
+  <title>dark: On Primary Harbour 800 (color.harbour.800) #143357</title>
+  <rect x="441.75" y="123" width="56" height="54" rx="4" fill="#143357" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="507.75" y="153.4" font-size="12" font-weight="bold" fill="#1F2328">#143357</text>
+</g>
+<line x1="24" y1="182" x2="736" y2="182" stroke="#D0D7DE" stroke-width="1"/>
+<text x="24" y="213" font-size="12.5" font-weight="bold" fill="#1F2328">Accent</text>
+<text x="24" y="227" font-size="11.5" fill="#59636E">Brand · optional</text>
+<g id="cg-cell-light-accent" data-role="accent" data-mode="light" data-required="false" data-swatch-id="color.coral" data-name="Coral" data-hex="#C9553D">
+  <title>light: Accent Coral (color.coral) #C9553D</title>
+  <rect x="133.49" y="187" width="56" height="54" rx="4" fill="#C9553D" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="199.49" y="217.4" font-size="12" font-weight="bold" fill="#1F2328">#C9553D</text>
+</g>
+<g id="cg-cell-dark-accent" data-role="accent" data-mode="dark" data-required="false" data-swatch-id="color.coral" data-name="Coral" data-hex="#C9553D">
+  <title>dark: Accent Coral (color.coral) #C9553D</title>
+  <rect x="441.75" y="187" width="56" height="54" rx="4" fill="#C9553D" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="507.75" y="217.4" font-size="12" font-weight="bold" fill="#1F2328">#C9553D</text>
+</g>
+<line x1="24" y1="246" x2="736" y2="246" stroke="#D0D7DE" stroke-width="1"/>
+<text x="24" y="277" font-size="12.5" font-weight="bold" fill="#1F2328">Surface</text>
+<text x="24" y="291" font-size="11.5" fill="#59636E">Surface</text>
+<g id="cg-cell-light-surface" data-role="surface" data-mode="light" data-required="true" data-swatch-id="color.sand.100" data-name="Sand 100" data-hex="#F6F1E7">
+  <title>light: Surface Sand 100 (color.sand.100) #F6F1E7</title>
+  <rect x="133.49" y="251" width="56" height="54" rx="4" fill="#F6F1E7" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="199.49" y="281.4" font-size="12" font-weight="bold" fill="#1F2328">#F6F1E7</text>
+</g>
+<g id="cg-cell-dark-surface" data-role="surface" data-mode="dark" data-required="true" data-swatch-id="role.surface@dark" data-hex="#10161C">
+  <title>dark: Surface (no name) (role.surface@dark) #10161C</title>
+  <rect x="441.75" y="251" width="56" height="54" rx="4" fill="#10161C" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="507.75" y="281.4" font-size="12" font-weight="bold" fill="#1F2328">#10161C</text>
+</g>
+<line x1="24" y1="310" x2="736" y2="310" stroke="#D0D7DE" stroke-width="1"/>
+<text x="24" y="341" font-size="12.5" font-weight="bold" fill="#1F2328">On Surface</text>
+<text x="24" y="355" font-size="11.5" fill="#59636E">Surface</text>
+<g id="cg-cell-light-onSurface" data-role="onSurface" data-mode="light" data-required="true" data-swatch-id="color.ink" data-name="Ink" data-hex="#171F26">
+  <title>light: On Surface Ink (color.ink) #171F26</title>
+  <rect x="133.49" y="315" width="56" height="54" rx="4" fill="#171F26" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="199.49" y="345.4" font-size="12" font-weight="bold" fill="#1F2328">#171F26</text>
+</g>
+<g id="cg-cell-dark-onSurface" data-role="onSurface" data-mode="dark" data-required="true" data-swatch-id="color.harbour.100" data-name="Harbour 100" data-hex="#E6EEF6">
+  <title>dark: On Surface Harbour 100 (color.harbour.100) #E6EEF6</title>
+  <rect x="441.75" y="315" width="56" height="54" rx="4" fill="#E6EEF6" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="507.75" y="345.4" font-size="12" font-weight="bold" fill="#1F2328">#E6EEF6</text>
+</g>
+<line x1="24" y1="374" x2="736" y2="374" stroke="#D0D7DE" stroke-width="1"/>
+<text x="24" y="405" font-size="12.5" font-weight="bold" fill="#1F2328">Outline</text>
+<text x="24" y="419" font-size="11.5" fill="#59636E">Surface · optional</text>
+<g id="cg-cell-light-outline" data-role="outline" data-mode="light" data-required="false" data-alias-path="onSurface" data-swatch-id="color.ink" data-name="Ink" data-hex="#171F26">
+  <title>light: Outline Ink (color.ink) #171F26 alias of onSurface</title>
+  <rect x="133.49" y="379" width="56" height="54" rx="4" fill="#171F26" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="199.49" y="401.9" font-size="12" font-weight="bold" fill="#1F2328">#171F26</text>
+  <text x="199.49" y="417.43" font-size="11.5" fill="#59636E">alias of onSurface</text>
+</g>
+<g id="cg-cell-dark-outline" data-role="outline" data-mode="dark" data-required="false" data-swatch-id="color.sand.700" data-name="Sand 700" data-hex="#6B5B3E">
+  <title>dark: Outline Sand 700 (color.sand.700) #6B5B3E</title>
+  <rect x="441.75" y="379" width="56" height="54" rx="4" fill="#6B5B3E" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="507.75" y="409.4" font-size="12" font-weight="bold" fill="#1F2328">#6B5B3E</text>
+</g>
+<line x1="24" y1="438" x2="736" y2="438" stroke="#D0D7DE" stroke-width="1"/>
+</svg>
