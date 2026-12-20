@@ -23,6 +23,11 @@ public struct ResolvedSwatch: Hashable, Sendable {
     public let swatch: Swatch
     public let appearance: SwatchAppearance
 
+    public init(swatch: Swatch, appearance: SwatchAppearance) {
+        self.swatch = swatch
+        self.appearance = appearance
+    }
+
     /// The text for a label field. Absent data is stated, never guessed.
     public func text(_ field: LabelField) -> String {
         switch field {
@@ -50,7 +55,9 @@ public struct ResolvedSwatch: Hashable, Sendable {
             case .preview: return "preview only"
             case .unavailable: return "unavailable"
             }
-        case .role: return ""
+        case .role, .position, .index, .share, .count, .hue:
+            // Contextual fields: the projection supplies them.
+            return ""
         }
     }
 }
@@ -111,6 +118,15 @@ public struct ColorSpec: Hashable, Sendable {
         case table(rows: [ResolvedSwatch], columns: [TableColumn], pageSize: Int?)
         case roleBoard(schema: RoleSchema, mode: ResolvedMode, groups: [ResolvedRoleGroup], pairs: [ResolvedPair], labels: [LabelField])
         case themeMatrix(schema: RoleSchema, modes: [ResolvedMode], labels: [LabelField])
+        case proportionStrip(basis: ProportionBasis, denominator: Double, shares: [ResolvedShare], residual: Double,
+                             orientation: Orientation, labels: [LabelField])
+        case gradientBar(ResolvedGradient, orientation: Orientation, showStops: Bool, ticks: [Double])
+        case gradientSamples(ResolvedGradient, samples: [GradientSample], labels: [LabelField], orientation: Orientation)
+        case grid(cells: [[ResolvedSwatch?]], rowKeys: [String], columnKeys: [String], labels: [LabelField])
+        case toneScale(family: String, indexMeaning: String, steps: [ResolvedToneStep], orientation: Orientation, labels: [LabelField])
+        case hueWheel(entries: [HueEntry], relations: [HueRelation], radial: RadialPolicy, neutral: NeutralPolicy,
+                      hueGuide: Bool, labels: [LabelField])
+        case hueSpectrum(HueSpectrumInput, samples: [HueSample], layout: SpectrumLayout, labels: [LabelField], showGuide: Bool)
     }
 
     public let profile: ColorProfile
@@ -161,7 +177,7 @@ public enum ColorResolver {
             content = .themeMatrix(schema: schema, modes: modes, labels: labels)
 
         default:
-            throw ColorGraphicsError(.invalidValue, at: "/parameters", "parameters do not belong to \(request.profile.rawValue)")
+            content = try resolvePath(request, in: context, notes: &notes)
         }
         return ColorSpec(profile: request.profile, frame: request.frame, content: content, diagnostics: notes)
     }

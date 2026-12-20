@@ -51,7 +51,7 @@ func meta(_ g: SceneGroup, _ key: String) -> String? { g.metadata.first { $0.key
             let tiers = Self.admitted.filter { Self.profileName($0) == profile.rawValue }.map(\.tier)
             #expect(tiers.sorted() == ["advanced", "showcase", "simple"], "\(profile)")
         }
-        #expect(Self.admitted.count == 15)
+        #expect(Self.admitted.count == 36)
     }
 
     @Test func laterWavesAreReportedAsPlanned() {
@@ -90,7 +90,17 @@ func meta(_ g: SceneGroup, _ key: String) -> String? { g.metadata.first { $0.key
                     let x0 = t.anchor == .start ? t.x : t.anchor == .middle ? t.x - w / 2 : t.x - w
                     #expect(x0 >= -0.01 && x0 + w <= s.width + 0.01 && t.y <= s.height && t.y - t.size >= 0, "\(id) text \(t.text)")
                 case .line(let l):
-                    #expect(max(l.x1, l.x2) <= s.width + 0.01 && max(l.y1, l.y2) <= s.height + 0.01)
+                    #expect(min(l.x1, l.x2) >= -0.01 && min(l.y1, l.y2) >= -0.01 && max(l.x1, l.x2) <= s.width + 0.01 && max(l.y1, l.y2) <= s.height + 0.01, "\(id) line")
+                case .circle(let c):
+                    #expect(c.cx - c.r >= -0.01 && c.cy - c.r >= -0.01 && c.cx + c.r <= s.width + 0.01 && c.cy + c.r <= s.height + 0.01, "\(id) circle")
+                case .path(let p):
+                    for command in p.commands {
+                        switch command {
+                        case .move(let x, let y), .line(let x, let y), .arc(_, _, _, let x, let y):
+                            #expect(x >= -0.01 && y >= -0.01 && x <= s.width + 0.01 && y <= s.height + 0.01, "\(id) path")
+                        case .close: break
+                        }
+                    }
                 case .group(let g): check(g.children)
                 }
             }

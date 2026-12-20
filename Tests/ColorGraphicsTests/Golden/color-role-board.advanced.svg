@@ -1,7 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="620" viewBox="0 0 760 620" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg02.1" data-profile="color-role-board" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="620" viewBox="0 0 760 620" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg03.1" data-profile="color-role-board" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
 <title id="cg-title">Colour roles of brand v1, mode brand-incomplete</title>
 <desc id="cg-desc">Brand:&#10;Primary Ocean Blue (ocean) #1F5287&#10;On Primary White (white) #FFFFFF&#10;Primary Container Missing · required role&#10;On Primary Container Missing · required role&#10;Secondary Forest (forest) #30462B&#10;Accent Not assigned · optional role&#10;Surface:&#10;Surface Paper (paper) #FAFAF5&#10;On Surface Ink (ink) #171F26&#10;Outline Missing · required role&#10;Status:&#10;Error Missing · required role&#10;On Error Missing · required role&#10;Pairs:&#10;On Primary on Primary&#10;On Primary Container on Primary Container&#10;On Surface on Surface&#10;On Error on Error</desc>
-<defs><pattern id="cg-unavailable" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#F3F4F6"/><line x1="0" y1="0" x2="0" y2="8" stroke="#AEB6BF" stroke-width="3"/></pattern></defs>
+<defs>
+<pattern id="cg-unavailable" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#F3F4F6"/><line x1="0" y1="0" x2="0" y2="8" stroke="#AEB6BF" stroke-width="3"/></pattern>
+</defs>
 <text x="24" y="37" font-size="13" font-weight="bold" fill="#1F2328">Brand</text>
 <g id="cg-role-primary" data-role="primary" data-mode="brand-incomplete" data-required="true" data-swatch-id="ocean" data-name="Ocean Blue" data-hex="#1F5287">
   <title>Primary Ocean Blue (ocean) #1F5287</title>

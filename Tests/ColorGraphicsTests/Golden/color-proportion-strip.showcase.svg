@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="720" viewBox="0 0 480 720" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg03.1" data-profile="color-proportion-strip" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
+<title id="cg-title">Colour proportions: Deep Blue 40 %, Paper 35 %, Sage 15 %, Golden 5 %, unassigned 5 %</title>
+<desc id="cg-desc">Deep Blue 40 % (40 of 100)&#10;Paper 35 % (35 of 100)&#10;Sage 15 % (15 of 100)&#10;Golden 5 % (5 of 100)&#10;Unassigned 5 % (5 of 100)</desc>
+<defs>
+<pattern id="cg-unavailable" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#F3F4F6"/><line x1="0" y1="0" x2="0" y2="8" stroke="#AEB6BF" stroke-width="3"/></pattern>
+</defs>
+<text x="24" y="36.35" font-size="13" font-weight="bold" fill="#1F2328">Editorial guide target</text>
+<text x="24" y="51.45" font-size="11" fill="#59636E">Author target allocation of 100 · not a measurement</text>
+<g id="cg-share-1-deep" data-position="1" data-weight="40" data-denominator="100" data-swatch-id="deep" data-name="Deep Blue" data-hex="#143357">
+  <title>Deep Blue 40 % (40 of 100)</title>
+  <rect x="24" y="69" width="129.6" height="250.8" fill="#143357" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <line x1="157.6" y1="194.4" x2="169.6" y2="194.4" stroke="#D0D7DE" stroke-width="1"/>
+  <text x="175.6" y="190.75" font-size="13" font-weight="bold" fill="#1F2328">Deep Blue</text>
+  <text x="175.6" y="206.33" font-size="11.5" fill="#59636E">40 %</text>
+</g>
+<g id="cg-share-2-paper" data-position="2" data-weight="35" data-denominator="100" data-swatch-id="paper" data-name="Paper" data-hex="#FAFAF5">
+  <title>Paper 35 % (35 of 100)</title>
+  <rect x="24" y="319.8" width="129.6" height="219.45" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <line x1="157.6" y1="429.53" x2="169.6" y2="429.53" stroke="#D0D7DE" stroke-width="1"/>
+  <text x="175.6" y="425.88" font-size="13" font-weight="bold" fill="#1F2328">Paper</text>
+  <text x="175.6" y="441.45" font-size="11.5" fill="#59636E">35 %</text>
+</g>
+<g id="cg-share-3-sage" data-position="3" data-weight="15" data-denominator="100" data-swatch-id="sage" data-name="Sage" data-hex="#A3B29A">
+  <title>Sage 15 % (15 of 100)</title>
+  <rect x="24" y="539.25" width="129.6" height="94.05" fill="#A3B29A" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <line x1="157.6" y1="586.28" x2="169.6" y2="586.28" stroke="#D0D7DE" stroke-width="1"/>
+  <text x="175.6" y="582.63" font-size="13" font-weight="bold" fill="#1F2328">Sage</text>
+  <text x="175.6" y="598.2" font-size="11.5" fill="#59636E">15 %</text>
+</g>
+<g id="cg-share-4-gold" data-position="4" data-weight="5" data-denominator="100" data-swatch-id="gold" data-name="Golden" data-hex="#D9AC54">
+  <title>Golden 5 % (5 of 100)</title>
+  <rect x="24" y="633.3" width="129.6" height="31.35" fill="#D9AC54" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <line x1="157.6" y1="648.97" x2="169.6" y2="644" stroke="#D0D7DE" stroke-width="1"/>
+  <text x="175.6" y="640.35" font-size="13" font-weight="bold" fill="#1F2328">Golden</text>
+  <text x="175.6" y="655.93" font-size="11.5" fill="#59636E">5 %</text>
+</g>
+<g id="cg-residual" data-residual="5" data-denominator="100">
+  <title>Unassigned 5 % (5 of 100)</title>
+  <rect x="24" y="664.65" width="129.6" height="31.35" fill="url(#cg-unavailable)" data-unavailable="true" stroke="#59636E" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="88.8" y="683.12" font-size="8" font-weight="bold" text-anchor="middle" fill="#59636E">UNASSIGNED</text>
+  <line x1="157.6" y1="680.33" x2="169.6" y2="680" stroke="#D0D7DE" stroke-width="1"/>
+  <text x="175.6" y="676.35" font-size="13" font-weight="bold" fill="#1F2328">Unassigned</text>
+  <text x="175.6" y="691.93" font-size="11.5" fill="#59636E">5 %</text>
+</g>
+</svg>

@@ -8,6 +8,13 @@ public enum ColorProfile: String, Hashable, Sendable, CaseIterable, Codable {
     case table = "color-table"
     case roleBoard = "color-role-board"
     case themeMatrix = "color-theme-matrix"
+    case proportionStrip = "color-proportion-strip"
+    case gradientBar = "color-gradient-bar"
+    case gradientSamples = "color-gradient-samples"
+    case grid = "direct-color-grid"
+    case toneScale = "color-tone-scale"
+    case hueWheel = "color-hue-wheel"
+    case hueSpectrum = "color-hue-spectrum"
 
     /// The input kind the profile reads.
     public var inputKind: String {
@@ -17,14 +24,27 @@ public enum ColorProfile: String, Hashable, Sendable, CaseIterable, Codable {
         case .table: "colorTable"
         case .roleBoard: "roleBoard"
         case .themeMatrix: "themeMatrix"
+        case .proportionStrip: "colorProportion"
+        case .gradientBar, .gradientSamples: "gradient"
+        case .grid: "grid"
+        case .toneScale: "toneScale"
+        case .hueWheel: "hueWheel"
+        case .hueSpectrum: "hueSpectrum"
+        }
+    }
+
+    /// The wave that admitted the profile.
+    public var wave: String {
+        switch self {
+        case .swatch, .palette, .table, .roleBoard, .themeMatrix: "CG02"
+        case .proportionStrip: "CG02B"
+        case .gradientBar, .gradientSamples, .grid, .toneScale, .hueWheel, .hueSpectrum: "CG03"
         }
     }
 
     /// Catalogued profiles that are not implemented yet, with their wave.
     public static let planned: [String: String] = [
-        "color-gradient-bar": "CG03", "color-gradient-samples": "CG03", "direct-color-grid": "CG03",
-        "color-tone-scale": "CG03", "color-hue-wheel": "CG03", "color-hue-spectrum": "CG03",
-        "color-proportion-strip": "CG02B", "image-palette": "CG03B", "color-contrast-matrix": "CG03C",
+        "image-palette": "CG03B", "color-contrast-matrix": "CG03C",
         "color-vision-preview": "CG05",
     ]
 }
@@ -59,6 +79,16 @@ public struct ColorFrame: Hashable, Sendable {
 /// Text a swatch can be labelled with. Absent data is stated, never guessed.
 public enum LabelField: String, Hashable, Sendable, CaseIterable {
     case id, name, hex, rgb, catalog, entryID, resolution, role
+    /// Gradient parameter of a sample.
+    case position
+    /// Tone-scale key.
+    case index
+    /// Share of a proportion entry, in percent of the denominator.
+    case share
+    /// Weight of a proportion entry, in the units of the denominator.
+    case count
+    /// Hue angle in the declared model.
+    case hue
 }
 
 /// A named subset of a palette.
@@ -81,6 +111,12 @@ public enum ColorInput: Hashable, Sendable {
     case colorTable(swatches: [String])
     case roleBoard(schemaID: String, modeID: String)
     case themeMatrix(schemaID: String, modeIDs: [String])
+    case colorProportion(ProportionInput)
+    case gradient(GradientInput)
+    case grid(GridInput)
+    case toneScale(ToneScaleInput)
+    case hueWheel(HueWheelInput)
+    case hueSpectrum(HueSpectrumInput)
 
     public var kind: String {
         switch self {
@@ -89,6 +125,12 @@ public enum ColorInput: Hashable, Sendable {
         case .colorTable: "colorTable"
         case .roleBoard: "roleBoard"
         case .themeMatrix: "themeMatrix"
+        case .colorProportion: "colorProportion"
+        case .gradient: "gradient"
+        case .grid: "grid"
+        case .toneScale: "toneScale"
+        case .hueWheel: "hueWheel"
+        case .hueSpectrum: "hueSpectrum"
         }
     }
 }
@@ -123,6 +165,13 @@ public enum ColorParameters: Hashable, Sendable {
     case table(columns: [TableColumn], pageSize: Int?)
     case roleBoard(missingPolicy: MissingPolicy, groupOrder: [String]?, showPairs: Bool, labels: [LabelField])
     case themeMatrix(missingPolicy: MissingPolicy, labels: [LabelField])
+    case proportionStrip(orientation: Orientation, labels: [LabelField], showResidual: Bool)
+    case gradientBar(orientation: Orientation, showStops: Bool, ticks: [Double])
+    case gradientSamples(count: Int, rule: SampleRule, labels: [LabelField], orientation: Orientation)
+    case grid(labels: [LabelField])
+    case toneScale(orientation: Orientation, labels: [LabelField])
+    case hueWheel(radial: RadialPolicy, neutral: NeutralPolicy, hueGuide: Bool, labels: [LabelField])
+    case hueSpectrum(layout: SpectrumLayout, labels: [LabelField], showGuide: Bool)
 }
 
 /// One request to draw one colour graphic.
@@ -141,7 +190,9 @@ public struct ColorRequest: Hashable, Sendable {
                                      "profile \(profile.rawValue) reads \(profile.inputKind), not \(input.kind)")
         }
         let matches = switch (profile, parameters) {
-        case (.swatch, .swatch), (.palette, .palette), (.table, .table), (.roleBoard, .roleBoard), (.themeMatrix, .themeMatrix): true
+        case (.swatch, .swatch), (.palette, .palette), (.table, .table), (.roleBoard, .roleBoard), (.themeMatrix, .themeMatrix),
+             (.proportionStrip, .proportionStrip), (.gradientBar, .gradientBar), (.gradientSamples, .gradientSamples),
+             (.grid, .grid), (.toneScale, .toneScale), (.hueWheel, .hueWheel), (.hueSpectrum, .hueSpectrum): true
         default: false
         }
         guard matches else { throw ColorGraphicsError(.invalidValue, at: "/parameters", "parameters do not belong to \(profile.rawValue)") }

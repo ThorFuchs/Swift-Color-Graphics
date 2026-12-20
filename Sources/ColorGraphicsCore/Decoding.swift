@@ -65,6 +65,8 @@ extension ColorRequest {
         case "roleBoard":
             let o = try r.object(allowed: ["kind", "schemaID", "modeID"])
             return .roleBoard(schemaID: try o.required("schemaID").identifier(), modeID: try o.required("modeID").identifier())
+        case "colorProportion", "gradient", "grid", "toneScale", "hueWheel", "hueSpectrum":
+            return try decodePathInput(r, kind: kind)
         default:
             let o = try r.object(allowed: ["kind", "schemaID", "modeIDs"])
             let modes = try o.required("modeIDs")
@@ -96,14 +98,14 @@ extension ColorRequest {
         switch profile {
         case .swatch:
             let o = try r.object(allowed: ["labelFields", "chipShape"])
-            return .swatch(labels: try o.optional("labelFields").map { r throws(ColorGraphicsError) in try enumerations(r, LabelField.self) } ?? [.name, .hex],
+            return .swatch(labels: try labels(o.optional("labelFields"), allowed: swatchLabels, default: [.name, .hex]),
                            chipShape: try o.optional("chipShape")?.enumeration(ChipShape.self) ?? .rectangle)
         case .palette:
             let o = try r.object(allowed: ["layout", "labelFields"])
             var fallback = PaletteLayout.strip
             if case .palette(_, let groups) = input, !groups.isEmpty { fallback = .groups }
             return .palette(layout: try o.optional("layout")?.enumeration(PaletteLayout.self) ?? fallback,
-                            labels: try o.optional("labelFields").map { r throws(ColorGraphicsError) in try enumerations(r, LabelField.self) } ?? [.name, .hex])
+                            labels: try labels(o.optional("labelFields"), allowed: swatchLabels, default: [.name, .hex]))
         case .table:
             let o = try r.object(allowed: ["columns", "pageSize"])
             let columns = try o.optional("columns").map { r throws(ColorGraphicsError) in try enumerations(r, TableColumn.self) } ?? [.name, .swatch, .hex]
@@ -121,11 +123,13 @@ extension ColorRequest {
             if let g = o.optional("groupOrder") { order = try identifiers(g) }
             return .roleBoard(missingPolicy: try o.optional("missingPolicy")?.enumeration(MissingPolicy.self) ?? .strict,
                               groupOrder: order, showPairs: try o.optional("showPairs")?.bool() ?? false,
-                              labels: try o.optional("labelFields").map { r throws(ColorGraphicsError) in try enumerations(r, LabelField.self) } ?? [.role, .name, .hex])
+                              labels: try labels(o.optional("labelFields"), allowed: swatchLabels.union([.role]), default: [.role, .name, .hex]))
+        case .proportionStrip, .gradientBar, .gradientSamples, .grid, .toneScale, .hueWheel, .hueSpectrum:
+            return try decodePathParameters(r, profile: profile)
         case .themeMatrix:
             let o = try r.object(allowed: ["missingPolicy", "labelFields"])
             return .themeMatrix(missingPolicy: try o.optional("missingPolicy")?.enumeration(MissingPolicy.self) ?? .strict,
-                                labels: try o.optional("labelFields").map { r throws(ColorGraphicsError) in try enumerations(r, LabelField.self) } ?? [.role, .name, .hex])
+                                labels: try labels(o.optional("labelFields"), allowed: swatchLabels.union([.role]), default: [.role, .name, .hex]))
         }
     }
 }

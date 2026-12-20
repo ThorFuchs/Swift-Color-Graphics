@@ -2,7 +2,7 @@
 
 Native, offline-first static Color Graphics for documents, design guidelines, brand presentations and publications.
 
-**Status: CG01 + CG02 implemented (2026-12-19).** The Swift package resolves and renders the five core profiles (Swatch, Palette, Color Table, Role Board, Theme Matrix) to deterministic SVG, all three tiers each; see [CG01 + CG02 as built](Design/CG02-AsBuilt.md). The other ten catalogued profiles are designed (CG-R1, 2026-12-16) but not implemented. No color management beyond sRGB, no admitted external catalogue.
+**Status: CG01–CG03 implemented (2026-12-20).** The Swift package resolves and renders twelve of the fifteen catalogued profiles to deterministic SVG, all three tiers each: Swatch, Palette, Color Table, Role Board, Theme Matrix, Proportion Strip, Gradient Bar, Gradient Samples, Direct Color Grid, Tone Scale, Hue Wheel and Hue Spectrum; see [as built](Design/AsBuilt.md). Image Palette (CG03B), Contrast Matrix (CG03C) and Color-Vision Preview (CG05) are designed but not implemented. No color management beyond sRGB, no admitted external catalogue.
 
 Color is the subject of the visualization: swatches, palettes, continuous gradients and sampled gradients, direct color grids, explicit tone scales, hue wheels, color tables, semantic color-role boards and theme matrices, image palette boards, explicit color-proportion strips, digital hue spectra, contrast pair matrices and optional color-vision previews. Unlike a statistical color scale, the input already identifies colors or explicit color relations. Use one compositional renderer, not one engine per visualization or color vendor.
 
@@ -53,7 +53,7 @@ let svg = try SVGRenderer(idPrefix: "doc1-").render(scene)
 
 ```sh
 swift run color-graphics-render --catalog Examples/Catalog/R1/specimens.json --out /tmp/cg02
-swift test                      # includes 15 golden SVGs; UPDATE_GOLDEN=1 swift test to refresh
+swift test                      # includes 36 golden SVGs; UPDATE_GOLDEN=1 swift test to refresh
 ```
 
 Colour identity and conversion come from [Swift-Color](https://github.com/ThorFuchs/Swift-Color):

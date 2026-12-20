@@ -45,7 +45,7 @@ public enum SRGBCodec {
     }
 
     /// Output of already encoded components, without a further round trip.
-    static func value(color: Color, components: [Double]) -> SRGBValue {
+    public static func value(color: Color, components: [Double]) -> SRGBValue {
         // Snap to 1e-6 of a step first, so XYZ round-trip noise (~1e-13)
         // cannot move an exact half step such as 127.5 across the boundary.
         let bytes = components.map { UInt8((($0 * 255 * 1e6).rounded() / 1e6).rounded(.toNearestOrEven)) }
