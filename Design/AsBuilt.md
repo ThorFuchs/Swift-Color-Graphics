@@ -1,6 +1,6 @@
-# CG01–CG03 — As built
+# CG01–CG03C — As built
 
-2026-12-19, extended 2026-12-20 with CG02B and CG03 · Executable waves of the [qualification plan](Qualification.md) and its [R1 extension](Qualification-R1.md). R0/R1 design documents, catalogues and examples are unchanged; this note records what is implemented and what is still open.
+2026-12-19, extended 2026-12-20 with CG02B, CG03, CG03B and CG03C · Executable waves of the [qualification plan](Qualification.md) and its [R1 extension](Qualification-R1.md). R0/R1 design documents, catalogues and examples are unchanged; this note records what is implemented and what is still open.
 
 ## Package
 
@@ -39,7 +39,7 @@ Layout is deterministic: Helvetica Core 14 AFM widths (taken over from Swift-Com
 
 | Profile | Layouts | Notes |
 | --- | --- | --- |
-| `color-proportion-strip` | horizontal bar with legend, vertical bar with nudged labels | Entries + residual must equal the denominator (relative tolerance 1e-9); nothing is renormalised. A non-zero residual is a hatched "Unassigned" segment and cannot be hidden. Basis is stated: author target ("not a measurement") or measured image population with algorithm, region, alpha, sampling and denominator; the extraction itself is not re-run before CG03B (`unverified-population` note). |
+| `color-proportion-strip` | horizontal bar with legend, vertical bar with nudged labels | Entries + residual must equal the denominator (relative tolerance 1e-9); nothing is renormalised. A non-zero residual is a hatched "Unassigned" segment and cannot be hidden. Basis is stated: author target ("not a measurement") or measured image population with algorithm, region, alpha, sampling and denominator; a bound image is re-counted (see CG03B). |
 | `color-gradient-bar` | horizontal, vertical; stop markers; parameter ticks | Interpolation through Swift-Color's `ColorGradient` (`srgb` / `linearSRGB`). Domain only [0, 1]; stops strictly increasing from 0 to 1, literal colours only. `srgb-encoded` is written as an exact SVG gradient; `srgb-linear` as 32 encoded stops per interval with the largest midpoint deviation reported (`gradient-approximation`). |
 | `color-gradient-samples` | strip with reference bar and sample ticks | `uniformEndpoints` gives i/(n−1); explicit positions are strictly increasing and must match `sampleCount` (2…256). |
 | `direct-color-grid` | row and column keys, cells with labels | Rectangular only; key counts match; keys unique; `null` is a hatched MISSING cell, never black, white or transparent. |
@@ -47,15 +47,27 @@ Layout is deterministic: Helvetica Core 14 AFM widths (taken over from Swift-Com
 | `color-hue-wheel` | ring or saturation radius; neutrals in the centre or a separate list; optional HSL guide | HSL of encoded sRGB (CSS Color 4). 0° at the top, clockwise. Achromatic swatches have no hue and are never placed at red. Relations are dashed author annotations ("not a harmony claim"). Swatches without a colour fail. |
 | `color-hue-spectrum` | swatch strip, ring, rainbow arc | start in [0, 360), signed span up to 360°; `includeBoth` divides by n−1, `excludeFinal` by n; a full turn with `includeBoth` fails (duplicate seam). Powerless hue (S = 0, L = 0 or 1) fails. Continuous intervals are drawn as 1° bands filled at their midpoints, recorded as `gradient-approximation`. |
 
-Engine version is now `color-graphics-cg03.1`. Label fields are checked per profile (`share`, `count`, `position`, `index`, `hue` only where they apply).
+Label fields are checked per profile.
+
+## CG03B image palette and CG03C contrast matrix (2026-12-20)
+
+| Profile | Layouts | Notes |
+| --- | --- | --- |
+| `image-palette` | `imageAbove` (palette strip below), `imageBeside` (palette list); `fit` (whole image, analysed region outlined, the rest dimmed) or `analyzedCrop` | The engine never fetches or decodes files: the context's `images` holds host-bound, oriented sRGB RGBA8 pixels (at most 2^20). `histogramRGB8` counts exact RGB8 keys of the eligible pixels, ranked by count then RGB ascending; at most `maxColors` (1…64), never padded; the rest is a hatched "Not shown" entry with its count. Alpha 0 never counts, pixels below `minimumAlpha` are excluded and hatched in the image. Regions are half-open integer rectangles inside the image. An empty eligible set is `empty-population`. Caption states algorithm, version, region, alpha, eligible, excluded, shown and not shown. |
+| | `medianCutRGB8` candidate-1 (pinned) | Split the bucket with the largest population × channel extent (ties: earliest), along the widest channel (ties R, G, B); lower part = shortest prefix holding ≥ half the population, kept to 1…n−1; representative = population-weighted mean rounded half to even; ranked by population then RGB. Counts are cluster populations (`cluster-population` note); the showcase result is cross-checked by an independent script. |
+| `color-contrast-matrix` | `pairCards` (≤ 12 pairs), `matrix` (rows foregrounds, columns backgrounds, ≤ 64 pairs) | Metric `wcag22-relative-luminance-contrast` candidate-1: opaque sRGB only, decode threshold 0.04045, (L1 + 0.05)/(L2 + 0.05). Only literal colours are measured; a reference or preview gets no ratio (`no-contrast-ratio`) and a hatched sample. Optional criterion `wcag22-text` AA/AAA × normal/large (4.5/3/7/4.5). Display truncates to two decimals; verdicts compare the exact ratio. Verdicts are words ("Meets"/"Below"), not colours. Footer: no accessibility certification. |
+
+Proportion strips with an `imagePopulation` basis are now re-counted when the image is bound and the basis is `histogramRGB8` candidate-1 over all pixels in sRGB: the denominator must equal the eligible count, every weight the exact frequency of its swatch's RGB8 value, the residual the rest (`population-mismatch` otherwise). An unbound image or another algorithm keeps the `unverified-population` note.
+
+Engine version is now `color-graphics-cg03c.1`. Label fields are checked per profile (`share`, `count`, `position`, `index`, `hue` only where they apply).
 
 ## Evidence
 
-- `swift test` (Swift 6.4.2, Linux): 58 tests in 13 suites, including independent codec vectors (all 256 channel values, endpoints, `#1F5287` → 31/82/135), opacity vectors (encoded 0.5 → 128; linear 0.5 → 0.7353570 → 188), strict decoding and reference failures, role/alias/mode cases, frame containment of every element and byte-equal goldens for all 36 Simple/Advanced/Showcase specimens of the twelve admitted profiles; CG03 adds independent vectors for encoded and linear-light interpolation, HSL forward/inverse, end policies, backwards spans and every negative case listed above (`Tests/ColorGraphicsTests/Golden`, refresh with `UPDATE_GOLDEN=1 swift test` and review the diff).
-- Visual review of all 36 renders (Chromium). CI (`.github/workflows/cg02.yml`) runs the catalogue validators, Linux tests and renders, and macOS tests plus an iOS Simulator build.
+- `swift test` (Swift 6.4.2, Linux): 70 tests in 15 suites, including independent codec vectors (all 256 channel values, endpoints, `#1F5287` → 31/82/135), opacity vectors (encoded 0.5 → 128; linear 0.5 → 0.7353570 → 188), strict decoding and reference failures, role/alias/mode cases, frame containment of every element and byte-equal goldens for all 42 Simple/Advanced/Showcase specimens of the fourteen admitted profiles; CG03 adds independent vectors for encoded and linear-light interpolation, HSL forward/inverse, end policies, backwards spans and every negative case listed above; CG03B/C add histogram ties, alpha and region cases, pinned median-cut vectors, population re-counting, and contrast vectors (21:1, 1:1, symmetry, #767676/#777777 on white = 4.54/4.47, truncation at the 4.5 threshold) (`Tests/ColorGraphicsTests/Golden`, refresh with `UPDATE_GOLDEN=1 swift test` and review the diff).
+- Visual review of all 42 renders (Chromium). CI (`.github/workflows/cg02.yml`) runs the catalogue validators, Linux tests and renders, and macOS tests plus an iOS Simulator build.
 
 ## Open
 
-- CG03B image palette (exact RGB8 histogram) and re-verification of measured proportion bases, CG03C contrast, CG04 catalogues and DTCG, CG05 renderer qualification (PDF, real fonts, DiagramKit adapter).
+- Image decoding stays on the host (ICC, orientation, formats); CG04 catalogues and DTCG, CG05 renderer qualification (PDF, real fonts, DiagramKit adapter) and the colour-vision preview.
 - Text is measured with Helvetica metrics and written with a Helvetica/Arial stack; real fonts from Swift-Fonts/Swift-Typography wait for the shared font-provider API.
 - The scene's neutral sheet colours (ink, rules) are fixed constants; design-token styling of the frame comes with the DiagramKit/DesignTokens integration. Swatch colours themselves are never restyled.

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="520" viewBox="0 0 640 520" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg03.1" data-profile="color-hue-wheel" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="520" viewBox="0 0 640 520" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg03c.1" data-profile="color-hue-wheel" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
 <title id="cg-title">Hue wheel (HSL): Ocean Blue, Sky, Ice, Gray, Black, White</title>
 <desc id="cg-desc">Ocean Blue (ocean) #1F5287 at hue 210.6°&#10;Sky (sky) #679DCC at hue 207.9°&#10;Ice (ice) #EAF1F8 at hue 210°&#10;Gray (gray) #858C91 at hue 205°&#10;Black (black) #000000 (no hue)&#10;White (white) #FFFFFF (no hue)</desc>
 <g id="cg-hue-guide" data-model="hsl-srgb" data-angle-convention="0-top-clockwise">

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg03c.1" data-profile="color-contrast-matrix" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
+<title id="cg-title">Contrast ratios of 1 foregrounds on 1 backgrounds</title>
+<desc id="cg-desc">Ink on Paper: 15.91:1</desc>
+<text x="24" y="36.35" font-size="13" font-weight="bold" fill="#1F2328">Contrast ratios · WCAG 2.2 relative luminance (candidate-1, opaque sRGB)</text>
+<text x="24" y="51.45" font-size="11" fill="#59636E">No criterion selected: ratios only, no verdict</text>
+<text x="24" y="357.98" font-size="10.5" fill="#59636E">Ratios are truncated to two decimals; verdicts compare the exact value. Not an accessibility certification:</text>
+<text x="24" y="371.98" font-size="10.5" fill="#59636E">font, weight, size in use, state and surroundings are not checked.</text>
+<g id="cg-pair-ink-on-paper" data-foreground="ink" data-background="paper" data-metric="wcag22-relative-luminance-contrast@candidate-1" data-ratio="15.913462">
+  <title>Ink on Paper: 15.91:1</title>
+  <rect x="24" y="67" width="592" height="180" rx="6" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="36" y="172.84" font-size="44" font-weight="bold" fill="#171F26">Aa</text>
+  <text x="102.23" y="161.68" font-size="13" fill="#171F26">Sample text</text>
+  <text x="24" y="269.35" font-size="13" font-weight="bold" fill="#1F2328">Ink on Paper</text>
+  <text x="24" y="284.93" font-size="11.5" fill="#59636E">Ratio 15.91:1</text>
+</g>
+</svg>

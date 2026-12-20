@@ -2,7 +2,7 @@
 
 Native, offline-first static Color Graphics for documents, design guidelines, brand presentations and publications.
 
-**Status: CG01–CG03 implemented (2026-12-20).** The Swift package resolves and renders twelve of the fifteen catalogued profiles to deterministic SVG, all three tiers each: Swatch, Palette, Color Table, Role Board, Theme Matrix, Proportion Strip, Gradient Bar, Gradient Samples, Direct Color Grid, Tone Scale, Hue Wheel and Hue Spectrum; see [as built](Design/AsBuilt.md). Image Palette (CG03B), Contrast Matrix (CG03C) and Color-Vision Preview (CG05) are designed but not implemented. No color management beyond sRGB, no admitted external catalogue.
+**Status: CG01–CG03C implemented (2026-12-20).** The Swift package resolves and renders fourteen of the fifteen catalogued profiles to deterministic SVG, all three tiers each: Swatch, Palette, Color Table, Role Board, Theme Matrix, Proportion Strip, Gradient Bar, Gradient Samples, Direct Color Grid, Tone Scale, Hue Wheel, Hue Spectrum, Image Palette and Contrast Matrix; see [as built](Design/AsBuilt.md). Color-Vision Preview (CG05) is designed but not implemented. No color management beyond sRGB, no admitted external catalogue.
 
 Color is the subject of the visualization: swatches, palettes, continuous gradients and sampled gradients, direct color grids, explicit tone scales, hue wheels, color tables, semantic color-role boards and theme matrices, image palette boards, explicit color-proportion strips, digital hue spectra, contrast pair matrices and optional color-vision previews. Unlike a statistical color scale, the input already identifies colors or explicit color relations. Use one compositional renderer, not one engine per visualization or color vendor.
 

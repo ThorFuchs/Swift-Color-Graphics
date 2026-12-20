@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="620" viewBox="0 0 820 620" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg03c.1" data-profile="color-contrast-matrix" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
+<title id="cg-title">Contrast ratios of 3 foregrounds on 3 backgrounds, WCAG 2.2 AA, normal text, ≥ 4.5:1 (SC 1.4.3 Contrast (Minimum))</title>
+<desc id="cg-desc">Ink on White: 16.66:1, meets aa normal&#10;Ink on Paper: 15.91:1, meets aa normal&#10;Ink on Sand: 9.97:1, meets aa normal&#10;Ocean Blue on White: 8.03:1, meets aa normal&#10;Ocean Blue on Paper: 7.67:1, meets aa normal&#10;Ocean Blue on Sand: 4.80:1, meets aa normal&#10;Terracotta on White: 3.34:1, below aa normal&#10;Terracotta on Paper: 3.19:1, below aa normal&#10;Terracotta on Sand: 2.00:1, below aa normal</desc>
+<text x="24" y="36.35" font-size="13" font-weight="bold" fill="#1F2328">Contrast ratios · WCAG 2.2 relative luminance (candidate-1, opaque sRGB)</text>
+<text x="24" y="51.45" font-size="11" fill="#59636E">Criterion: WCAG 2.2 AA, normal text, ≥ 4.5:1 (SC 1.4.3 Contrast (Minimum))</text>
+<text x="24" y="577.98" font-size="10.5" fill="#59636E">Ratios are truncated to two decimals; verdicts compare the exact value. Not an accessibility certification:</text>
+<text x="24" y="591.98" font-size="10.5" fill="#59636E">font, weight, size in use, state and surroundings are not checked.</text>
+<g id="cg-background-white" data-swatch-id="white" data-name="White" data-hex="#FFFFFF">
+  <title>Background White (white) #FFFFFF</title>
+  <rect x="182" y="67" width="18" height="18" rx="3" fill="#FFFFFF" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="206" y="81" font-size="13" font-weight="bold" fill="#1F2328">White</text>
+  <text x="182" y="101" font-size="10.5" fill="#59636E">background · #FFFFFF</text>
+</g>
+<g id="cg-background-paper" data-swatch-id="paper" data-name="Paper" data-hex="#FAFAF5">
+  <title>Background Paper (paper) #FAFAF5</title>
+  <rect x="389.33" y="67" width="18" height="18" rx="3" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="413.33" y="81" font-size="13" font-weight="bold" fill="#1F2328">Paper</text>
+  <text x="389.33" y="101" font-size="10.5" fill="#59636E">background · #FAFAF5</text>
+</g>
+<g id="cg-background-sand" data-swatch-id="sand" data-name="Sand" data-hex="#D8C6AA">
+  <title>Background Sand (sand) #D8C6AA</title>
+  <rect x="596.67" y="67" width="18" height="18" rx="3" fill="#D8C6AA" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="620.67" y="81" font-size="13" font-weight="bold" fill="#1F2328">Sand</text>
+  <text x="596.67" y="101" font-size="10.5" fill="#59636E">background · #D8C6AA</text>
+</g>
+<g id="cg-foreground-ink" data-swatch-id="ink" data-name="Ink" data-hex="#171F26">
+  <title>Foreground Ink (ink) #171F26</title>
+  <rect x="24" y="168.17" width="18" height="18" rx="3" fill="#171F26" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="48" y="182.17" font-size="13" font-weight="bold" fill="#1F2328">Ink</text>
+  <text x="24" y="201.17" font-size="10.5" fill="#59636E">text · #171F26</text>
+</g>
+<g id="cg-pair-ink-on-white" data-foreground="ink" data-background="white" data-metric="wcag22-relative-luminance-contrast@candidate-1" data-ratio="16.661187" data-criterion="wcag22-text AA normal ≥ 4.5" data-meets="true">
+  <title>Ink on White: 16.66:1, meets aa normal</title>
+  <rect x="182" y="119" width="199.33" height="102.33" rx="6" fill="#FFFFFF" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="194" y="185.65" font-size="43" font-weight="bold" fill="#171F26">Aa</text>
+  <text x="258.95" y="174.85" font-size="13" fill="#171F26">Sample text</text>
+  <text x="184" y="236.83" font-size="13" font-weight="bold" fill="#1F2328">16.66:1</text>
+  <text x="184" y="251.83" font-size="11.5" fill="#1F2328">Meets AA normal</text>
+</g>
+<g id="cg-pair-ink-on-paper" data-foreground="ink" data-background="paper" data-metric="wcag22-relative-luminance-contrast@candidate-1" data-ratio="15.913462" data-criterion="wcag22-text AA normal ≥ 4.5" data-meets="true">
+  <title>Ink on Paper: 15.91:1, meets aa normal</title>
+  <rect x="389.33" y="119" width="199.33" height="102.33" rx="6" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="401.33" y="185.65" font-size="43" font-weight="bold" fill="#171F26">Aa</text>
+  <text x="466.29" y="174.85" font-size="13" fill="#171F26">Sample text</text>
+  <text x="391.33" y="236.83" font-size="13" font-weight="bold" fill="#1F2328">15.91:1</text>
+  <text x="391.33" y="251.83" font-size="11.5" fill="#1F2328">Meets AA normal</text>
+</g>
+<g id="cg-pair-ink-on-sand" data-foreground="ink" data-background="sand" data-metric="wcag22-relative-luminance-contrast@candidate-1" data-ratio="9.979159" data-criterion="wcag22-text AA normal ≥ 4.5" data-meets="true">
+  <title>Ink on Sand: 9.97:1, meets aa normal</title>
+  <rect x="596.67" y="119" width="199.33" height="102.33" rx="6" fill="#D8C6AA" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="608.67" y="185.65" font-size="43" font-weight="bold" fill="#171F26">Aa</text>
+  <text x="673.62" y="174.85" font-size="13" fill="#171F26">Sample text</text>
+  <text x="598.67" y="236.83" font-size="13" font-weight="bold" fill="#1F2328">9.97:1</text>
+  <text x="598.67" y="251.83" font-size="11.5" fill="#1F2328">Meets AA normal</text>
+</g>
+<g id="cg-foreground-ocean" data-swatch-id="ocean" data-name="Ocean Blue" data-hex="#1F5287">
+  <title>Foreground Ocean Blue (ocean) #1F5287</title>
+  <rect x="24" y="316.5" width="18" height="18" rx="3" fill="#1F5287" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="48" y="330.5" font-size="13" font-weight="bold" fill="#1F2328">Ocean Blue</text>
+  <text x="24" y="349.5" font-size="10.5" fill="#59636E">text · #1F5287</text>
+</g>
+<g id="cg-pair-ocean-on-white" data-foreground="ocean" data-background="white" data-metric="wcag22-relative-luminance-contrast@candidate-1" data-ratio="8.030493" data-criterion="wcag22-text AA normal ≥ 4.5" data-meets="true">
+  <title>Ocean Blue on White: 8.03:1, meets aa normal</title>
+  <rect x="182" y="267.33" width="199.33" height="102.33" rx="6" fill="#FFFFFF" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="194" y="333.98" font-size="43" font-weight="bold" fill="#1F5287">Aa</text>
+  <text x="258.95" y="323.18" font-size="13" fill="#1F5287">Sample text</text>
+  <text x="184" y="385.17" font-size="13" font-weight="bold" fill="#1F2328">8.03:1</text>
+  <text x="184" y="400.17" font-size="11.5" fill="#1F2328">Meets AA normal</text>
+</g>
+<g id="cg-pair-ocean-on-paper" data-foreground="ocean" data-background="paper" data-metric="wcag22-relative-luminance-contrast@candidate-1" data-ratio="7.670098" data-criterion="wcag22-text AA normal ≥ 4.5" data-meets="true">
+  <title>Ocean Blue on Paper: 7.67:1, meets aa normal</title>
+  <rect x="389.33" y="267.33" width="199.33" height="102.33" rx="6" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="401.33" y="333.98" font-size="43" font-weight="bold" fill="#1F5287">Aa</text>
+  <text x="466.29" y="323.18" font-size="13" fill="#1F5287">Sample text</text>
+  <text x="391.33" y="385.17" font-size="13" font-weight="bold" fill="#1F2328">7.67:1</text>
+  <text x="391.33" y="400.17" font-size="11.5" fill="#1F2328">Meets AA normal</text>
+</g>
+<g id="cg-pair-ocean-on-sand" data-foreground="ocean" data-background="sand" data-metric="wcag22-relative-luminance-contrast@candidate-1" data-ratio="4.809835" data-criterion="wcag22-text AA normal ≥ 4.5" data-meets="true">
+  <title>Ocean Blue on Sand: 4.80:1, meets aa normal</title>
+  <rect x="596.67" y="267.33" width="199.33" height="102.33" rx="6" fill="#D8C6AA" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="608.67" y="333.98" font-size="43" font-weight="bold" fill="#1F5287">Aa</text>
+  <text x="673.62" y="323.18" font-size="13" fill="#1F5287">Sample text</text>
+  <text x="598.67" y="385.17" font-size="13" font-weight="bold" fill="#1F2328">4.80:1</text>
+  <text x="598.67" y="400.17" font-size="11.5" fill="#1F2328">Meets AA normal</text>
+</g>
+<g id="cg-foreground-terra" data-swatch-id="terra" data-name="Terracotta" data-hex="#C17B60">
+  <title>Foreground Terracotta (terra) #C17B60</title>
+  <rect x="24" y="464.83" width="18" height="18" rx="3" fill="#C17B60" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="48" y="478.83" font-size="13" font-weight="bold" fill="#1F2328">Terracotta</text>
+  <text x="24" y="497.83" font-size="10.5" fill="#59636E">text · #C17B60</text>
+</g>
+<g id="cg-pair-terra-on-white" data-foreground="terra" data-background="white" data-metric="wcag22-relative-luminance-contrast@candidate-1" data-ratio="3.349506" data-criterion="wcag22-text AA normal ≥ 4.5" data-meets="false">
+  <title>Terracotta on White: 3.34:1, below aa normal</title>
+  <rect x="182" y="415.67" width="199.33" height="102.33" rx="6" fill="#FFFFFF" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="194" y="482.31" font-size="43" font-weight="bold" fill="#C17B60">Aa</text>
+  <text x="258.95" y="471.51" font-size="13" fill="#C17B60">Sample text</text>
+  <text x="184" y="533.5" font-size="13" font-weight="bold" fill="#1F2328">3.34:1</text>
+  <text x="184" y="548.5" font-size="11.5" fill="#59636E">Below AA normal</text>
+</g>
+<g id="cg-pair-terra-on-paper" data-foreground="terra" data-background="paper" data-metric="wcag22-relative-luminance-contrast@candidate-1" data-ratio="3.199186" data-criterion="wcag22-text AA normal ≥ 4.5" data-meets="false">
+  <title>Terracotta on Paper: 3.19:1, below aa normal</title>
+  <rect x="389.33" y="415.67" width="199.33" height="102.33" rx="6" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="401.33" y="482.31" font-size="43" font-weight="bold" fill="#C17B60">Aa</text>
+  <text x="466.29" y="471.51" font-size="13" fill="#C17B60">Sample text</text>
+  <text x="391.33" y="533.5" font-size="13" font-weight="bold" fill="#1F2328">3.19:1</text>
+  <text x="391.33" y="548.5" font-size="11.5" fill="#59636E">Below AA normal</text>
+</g>
+<g id="cg-pair-terra-on-sand" data-foreground="terra" data-background="sand" data-metric="wcag22-relative-luminance-contrast@candidate-1" data-ratio="2.006175" data-criterion="wcag22-text AA normal ≥ 4.5" data-meets="false">
+  <title>Terracotta on Sand: 2.00:1, below aa normal</title>
+  <rect x="596.67" y="415.67" width="199.33" height="102.33" rx="6" fill="#D8C6AA" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="608.67" y="482.31" font-size="43" font-weight="bold" fill="#C17B60">Aa</text>
+  <text x="673.62" y="471.51" font-size="13" fill="#C17B60">Sample text</text>
+  <text x="598.67" y="533.5" font-size="13" font-weight="bold" fill="#1F2328">2.00:1</text>
+  <text x="598.67" y="548.5" font-size="11.5" fill="#59636E">Below AA normal</text>
+</g>
+</svg>

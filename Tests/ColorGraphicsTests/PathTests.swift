@@ -30,7 +30,8 @@ func resolve(_ r: ColorRequest) throws -> ColorSpec { try ColorResolver.resolve(
         #expect(meta(r, "residual") == "4" && meta(r, "denominator") == "24")
         let svg = try SVGRenderer().render(s)
         #expect(svg.contains(">33.3 %</text>") && svg.contains(">16.7 %</text>") && svg.contains(">4 of 24</text>"))
-        #expect(s.diagnostics.contains { $0.code == .unverifiedPopulation })
+        // four-blocks is bound: the counts were re-run, so nothing is left unverified.
+        #expect(!s.diagnostics.contains { $0.code == .unverifiedPopulation })
     }
 
     @Test func segmentLengthsAreExactShares() throws {

@@ -45,6 +45,11 @@ public struct ColorDiagnostic: Hashable, Sendable, Codable, CustomStringConverti
         case missingCell = "missing-cell"
         case unverifiedPopulation = "unverified-population"
         case gradientApproximation = "gradient-approximation"
+        case unknownImage = "unknown-image"
+        case emptyPopulation = "empty-population"
+        case populationMismatch = "population-mismatch"
+        case clusterPopulation = "cluster-population"
+        case noContrastRatio = "no-contrast-ratio"
     }
 
     public var severity: Severity

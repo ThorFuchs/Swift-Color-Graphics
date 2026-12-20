@@ -15,6 +15,8 @@ public enum ColorProfile: String, Hashable, Sendable, CaseIterable, Codable {
     case toneScale = "color-tone-scale"
     case hueWheel = "color-hue-wheel"
     case hueSpectrum = "color-hue-spectrum"
+    case imagePalette = "image-palette"
+    case contrastMatrix = "color-contrast-matrix"
 
     /// The input kind the profile reads.
     public var inputKind: String {
@@ -30,6 +32,8 @@ public enum ColorProfile: String, Hashable, Sendable, CaseIterable, Codable {
         case .toneScale: "toneScale"
         case .hueWheel: "hueWheel"
         case .hueSpectrum: "hueSpectrum"
+        case .imagePalette: "imagePalette"
+        case .contrastMatrix: "contrastMatrix"
         }
     }
 
@@ -39,12 +43,13 @@ public enum ColorProfile: String, Hashable, Sendable, CaseIterable, Codable {
         case .swatch, .palette, .table, .roleBoard, .themeMatrix: "CG02"
         case .proportionStrip: "CG02B"
         case .gradientBar, .gradientSamples, .grid, .toneScale, .hueWheel, .hueSpectrum: "CG03"
+        case .imagePalette: "CG03B"
+        case .contrastMatrix: "CG03C"
         }
     }
 
     /// Catalogued profiles that are not implemented yet, with their wave.
     public static let planned: [String: String] = [
-        "image-palette": "CG03B", "color-contrast-matrix": "CG03C",
         "color-vision-preview": "CG05",
     ]
 }
@@ -89,6 +94,12 @@ public enum LabelField: String, Hashable, Sendable, CaseIterable {
     case count
     /// Hue angle in the declared model.
     case hue
+    /// Pixel count of an extracted colour, with its share.
+    case population
+    /// Rank of an extracted colour.
+    case rank
+    /// Contrast pair fields.
+    case foreground, background, ratio, criterion
 }
 
 /// A named subset of a palette.
@@ -117,6 +128,8 @@ public enum ColorInput: Hashable, Sendable {
     case toneScale(ToneScaleInput)
     case hueWheel(HueWheelInput)
     case hueSpectrum(HueSpectrumInput)
+    case imagePalette(ImagePaletteInput)
+    case contrastMatrix(ContrastMatrixInput)
 
     public var kind: String {
         switch self {
@@ -131,6 +144,8 @@ public enum ColorInput: Hashable, Sendable {
         case .toneScale: "toneScale"
         case .hueWheel: "hueWheel"
         case .hueSpectrum: "hueSpectrum"
+        case .imagePalette: "imagePalette"
+        case .contrastMatrix: "contrastMatrix"
         }
     }
 }
@@ -172,6 +187,8 @@ public enum ColorParameters: Hashable, Sendable {
     case toneScale(orientation: Orientation, labels: [LabelField])
     case hueWheel(radial: RadialPolicy, neutral: NeutralPolicy, hueGuide: Bool, labels: [LabelField])
     case hueSpectrum(layout: SpectrumLayout, labels: [LabelField], showGuide: Bool)
+    case imagePalette(layout: ImagePaletteLayout, aspect: AspectPolicy, labels: [LabelField], showPopulation: Bool)
+    case contrastMatrix(layout: ContrastLayout, labels: [LabelField], showCriterion: Bool)
 }
 
 /// One request to draw one colour graphic.
@@ -192,7 +209,8 @@ public struct ColorRequest: Hashable, Sendable {
         let matches = switch (profile, parameters) {
         case (.swatch, .swatch), (.palette, .palette), (.table, .table), (.roleBoard, .roleBoard), (.themeMatrix, .themeMatrix),
              (.proportionStrip, .proportionStrip), (.gradientBar, .gradientBar), (.gradientSamples, .gradientSamples),
-             (.grid, .grid), (.toneScale, .toneScale), (.hueWheel, .hueWheel), (.hueSpectrum, .hueSpectrum): true
+             (.grid, .grid), (.toneScale, .toneScale), (.hueWheel, .hueWheel), (.hueSpectrum, .hueSpectrum),
+             (.imagePalette, .imagePalette), (.contrastMatrix, .contrastMatrix): true
         default: false
         }
         guard matches else { throw ColorGraphicsError(.invalidValue, at: "/parameters", "parameters do not belong to \(profile.rawValue)") }

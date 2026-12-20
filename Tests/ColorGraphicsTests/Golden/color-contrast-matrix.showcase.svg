@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg03c.1" data-profile="color-contrast-matrix" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
+<title id="cg-title">Contrast ratios of 4 foregrounds on 4 backgrounds, WCAG 2.2 AA, large text, ≥ 3:1 (SC 1.4.3 Contrast (Minimum))</title>
+<desc id="cg-desc">Paper on Deep Blue: 12.22:1, meets aa large&#10;Paper on Paper: 1.00:1, below aa large&#10;Paper on Sage: 2.13:1, below aa large&#10;Paper on Ink: 15.91:1, meets aa large&#10;Ink on Deep Blue: 1.30:1, below aa large&#10;Ink on Paper: 15.91:1, meets aa large&#10;Ink on Sage: 7.45:1, meets aa large&#10;Ink on Ink: 1.00:1, below aa large&#10;Sky on Deep Blue: 4.43:1, meets aa large&#10;Sky on Paper: 2.75:1, below aa large&#10;Sky on Sage: 1.29:1, below aa large&#10;Sky on Ink: 5.76:1, meets aa large&#10;Golden on Deep Blue: 6.08:1, meets aa large&#10;Golden on Paper: 2.00:1, below aa large&#10;Golden on Sage: 1.06:1, below aa large&#10;Golden on Ink: 7.91:1, meets aa large</desc>
+<text x="24" y="36.35" font-size="13" font-weight="bold" fill="#1F2328">Contrast ratios · WCAG 2.2 relative luminance (candidate-1, opaque sRGB)</text>
+<text x="24" y="51.45" font-size="11" fill="#59636E">Criterion: WCAG 2.2 AA, large text, ≥ 3:1 (SC 1.4.3 Contrast (Minimum))</text>
+<text x="24" y="717.98" font-size="10.5" fill="#59636E">Ratios are truncated to two decimals; verdicts compare the exact value. Not an accessibility certification:</text>
+<text x="24" y="731.98" font-size="10.5" fill="#59636E">font, weight, size in use, state and surroundings are not checked.</text>
+<g id="cg-background-deep" data-swatch-id="deep" data-name="Deep Blue" data-hex="#143357">
+  <title>Background Deep Blue (deep) #143357</title>
+  <rect x="182" y="67" width="18" height="18" rx="3" fill="#143357" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="206" y="81" font-size="13" font-weight="bold" fill="#1F2328">Deep Blue</text>
+  <text x="182" y="101" font-size="10.5" fill="#59636E">background · #143357</text>
+</g>
+<g id="cg-background-paper" data-swatch-id="paper" data-name="Paper" data-hex="#FAFAF5">
+  <title>Background Paper (paper) #FAFAF5</title>
+  <rect x="382.5" y="67" width="18" height="18" rx="3" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="406.5" y="81" font-size="13" font-weight="bold" fill="#1F2328">Paper</text>
+  <text x="382.5" y="101" font-size="10.5" fill="#59636E">background · #FAFAF5</text>
+</g>
+<g id="cg-background-sage" data-swatch-id="sage" data-name="Sage" data-hex="#A3B29A">
+  <title>Background Sage (sage) #A3B29A</title>
+  <rect x="583" y="67" width="18" height="18" rx="3" fill="#A3B29A" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="607" y="81" font-size="13" font-weight="bold" fill="#1F2328">Sage</text>
+  <text x="583" y="101" font-size="10.5" fill="#59636E">background · #A3B29A</text>
+</g>
+<g id="cg-background-ink" data-swatch-id="ink" data-name="Ink" data-hex="#171F26">
+  <title>Background Ink (ink) #171F26</title>
+  <rect x="783.5" y="67" width="18" height="18" rx="3" fill="#171F26" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="807.5" y="81" font-size="13" font-weight="bold" fill="#1F2328">Ink</text>
+  <text x="783.5" y="101" font-size="10.5" fill="#59636E">background · #171F26</text>
+</g>
+<g id="cg-foreground-paper" data-swatch-id="paper" data-name="Paper" data-hex="#FAFAF5">
+  <title>Foreground Paper (paper) #FAFAF5</title>
+  <rect x="24" y="167.13" width="18" height="18" rx="3" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="48" y="181.13" font-size="13" font-weight="bold" fill="#1F2328">Paper</text>
+  <text x="24" y="200.13" font-size="10.5" fill="#59636E">text · #FAFAF5</text>
+</g>
+<g id="cg-pair-paper-on-deep" data-foreground="paper" data-background="deep" data-metric="wcag22-relative-luminance-contrast@candidate-1" data-ratio="12.223516" data-criterion="wcag22-text AA large ≥ 3" data-meets="true">
+  <title>Paper on Deep Blue: 12.22:1, meets aa large</title>
+  <rect x="182" y="119" width="192.5" height="100.25" rx="6" fill="#143357" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="194" y="184.25" font-size="42" font-weight="bold" fill="#FAFAF5">Aa</text>
+  <text x="257.68" y="173.81" font-size="13" fill="#FAFAF5">Sample text</text>
+  <text x="184" y="234.75" font-size="13" font-weight="bold" fill="#1F2328">12.22:1</text>
+  <text x="184" y="249.75" font-size="11.5" fill="#1F2328">Meets AA large</text>
+</g>
+<g id="cg-pair-paper-on-paper" data-foreground="paper" data-background="paper" data-metric="wcag22-relative-luminance-contrast@candidate-1" data-ratio="1" data-criterion="wcag22-text AA large ≥ 3" data-meets="false">
+  <title>Paper on Paper: 1.00:1, below aa large</title>
+  <rect x="382.5" y="119" width="192.5" height="100.25" rx="6" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="394.5" y="184.25" font-size="42" font-weight="bold" fill="#FAFAF5">Aa</text>
+  <text x="458.18" y="173.81" font-size="13" fill="#FAFAF5">Sample text</text>
+  <text x="384.5" y="234.75" font-size="13" font-weight="bold" fill="#1F2328">1.00:1</text>
+  <text x="384.5" y="249.75" font-size="11.5" fill="#59636E">Below AA large</text>
+</g>
+<g id="cg-pair-paper-on-sage" data-foreground="paper" data-background="sage" data-metric="wcag22-relative-luminance-contrast@candidate-1" data-ratio="2.135581" data-criterion="wcag22-text AA large ≥ 3" data-meets="false">
+  <title>Paper on Sage: 2.13:1, below aa large</title>
+  <rect x="583" y="119" width="192.5" height="100.25" rx="6" fill="#A3B29A" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="595" y="184.25" font-size="42" font-weight="bold" fill="#FAFAF5">Aa</text>
+  <text x="658.68" y="173.81" font-size="13" fill="#FAFAF5">Sample text</text>
+  <text x="585" y="234.75" font-size="13" font-weight="bold" fill="#1F2328">2.13:1</text>
+  <text x="585" y="249.75" font-size="11.5" fill="#59636E">Below AA large</text>
+</g>
+<g id="cg-pair-paper-on-ink" data-foreground="paper" data-background="ink" data-metric="wcag22-relative-luminance-contrast@candidate-1" data-ratio="15.913462" data-criterion="wcag22-text AA large ≥ 3" data-meets="true">
+  <title>Paper on Ink: 15.91:1, meets aa large</title>
+  <rect x="783.5" y="119" width="192.5" height="100.25" rx="6" fill="#171F26" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="795.5" y="184.25" font-size="42" font-weight="bold" fill="#FAFAF5">Aa</text>
+  <text x="859.18" y="173.81" font-size="13" fill="#FAFAF5">Sample text</text>
+  <text x="785.5" y="234.75" font-size="13" font-weight="bold" fill="#1F2328">15.91:1</text>
+  <text x="785.5" y="249.75" font-size="11.5" fill="#1F2328">Meets AA large</text>
+</g>
+<g id="cg-foreground-ink" data-swatch-id="ink" data-name="Ink" data-hex="#171F26">
+  <title>Foreground Ink (ink) #171F26</title>
+  <rect x="24" y="313.38" width="18" height="18" rx="3" fill="#171F26" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="48" y="327.38" font-size="13" font-weight="bold" fill="#1F2328">Ink</text>
+  <text x="24" y="346.38" font-size="10.5" fill="#59636E">text · #171F26</text>
+</g>
+<g id="cg-pair-ink-on-deep" data-foreground="ink" data-background="deep" data-metric="wcag22-relative-luminance-contrast@candidate-1" data-ratio="1.301873" data-criterion="wcag22-text AA large ≥ 3" data-meets="false">
+  <title>Ink on Deep Blue: 1.30:1, below aa large</title>
+  <rect x="182" y="265.25" width="192.5" height="100.25" rx="6" fill="#143357" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="194" y="330.5" font-size="42" font-weight="bold" fill="#171F26">Aa</text>
+  <text x="257.68" y="320.06" font-size="13" fill="#171F26">Sample text</text>
+  <text x="184" y="381" font-size="13" font-weight="bold" fill="#1F2328">1.30:1</text>
+  <text x="184" y="396" font-size="11.5" fill="#59636E">Below AA large</text>
+</g>
+<g id="cg-pair-ink-on-paper" data-foreground="ink" data-background="paper" data-metric="wcag22-relative-luminance-contrast@candidate-1" data-ratio="15.913462" data-criterion="wcag22-text AA large ≥ 3" data-meets="true">
+  <title>Ink on Paper: 15.91:1, meets aa large</title>
+  <rect x="382.5" y="265.25" width="192.5" height="100.25" rx="6" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="394.5" y="330.5" font-size="42" font-weight="bold" fill="#171F26">Aa</text>
+  <text x="458.18" y="320.06" font-size="13" fill="#171F26">Sample text</text>
+  <text x="384.5" y="381" font-size="13" font-weight="bold" fill="#1F2328">15.91:1</text>
+  <text x="384.5" y="396" font-size="11.5" fill="#1F2328">Meets AA large</text>
+</g>
+<g id="cg-pair-ink-on-sage" data-foreground="ink" data-background="sage" data-metric="wcag22-relative-luminance-contrast@candidate-1" data-ratio="7.451583" data-criterion="wcag22-text AA large ≥ 3" data-meets="true">
+  <title>Ink on Sage: 7.45:1, meets aa large</title>
+  <rect x="583" y="265.25" width="192.5" height="100.25" rx="6" fill="#A3B29A" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="595" y="330.5" font-size="42" font-weight="bold" fill="#171F26">Aa</text>
+  <text x="658.68" y="320.06" font-size="13" fill="#171F26">Sample text</text>
+  <text x="585" y="381" font-size="13" font-weight="bold" fill="#1F2328">7.45:1</text>
+  <text x="585" y="396" font-size="11.5" fill="#1F2328">Meets AA large</text>
+</g>
+<g id="cg-pair-ink-on-ink" data-foreground="ink" data-background="ink" data-metric="wcag22-relative-luminance-contrast@candidate-1" data-ratio="1" data-criterion="wcag22-text AA large ≥ 3" data-meets="false">
+  <title>Ink on Ink: 1.00:1, below aa large</title>
+  <rect x="783.5" y="265.25" width="192.5" height="100.25" rx="6" fill="#171F26" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="795.5" y="330.5" font-size="42" font-weight="bold" fill="#171F26">Aa</text>
+  <text x="859.18" y="320.06" font-size="13" fill="#171F26">Sample text</text>
+  <text x="785.5" y="381" font-size="13" font-weight="bold" fill="#1F2328">1.00:1</text>
+  <text x="785.5" y="396" font-size="11.5" fill="#59636E">Below AA large</text>
+</g>
+<g id="cg-foreground-sky" data-swatch-id="sky" data-name="Sky" data-hex="#679DCC">
+  <title>Foreground Sky (sky) #679DCC</title>
+  <rect x="24" y="459.63" width="18" height="18" rx="3" fill="#679DCC" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="48" y="473.63" font-size="13" font-weight="bold" fill="#1F2328">Sky</text>
+  <text x="24" y="492.63" font-size="10.5" fill="#59636E">text · #679DCC</text>
+</g>
+<g id="cg-pair-sky-on-deep" data-foreground="sky" data-background="deep" data-metric="wcag22-relative-luminance-contrast@candidate-1" data-ratio="4.431368" data-criterion="wcag22-text AA large ≥ 3" data-meets="true">
+  <title>Sky on Deep Blue: 4.43:1, meets aa large</title>
+  <rect x="182" y="411.5" width="192.5" height="100.25" rx="6" fill="#143357" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="194" y="476.75" font-size="42" font-weight="bold" fill="#679DCC">Aa</text>
+  <text x="257.68" y="466.31" font-size="13" fill="#679DCC">Sample text</text>
+  <text x="184" y="527.25" font-size="13" font-weight="bold" fill="#1F2328">4.43:1</text>
+  <text x="184" y="542.25" font-size="11.5" fill="#1F2328">Meets AA large</text>
+</g>
+<g id="cg-pair-sky-on-paper" data-foreground="sky" data-background="paper" data-metric="wcag22-relative-luminance-contrast@candidate-1" data-ratio="2.758407" data-criterion="wcag22-text AA large ≥ 3" data-meets="false">
+  <title>Sky on Paper: 2.75:1, below aa large</title>
+  <rect x="382.5" y="411.5" width="192.5" height="100.25" rx="6" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="394.5" y="476.75" font-size="42" font-weight="bold" fill="#679DCC">Aa</text>
+  <text x="458.18" y="466.31" font-size="13" fill="#679DCC">Sample text</text>
+  <text x="384.5" y="527.25" font-size="13" font-weight="bold" fill="#1F2328">2.75:1</text>
+  <text x="384.5" y="542.25" font-size="11.5" fill="#59636E">Below AA large</text>
+</g>
+<g id="cg-pair-sky-on-sage" data-foreground="sky" data-background="sage" data-metric="wcag22-relative-luminance-contrast@candidate-1" data-ratio="1.291642" data-criterion="wcag22-text AA large ≥ 3" data-meets="false">
+  <title>Sky on Sage: 1.29:1, below aa large</title>
+  <rect x="583" y="411.5" width="192.5" height="100.25" rx="6" fill="#A3B29A" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="595" y="476.75" font-size="42" font-weight="bold" fill="#679DCC">Aa</text>
+  <text x="658.68" y="466.31" font-size="13" fill="#679DCC">Sample text</text>
+  <text x="585" y="527.25" font-size="13" font-weight="bold" fill="#1F2328">1.29:1</text>
+  <text x="585" y="542.25" font-size="11.5" fill="#59636E">Below AA large</text>
+</g>
+<g id="cg-pair-sky-on-ink" data-foreground="sky" data-background="ink" data-metric="wcag22-relative-luminance-contrast@candidate-1" data-ratio="5.769077" data-criterion="wcag22-text AA large ≥ 3" data-meets="true">
+  <title>Sky on Ink: 5.76:1, meets aa large</title>
+  <rect x="783.5" y="411.5" width="192.5" height="100.25" rx="6" fill="#171F26" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="795.5" y="476.75" font-size="42" font-weight="bold" fill="#679DCC">Aa</text>
+  <text x="859.18" y="466.31" font-size="13" fill="#679DCC">Sample text</text>
+  <text x="785.5" y="527.25" font-size="13" font-weight="bold" fill="#1F2328">5.76:1</text>
+  <text x="785.5" y="542.25" font-size="11.5" fill="#1F2328">Meets AA large</text>
+</g>
+<g id="cg-foreground-gold" data-swatch-id="gold" data-name="Golden" data-hex="#D9AC54">
+  <title>Foreground Golden (gold) #D9AC54</title>
+  <rect x="24" y="605.88" width="18" height="18" rx="3" fill="#D9AC54" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="48" y="619.88" font-size="13" font-weight="bold" fill="#1F2328">Golden</text>
+  <text x="24" y="638.88" font-size="10.5" fill="#59636E">text · #D9AC54</text>
+</g>
+<g id="cg-pair-gold-on-deep" data-foreground="gold" data-background="deep" data-metric="wcag22-relative-luminance-contrast@candidate-1" data-ratio="6.081648" data-criterion="wcag22-text AA large ≥ 3" data-meets="true">
+  <title>Golden on Deep Blue: 6.08:1, meets aa large</title>
+  <rect x="182" y="557.75" width="192.5" height="100.25" rx="6" fill="#143357" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="194" y="623" font-size="42" font-weight="bold" fill="#D9AC54">Aa</text>
+  <text x="257.68" y="612.55" font-size="13" fill="#D9AC54">Sample text</text>
+  <text x="184" y="673.5" font-size="13" font-weight="bold" fill="#1F2328">6.08:1</text>
+  <text x="184" y="688.5" font-size="11.5" fill="#1F2328">Meets AA large</text>
+</g>
+<g id="cg-pair-gold-on-paper" data-foreground="gold" data-background="paper" data-metric="wcag22-relative-luminance-contrast@candidate-1" data-ratio="2.009902" data-criterion="wcag22-text AA large ≥ 3" data-meets="false">
+  <title>Golden on Paper: 2.00:1, below aa large</title>
+  <rect x="382.5" y="557.75" width="192.5" height="100.25" rx="6" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="394.5" y="623" font-size="42" font-weight="bold" fill="#D9AC54">Aa</text>
+  <text x="458.18" y="612.55" font-size="13" fill="#D9AC54">Sample text</text>
+  <text x="384.5" y="673.5" font-size="13" font-weight="bold" fill="#1F2328">2.00:1</text>
+  <text x="384.5" y="688.5" font-size="11.5" fill="#59636E">Below AA large</text>
+</g>
+<g id="cg-pair-gold-on-sage" data-foreground="gold" data-background="sage" data-metric="wcag22-relative-luminance-contrast@candidate-1" data-ratio="1.06253" data-criterion="wcag22-text AA large ≥ 3" data-meets="false">
+  <title>Golden on Sage: 1.06:1, below aa large</title>
+  <rect x="583" y="557.75" width="192.5" height="100.25" rx="6" fill="#A3B29A" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="595" y="623" font-size="42" font-weight="bold" fill="#D9AC54">Aa</text>
+  <text x="658.68" y="612.55" font-size="13" fill="#D9AC54">Sample text</text>
+  <text x="585" y="673.5" font-size="13" font-weight="bold" fill="#1F2328">1.06:1</text>
+  <text x="585" y="688.5" font-size="11.5" fill="#59636E">Below AA large</text>
+</g>
+<g id="cg-pair-gold-on-ink" data-foreground="gold" data-background="ink" data-metric="wcag22-relative-luminance-contrast@candidate-1" data-ratio="7.917532" data-criterion="wcag22-text AA large ≥ 3" data-meets="true">
+  <title>Golden on Ink: 7.91:1, meets aa large</title>
+  <rect x="783.5" y="557.75" width="192.5" height="100.25" rx="6" fill="#171F26" stroke="#000000" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="795.5" y="623" font-size="42" font-weight="bold" fill="#D9AC54">Aa</text>
+  <text x="859.18" y="612.55" font-size="13" fill="#D9AC54">Sample text</text>
+  <text x="785.5" y="673.5" font-size="13" font-weight="bold" fill="#1F2328">7.91:1</text>
+  <text x="785.5" y="688.5" font-size="11.5" fill="#1F2328">Meets AA large</text>
+</g>
+</svg>
