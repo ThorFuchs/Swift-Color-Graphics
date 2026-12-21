@@ -15,7 +15,9 @@ extension DiagramLanguage {
 
 /// A colour graphic before it becomes artwork: the scene and its SVG.
 public struct ColorDrawing: Sendable {
+    /// The laid-out scene, in the request's frame units.
     public let scene: ColorScene
+    /// The scene as a standalone SVG document.
     public let svg: String
 }
 
@@ -30,9 +32,14 @@ public struct ColorDrawing: Sendable {
 /// `bind` names built-in catalogues; the context may also carry its own
 /// `catalogs` and `images`.
 public struct ColorDiagramSource: Sendable {
+    /// The context after binding the catalogues named in `bind`.
     public var context: ColorContext
+    /// The one profile request the document draws.
     public var request: ColorRequest
 
+    /// Reads a document strictly: unknown top-level keys, a missing `context`
+    /// or `request`, and unknown `bind` names fail with the JSON pointer of
+    /// the offending value.
     public init(json: String) throws(ColorGraphicsError) {
         let value = try JSONValue.parse(Data(json.utf8))
         guard case .object(let root) = value else {
@@ -79,15 +86,20 @@ public struct ColorDiagramSource: Sendable {
 ///   `DiagramError/engine(_:)`; use ``drawing(for:)``).
 @MainActor
 public final class ColorDiagramEngine: DiagramEngine {
+    /// The version recorded in every artwork, equal to `ColorGraphicsEngine.version`.
     public nonisolated static let engineVersion = ColorGraphicsEngine.version
+    /// The package that provides the engine.
     public nonisolated static let packageName = "Swift-Color-Graphics"
+    /// The largest source accepted, in UTF-8 bytes (4 MiB).
     public nonisolated static let maximumSourceLength = 4 << 20
 
+    /// Language, fence, file extension and capabilities of the engine.
     public nonisolated static let descriptor = DiagramEngineDescriptor(
         language: .color, displayName: "Color", engineVersion: engineVersion, upstreamVersion: "catalogue-r1",
         package: packageName, fenceNames: ["color"], fileExtensions: ["color.json"], sourceFormat: .json,
         maximumSourceLength: maximumSourceLength, supportsDarkAppearance: false)
 
+    /// The registration to pass to `DiagramRegistry`.
     public nonisolated static var registrations: [DiagramRegistry.Registration] {
         [DiagramRegistry.Registration(descriptor: descriptor) { ColorDiagramEngine() }]
     }
@@ -97,8 +109,11 @@ public final class ColorDiagramEngine: DiagramEngine {
     /// The most results ``cached(_:)`` keeps.
     public var cacheLimit = 64
 
+    /// Creates an engine with an empty cache.
     public init() {}
 
+    /// Draws a request off the main actor and caches the result; transient
+    /// failures are thrown but not cached.
     public func render(_ request: DiagramRequest) async throws -> DiagramArtwork {
         guard request.language == .color else { throw DiagramError.unsupportedLanguage(request.language) }
         if let cached = cache[request] { return try cached.get() }
@@ -109,8 +124,10 @@ public final class ColorDiagramEngine: DiagramEngine {
         return try result.get()
     }
 
+    /// The cached result for a request, if one is kept.
     public func cached(_ request: DiagramRequest) -> Result<DiagramArtwork, DiagramError>? { cache[request] }
 
+    /// Empties the cache.
     public func reset() {
         cache.removeAll()
         cacheOrder.removeAll()
