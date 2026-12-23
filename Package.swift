@@ -28,8 +28,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/ThorFuchs/Swift-Color.git", from: "0.1.1"),
-        // 0.3.x like Swift-Diagram-Engine and the other engines (0.4 does not resolve next to Plot/Composition yet).
-        .package(url: "https://github.com/ThorFuchs/Swift-DiagramKit.git", .upToNextMinor(from: "0.3.1")),
+        .package(url: "https://github.com/ThorFuchs/Swift-DiagramKit.git", from: "0.3.1"),
     ],
     targets: [
         .target(name: "ColorGraphicsCore", dependencies: [
