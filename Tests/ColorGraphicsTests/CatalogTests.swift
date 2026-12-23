@@ -14,7 +14,8 @@ let examples = repository.appendingPathComponent("Examples/CG04")
 
 func exampleJSON(_ name: String) throws -> JSONValue { try JSONValue.parse(Data(contentsOf: examples.appendingPathComponent(name))) }
 
-let css: ColorCatalog = try! ColorCatalog.cssNamedColors()
+// Swift-Color 0.2 has a `ColorCatalog` of its own.
+let css: ColorGraphicsCore.ColorCatalog = try! ColorGraphicsCore.ColorCatalog.cssNamedColors()
 
 /// The CSS example context with the catalogue bound.
 let cssContext: ColorContext = try! ColorContext.decode(exampleJSON("context.json"), ignoring: ["note"]).binding([css])
