@@ -265,7 +265,7 @@ struct Layout {
         let widest = blocks.flatMap { $0.dropFirst() }.map { Style.width(of: $0.text, size: 1) }.max() ?? 0
         let valueSize = widest > 0 ? min(Style.secondarySize, max(9, (w / widest * 10).rounded(.down) / 10)) : Style.secondarySize
         let longestWord = blocks.compactMap(\.first).flatMap { $0.text.split(separator: " ") }.map { Style.width(of: String($0), size: 1, bold: true) }.max() ?? 0
-        let nameSize = longestWord > 0 ? min(Style.primarySize, max(8.5, (w / longestWord * 10).rounded(.down) / 10)) : Style.primarySize
+        let nameSize = longestWord > 0 ? min(Style.primarySize, max(10, (w / longestWord * 10).rounded(.down) / 10)) : Style.primarySize
         return blocks.map { lines in
             guard var name = lines.first else { return lines }
             name.size = min(name.size, nameSize)
@@ -358,13 +358,19 @@ struct Layout {
         func tallest(_ blocks: [[LabelLine]]) -> Double { blocks.map(Self.blockHeight).max() ?? 0 }
         switch style {
         case .strip:
-            let n = Double(entries.count)
-            let colW = (width - gap * (n - 1)) / n
+            // A refined strip continues in a further row before its names get too small to read.
+            let longest = entries.compactMap { swatchLines($0, labels: labels).first?.text }.flatMap { $0.split(separator: " ") }
+                .map { Style.width(of: String($0), size: 11, bold: true) }.max() ?? 0
+            var rows = 1, cols = entries.count
+            func columnWidth() -> Double { (width - gap * Double(cols - 1)) / Double(cols) }
+            while Style.refined, cols > 1, columnWidth() < longest { rows += 1; cols = (entries.count + rows - 1) / rows }
+            let colW = columnWidth()
             let texts = blocks(entries, colW), labelH = tallest(texts)
-            let chipH = Style.highest(height - labelH - 8, width: colW)
+            let chipH = Style.highest((height - gap * 1.5 * Double(rows - 1)) / Double(rows) - labelH - 8, width: colW)
             guard colW >= 40, chipH >= 24 else { throw overflow("a strip of \(entries.count) swatches") }
             for (i, s) in entries.enumerated() {
-                paletteCell(s, index: i, x: left + Double(i) * (colW + gap), y: top, w: colW, chipH: chipH, lines: texts[i])
+                paletteCell(s, index: i, x: left + Double(i % cols) * (colW + gap), y: top + Double(i / cols) * (chipH + 8 + labelH + gap * 1.5),
+                            w: colW, chipH: chipH, lines: texts[i])
             }
         case .grid:
             let n = entries.count
