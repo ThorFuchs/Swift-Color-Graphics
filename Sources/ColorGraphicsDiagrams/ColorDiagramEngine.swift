@@ -79,15 +79,19 @@ public struct ColorDiagramSource: Sendable {
 /// - Language `color`: fence `color`, files `*.color.json`; the source is a
 ///   ``ColorDiagramSource`` document.
 /// - `DiagramRequest/chartSize` replaces the request's frame size (padding kept).
-/// - The sheet is light in both appearances: swatch colours are data and are
-///   never restyled, so `supportsDarkAppearance` is false. `style` is not applied.
+/// - The sheet is light in both appearances, so `supportsDarkAppearance` is false.
+///   `DiagramRequest/style` gives the sheet around the swatches the background, ink
+///   and line colour of a document (``ColorGraphics/SheetColors``), light or dark.
+///   Swatch colours are data and are never restyled, so its accent and palette have
+///   no use here. The font stays Helvetica, whose widths fit the texts.
 /// - Drawn natively off the main actor: SVG everywhere, PDF with CoreGraphics
 ///   on Apple platforms (elsewhere ``artwork(for:)`` reports
 ///   `DiagramError/engine(_:)`; use ``drawing(for:)``).
 @MainActor
 public final class ColorDiagramEngine: DiagramEngine {
-    /// The version recorded in every artwork, equal to `ColorGraphicsEngine.version`.
-    public nonisolated static let engineVersion = ColorGraphicsEngine.version
+    /// The version recorded in every artwork: `ColorGraphicsEngine.version` and the revision of how a
+    /// request, with its document style, becomes a scene.
+    public nonisolated static let engineVersion = ColorGraphicsEngine.version + "+request.2"
     /// The package that provides the engine.
     public nonisolated static let packageName = "Swift-Color-Graphics"
     /// The largest source accepted, in UTF-8 bytes (4 MiB).
@@ -144,6 +148,13 @@ public final class ColorDiagramEngine: DiagramEngine {
         return s.unicodeScalars.allSatisfy { ("a"..."z").contains($0) || ("A"..."Z").contains($0) || ("0"..."9").contains($0) || $0 == "-" || $0 == "_" }
     }
 
+    /// The sheet in a document style. A colour with alpha counts as the opaque one.
+    nonisolated static func sheet(for style: DiagramStyle?) throws(DiagramError) -> SheetColors {
+        guard let style, !style.isEmpty else { return .light }
+        do { try style.validate() } catch let error as DiagramError { throw error } catch { throw .invalidOptions("\(error)") }
+        return .styled(background: style.background?.hex, ink: style.ink?.hex, line: style.lineColor?.hex)
+    }
+
     /// Resolves, lays out and draws a request as SVG on the calling thread. Every platform.
     public nonisolated static func drawing(for request: DiagramRequest) throws(DiagramError) -> ColorDrawing {
         guard request.language == .color else { throw .unsupportedLanguage(request.language) }
@@ -151,6 +162,7 @@ public final class ColorDiagramEngine: DiagramEngine {
             throw .invalidOptions("idPrefix must be 1 to 64 ASCII letters, digits, - or _, starting with a letter")
         }
         guard request.source.utf8.count <= maximumSourceLength else { throw .tooLong(limit: maximumSourceLength) }
+        let sheet = try sheet(for: request.style)
         do throws(ColorGraphicsError) {
             let source = try ColorDiagramSource(json: request.source)
             var colorRequest = source.request
@@ -160,7 +172,7 @@ public final class ColorDiagramEngine: DiagramEngine {
                                                 frame: ColorFrame(width: size.width, height: size.height, unit: f.unit, padding: f.padding),
                                                 parameters: colorRequest.parameters)
             }
-            let scene = try ColorGraphicsEngine.scene(for: colorRequest, in: source.context)
+            let scene = try ColorGraphicsEngine.scene(for: colorRequest, in: source.context, sheet: sheet)
             let svg = try SVGRenderer(idPrefix: (request.idPrefix ?? "cg") + "-").render(scene)
             return ColorDrawing(scene: scene, svg: svg)
         } catch {

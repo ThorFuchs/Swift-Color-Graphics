@@ -58,7 +58,7 @@ public struct SceneText: Hashable, Sendable {
     public var bold: Bool
     public var anchor: TextAnchor
     public var color: String
-    /// A white outline under the glyphs, for text drawn over lines.
+    /// An outline in the page colour under the glyphs, for text drawn over lines.
     public var halo = false
 }
 
@@ -140,4 +140,6 @@ public struct ColorScene: Hashable, Sendable {
     /// Warnings and notes from resolution and layout.
     public var diagnostics: [ColorDiagnostic]
     public var receipt: SceneReceipt
+    /// The colours of the sheet, which the renderers use for the page and the marker of unavailable colours.
+    public var sheet = SheetColors.light
 }

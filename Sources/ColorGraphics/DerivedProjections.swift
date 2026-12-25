@@ -99,7 +99,7 @@ extension Layout {
                 var ly = paletteBox.y + chipH + 6
                 if showPopulation {
                     shareW = colW * Double(e.count) / Double(result.eligibleCount)
-                    children.append(.rect(SceneRect(x: cx, y: ly, width: colW, height: barH, cornerRadius: 0, fill: .color("#EAEEF2"), stroke: nil)))
+                    children.append(.rect(SceneRect(x: cx, y: ly, width: colW, height: barH, cornerRadius: 0, fill: .color(SheetColors.current.track), stroke: nil)))
                     children.append(.rect(SceneRect(x: cx, y: ly, width: shareW, height: barH, cornerRadius: 0, fill: .color(Style.muted), stroke: nil)))
                     ly += barH + 6
                 }
@@ -121,7 +121,7 @@ extension Layout {
                 if showPopulation {
                     let trackW = min(lw, 200)
                     shareW = trackW * Double(e.count) / Double(result.eligibleCount)
-                    children.append(.rect(SceneRect(x: lx, y: ly, width: trackW, height: barH, cornerRadius: 0, fill: .color("#EAEEF2"), stroke: nil)))
+                    children.append(.rect(SceneRect(x: lx, y: ly, width: trackW, height: barH, cornerRadius: 0, fill: .color(SheetColors.current.track), stroke: nil)))
                     children.append(.rect(SceneRect(x: lx, y: ly, width: shareW, height: barH, cornerRadius: 0, fill: .color(Style.muted), stroke: nil)))
                 }
             }
@@ -165,7 +165,7 @@ extension Layout {
             for py in 0..<image.height {
                 for px in 0..<image.width where !inRegion(px, py) {
                     children.append(.rect(SceneRect(x: edgeX(px), y: edgeY(py), width: edgeX(px + 1) - edgeX(px), height: edgeY(py + 1) - edgeY(py),
-                                                    cornerRadius: 0, fill: .color("#FFFFFF"), stroke: nil)))
+                                                    cornerRadius: 0, fill: .color(SheetColors.current.background), stroke: nil)))
                 }
             }
             children.append(.rect(SceneRect(x: edgeX(r.x), y: edgeY(r.y), width: edgeX(r.x + r.width) - edgeX(r.x),

@@ -557,7 +557,7 @@ extension Layout {
                     } else {
                         t0 = s.t - step / 2; t1 = s.t + step / 2
                     }
-                    var children: [SceneElement] = [.path(ScenePath(commands: sectorCommands(t0, t1, overlap: 0), fill: .color(s.value.hex), stroke: SceneStroke(color: "#FFFFFF", width: 1.5)))]
+                    var children: [SceneElement] = [.path(ScenePath(commands: sectorCommands(t0, t1, overlap: 0), fill: .color(s.value.hex), stroke: SceneStroke(color: SheetColors.current.background, width: 1.5)))]
                     let mid = angle((t0 + t1) / 2)
                     let p = Self.polar(cx, cy, outer + 10, mid)
                     let block = lines(values(s))
