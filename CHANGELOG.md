@@ -6,6 +6,11 @@ merged (see `.github/workflows/release.yml`). Details of every wave are in
 
 ## Unreleased
 
+- `DiagramRequest.style` gives the sheet around the swatches the background,
+  ink and line colour of a document, light or dark (`SheetColors`, also a
+  parameter of `ColorGraphicsEngine.scene`). Swatches are data and keep their
+  colours; accent and palette have no use here. Without a style every drawing
+  is the same as before.
 - Doc comments for the public API of `ColorGraphicsDiagrams`
   (`ColorDrawing`, `ColorDiagramSource`, `ColorDiagramEngine`). No behaviour
   change.

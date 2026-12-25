@@ -51,11 +51,12 @@ public struct SVGRenderer: Sendable {
         }
         if hatch {
             out += "<pattern id=\"\(idPrefix)unavailable\" width=\"8\" height=\"8\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(45)\">"
-            out += "<rect width=\"8\" height=\"8\" fill=\"#F3F4F6\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"8\" stroke=\"#AEB6BF\" stroke-width=\"3\"/>"
+            out += "<rect width=\"8\" height=\"8\" fill=\"\(scene.sheet.hatchGround)\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"8\" stroke=\"\(scene.sheet.hatchLine)\" stroke-width=\"3\"/>"
             out += "</pattern>\n"
         }
         if hatch || !gradients.isEmpty { out += "</defs>\n" }
-        for e in scene.elements { write(e, indent: "", gradients: gradients, into: &out) }
+        if scene.sheet.paintsBackground { out += "<rect width=\"\(w)\" height=\"\(h)\" fill=\"\(scene.sheet.background)\"/>\n" }
+        for e in scene.elements { write(e, indent: "", gradients: gradients, haloColor: scene.sheet.background, into: &out) }
         out += "</svg>\n"
         return out
     }
@@ -88,7 +89,7 @@ public struct SVGRenderer: Sendable {
         }
     }
 
-    private func write(_ e: SceneElement, indent: String, gradients: [SceneGradient], into out: inout String) {
+    private func write(_ e: SceneElement, indent: String, gradients: [SceneGradient], haloColor: String, into out: inout String) {
         switch e {
         case .rect(let r):
             out += indent + "<rect x=\"\(num(r.x))\" y=\"\(num(r.y))\" width=\"\(num(r.width))\" height=\"\(num(r.height))\""
@@ -116,7 +117,7 @@ public struct SVGRenderer: Sendable {
             out += indent + "<text x=\"\(num(t.x))\" y=\"\(num(t.y))\" font-size=\"\(num(t.size))\""
             if t.bold { out += " font-weight=\"bold\"" }
             if t.anchor != .start { out += " text-anchor=\"\(t.anchor.rawValue)\"" }
-            if t.halo { out += " stroke=\"#FFFFFF\" stroke-width=\"3\" stroke-linejoin=\"round\" paint-order=\"stroke\"" }
+            if t.halo { out += " stroke=\"\(haloColor)\" stroke-width=\"3\" stroke-linejoin=\"round\" paint-order=\"stroke\"" }
             out += " fill=\"\(t.color)\">\(escape(t.text))</text>\n"
         case .line(let l):
             out += indent + "<line x1=\"\(num(l.x1))\" y1=\"\(num(l.y1))\" x2=\"\(num(l.x2))\" y2=\"\(num(l.y2))\"\(stroke(l.stroke))/>\n"
@@ -125,7 +126,7 @@ public struct SVGRenderer: Sendable {
             for m in g.metadata { out += " data-\(m.key)=\"\(escape(m.value))\"" }
             out += ">\n"
             if let title = g.title { out += indent + "  <title>\(escape(title))</title>\n" }
-            for c in g.children { write(c, indent: indent + "  ", gradients: gradients, into: &out) }
+            for c in g.children { write(c, indent: indent + "  ", gradients: gradients, haloColor: haloColor, into: &out) }
             out += indent + "</g>\n"
         }
     }

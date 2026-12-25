@@ -9,13 +9,20 @@ public enum ColorGraphicsEngine {
     public static let version = "color-graphics-cg05.1"
 
     /// Resolves and lays out a request.
-    public static func scene(for request: ColorRequest, in context: ColorContext) throws(ColorGraphicsError) -> ColorScene {
-        try scene(for: ColorResolver.resolve(request, in: context))
+    public static func scene(for request: ColorRequest, in context: ColorContext, sheet: SheetColors = .light) throws(ColorGraphicsError) -> ColorScene {
+        try scene(for: ColorResolver.resolve(request, in: context), sheet: sheet)
     }
 
     /// Lays out a resolved spec. Fails with
     /// ``ColorDiagnostic/Code/layoutOverflow`` when the frame is too small.
-    public static func scene(for spec: ColorSpec) throws(ColorGraphicsError) -> ColorScene {
+    public static func scene(for spec: ColorSpec, sheet: SheetColors = .light) throws(ColorGraphicsError) -> ColorScene {
+        let result = SheetColors.$current.withValue(sheet) { () -> Result<ColorScene, ColorGraphicsError> in
+            do throws(ColorGraphicsError) { return .success(try layOut(spec, sheet: sheet)) } catch { return .failure(error) }
+        }
+        return try result.get()
+    }
+
+    private static func layOut(_ spec: ColorSpec, sheet: SheetColors) throws(ColorGraphicsError) -> ColorScene {
         var layout = Layout(frame: spec.frame)
         let title: String
         switch spec.content {
@@ -73,18 +80,19 @@ public enum ColorGraphicsEngine {
                           diagnostics: spec.diagnostics + layout.diagnostics,
                           receipt: SceneReceipt(engineVersion: version, profile: spec.profile.rawValue,
                                                 colorReference: ColorReference.identifier, outputProfile: SRGBCodec.outputProfile,
-                                                fontProfile: HelveticaMetrics.profile, unit: spec.frame.unit))
+                                                fontProfile: HelveticaMetrics.profile, unit: spec.frame.unit),
+                          sheet: sheet)
     }
 }
 
-/// Fixed presentation constants of the neutral light sheet.
+/// Presentation constants, with the colours of the sheet that is laid out.
 enum Style {
-    static let ink = "#1F2328"
-    static let muted = "#59636E"
-    static let rule = "#D0D7DE"
-    static let chipStroke = SceneStroke(color: "#000000", opacity: 0.18, width: 1)
-    static let previewStroke = SceneStroke(color: "#000000", opacity: 0.45, width: 1, dash: [4, 3])
-    static let missingStroke = SceneStroke(color: "#59636E", opacity: 1, width: 1, dash: [4, 3])
+    static var ink: String { SheetColors.current.ink }
+    static var muted: String { SheetColors.current.muted }
+    static var rule: String { SheetColors.current.rule }
+    static var chipStroke: SceneStroke { SceneStroke(color: SheetColors.current.outline, opacity: 0.18, width: 1) }
+    static var previewStroke: SceneStroke { SceneStroke(color: SheetColors.current.outline, opacity: 0.45, width: 1, dash: [4, 3]) }
+    static var missingStroke: SceneStroke { SceneStroke(color: muted, opacity: 1, width: 1, dash: [4, 3]) }
     static let primarySize = 13.0
     static let secondarySize = 11.5
     static let headingSize = 13.0

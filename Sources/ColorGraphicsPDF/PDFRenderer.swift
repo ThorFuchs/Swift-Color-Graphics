@@ -37,40 +37,40 @@ public struct PDFRenderer: Sendable {
         context.saveGState()
         context.translateBy(x: 0, y: scene.height)
         context.scaleBy(x: 1, y: -1)
-        context.setFillColor(color("#FFFFFF"))
+        context.setFillColor(color(scene.sheet.background))
         context.fill(CGRect(x: 0, y: 0, width: scene.width, height: scene.height))
-        draw(scene.elements, in: context)
+        draw(scene.elements, sheet: scene.sheet, in: context)
         context.restoreGState()
     }
 
-    func draw(_ elements: [SceneElement], in context: CGContext) {
+    func draw(_ elements: [SceneElement], sheet: SheetColors, in context: CGContext) {
         for element in elements {
             switch element {
             case .rect(let r):
                 let rect = CGRect(x: r.x, y: r.y, width: r.width, height: r.height)
                 let radius = max(0, min(r.cornerRadius, r.width / 2, r.height / 2))
                 paint(CGPath(roundedRect: rect, cornerWidth: radius, cornerHeight: radius, transform: nil), bounds: rect,
-                      fill: r.fill, stroke: r.stroke, in: context)
+                      fill: r.fill, stroke: r.stroke, sheet: sheet, in: context)
             case .circle(let c):
                 let rect = CGRect(x: c.cx - c.r, y: c.cy - c.r, width: 2 * c.r, height: 2 * c.r)
-                paint(CGPath(ellipseIn: rect, transform: nil), bounds: rect, fill: c.fill, stroke: c.stroke, in: context)
+                paint(CGPath(ellipseIn: rect, transform: nil), bounds: rect, fill: c.fill, stroke: c.stroke, sheet: sheet, in: context)
             case .path(let p):
                 let path = cgPath(p.commands)
-                paint(path, bounds: path.boundingBoxOfPath, fill: p.fill, stroke: p.stroke, in: context)
+                paint(path, bounds: path.boundingBoxOfPath, fill: p.fill, stroke: p.stroke, sheet: sheet, in: context)
             case .line(let l):
                 let path = CGMutablePath()
                 path.move(to: CGPoint(x: l.x1, y: l.y1))
                 path.addLine(to: CGPoint(x: l.x2, y: l.y2))
-                paint(path, bounds: path.boundingBoxOfPath, fill: .none, stroke: l.stroke, in: context)
+                paint(path, bounds: path.boundingBoxOfPath, fill: .none, stroke: l.stroke, sheet: sheet, in: context)
             case .text(let t):
-                drawText(t, in: context)
+                drawText(t, sheet: sheet, in: context)
             case .group(let g):
-                draw(g.children, in: context)
+                draw(g.children, sheet: sheet, in: context)
             }
         }
     }
 
-    func paint(_ path: CGPath, bounds: CGRect, fill: SceneFill, stroke: SceneStroke?, in context: CGContext) {
+    func paint(_ path: CGPath, bounds: CGRect, fill: SceneFill, stroke: SceneStroke?, sheet: SheetColors, in context: CGContext) {
         switch fill {
         case .none:
             break
@@ -82,9 +82,9 @@ public struct PDFRenderer: Sendable {
             context.saveGState()
             context.addPath(path)
             context.clip()
-            context.setFillColor(color("#F3F4F6"))
+            context.setFillColor(color(sheet.hatchGround))
             context.fill(bounds)
-            context.setStrokeColor(color("#AEB6BF"))
+            context.setStrokeColor(color(sheet.hatchLine))
             context.setLineWidth(3)
             // The SVG pattern: lines 8 apart, rotated 45° (x + y = constant).
             let step = 8 * 2.0.squareRoot()
@@ -151,7 +151,7 @@ public struct PDFRenderer: Sendable {
         return p
     }
 
-    func drawText(_ t: SceneText, in context: CGContext) {
+    func drawText(_ t: SceneText, sheet: SheetColors, in context: CGContext) {
         let font = CTFontCreateWithName((t.bold ? "Helvetica-Bold" : "Helvetica") as CFString, t.size, nil)
         let attributes: [CFString: Any] = [
             kCTFontAttributeName: font,
@@ -171,7 +171,7 @@ public struct PDFRenderer: Sendable {
             context.setTextDrawingMode(.stroke)
             context.setLineWidth(3)
             context.setLineJoin(.round)
-            context.setStrokeColor(color("#FFFFFF"))
+            context.setStrokeColor(color(sheet.background))
             context.textPosition = .zero
             CTLineDraw(line, context)
         }
