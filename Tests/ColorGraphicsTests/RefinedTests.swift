@@ -46,15 +46,22 @@ import Testing
         }
     }
 
+    private struct Box {
+        let name: String
+        let left, right, top, bottom: Double
+
+        func overlaps(_ other: Box) -> Bool { left < other.right && other.left < right && top < other.bottom && other.top < bottom }
+    }
+
     @Test func namesDoNotOverlap() throws {
         for (id, _, s) in try scenes() {
-            let boxes = texts(s.elements).filter { !$0.text.isEmpty }.map { t -> (String, CGRect) in
+            let boxes = texts(s.elements).filter { !$0.text.isEmpty }.map { t -> Box in
                 let w = InterMetrics.width(of: t.text, size: t.size, bold: t.bold)
                 let x = t.anchor == .start ? t.x : t.anchor == .middle ? t.x - w / 2 : t.x - w
-                return (t.text, CGRect(x: x, y: t.y - t.size * 0.7, width: w, height: t.size * 0.7))
+                return Box(name: t.text, left: x, right: x + w, top: t.y - t.size * 0.7, bottom: t.y)
             }
             for (i, a) in boxes.enumerated() {
-                for b in boxes[(i + 1)...] { #expect(!a.1.intersects(b.1), "\(id): \(a.0) and \(b.0)") }
+                for b in boxes[(i + 1)...] { #expect(!a.overlaps(b), "\(id): \(a.name) and \(b.name)") }
             }
         }
     }
