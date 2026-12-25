@@ -27,12 +27,16 @@ public enum HelveticaMetrics {
 
     /// The text, shortened with an ellipsis to fit `maximumWidth`.
     public static func fit(_ text: String, maximumWidth: Double, size: Double, bold: Bool = false) -> (text: String, truncated: Bool) {
-        guard width(of: text, size: size, bold: bold) > maximumWidth else { return (text, false) }
+        shortened(text, to: maximumWidth) { width(of: $0, size: size, bold: bold) }
+    }
+
+    static func shortened(_ text: String, to maximumWidth: Double, by width: (String) -> Double) -> (text: String, truncated: Bool) {
+        guard width(text) > maximumWidth else { return (text, false) }
         var characters = Array(text)
         while !characters.isEmpty {
             characters.removeLast()
             let candidate = String(characters).trimmingTrailingSpaces + "…"
-            if width(of: candidate, size: size, bold: bold) <= maximumWidth { return (candidate, true) }
+            if width(candidate) <= maximumWidth { return (candidate, true) }
         }
         return ("", true)
     }

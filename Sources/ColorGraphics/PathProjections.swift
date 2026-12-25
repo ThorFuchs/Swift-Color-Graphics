@@ -32,34 +32,52 @@ extension Layout {
         return h
     }
 
+    /// Small print about methods and limits. A sheet without notes keeps it in the summary; returns the height drawn.
+    mutating func noteBlock(_ lines: [LabelLine], top y: Double, gap: Double = 0) -> Double {
+        guard Style.showsNotes else {
+            summary.append(lines.map(\.text).joined(separator: " "))
+            return 0
+        }
+        return captionBlock(lines, top: y) + gap
+    }
+
+    /// The height of one line of small print with its distance, 0 on a sheet without notes.
+    var noteHeight: Double { Style.showsNotes ? Style.lineHeight(11) + (Style.refined ? 12 : 6) : 0 }
+
+    /// A place along a path: `t = 0.25`, or `25 %` on a refined sheet.
+    func placeText(_ t: Double, plain: String = "t = ") -> String {
+        Style.refined ? formatNumber(t * 100, digits: 1) + " %" : plain + formatNumber(t)
+    }
+
     /// A chip with a label block, horizontal (labels below) or vertical (labels beside).
     mutating func strip(_ items: [(swatch: ResolvedSwatch?, lines: [LabelLine], id: String, title: String, meta: [SceneGroup.Metadata])],
                         orientation: Orientation, top y0: Double, height h: Double, missingText: String = "MISSING") throws(ColorGraphicsError) {
         let gap = Style.gap
-        let labelH = items.map { Self.blockHeight($0.lines) }.max() ?? 0
         let n = Double(items.count)
+        let colW = (width - gap * (n - 1)) / n
+        let texts = compact(items.map(\.lines), width: orientation == .horizontal ? colW : width * 0.5)
+        let labelH = texts.map(Self.blockHeight).max() ?? 0
         switch orientation {
         case .horizontal:
-            let colW = (width - gap * (n - 1)) / n
-            let chipH = min(h - labelH - 8, 220)
+            let chipH = Style.highest(min(h - labelH - 8, 220), width: colW)
             guard colW >= 40, chipH >= 24 else { throw overflow("a strip of \(items.count) entries") }
             for (i, item) in items.enumerated() {
                 let x = left + Double(i) * (colW + gap)
                 var children: [SceneElement] = []
                 chip(item.swatch, x: x, y: y0, width: colW, height: chipH, missingText: missingText, into: &children)
-                _ = labelBlock(item.lines, x: x, top: y0 + chipH + 8, maxWidth: colW, into: &children)
+                _ = labelBlock(texts[i], x: x, top: y0 + chipH + 8, maxWidth: colW, into: &children)
                 summary.append(item.title)
                 group(item.id, title: item.title, metadata: item.meta, children: children)
             }
         case .vertical:
-            let rowH = (h - gap * (n - 1)) / n
+            let rowH = Style.refined ? min((h - gap * (n - 1)) / n, 72) : (h - gap * (n - 1)) / n
             let chipW = min(width * 0.45, 260)
             guard rowH >= max(24, labelH) else { throw overflow("a vertical strip of \(items.count) entries") }
             for (i, item) in items.enumerated() {
                 let y = y0 + Double(i) * (rowH + gap)
                 var children: [SceneElement] = []
                 chip(item.swatch, x: left, y: y, width: chipW, height: rowH, missingText: missingText, into: &children)
-                _ = labelBlock(item.lines, x: left + chipW + 16, top: y + (rowH - Self.blockHeight(item.lines)) / 2,
+                _ = labelBlock(texts[i], x: left + chipW + 16, top: y + (rowH - Self.blockHeight(texts[i])) / 2,
                                maxWidth: width - chipW - 16, into: &children)
                 summary.append(item.title)
                 group(item.id, title: item.title, metadata: item.meta, children: children)
@@ -87,7 +105,9 @@ extension Layout {
                           caption("\(i.algorithm) \(i.algorithmVersion) · region \(i.region) · alpha ≥ \(i.minimumAlpha) · \(i.sampling) · \(i.workingSpace)", y: 0),
                           caption("Denominator: \(formatNumber(denominator)) eligible samples", y: 0)]
         }
-        var y = top + captionBlock(basisLines, top: top) + 14
+        let title = Style.refined && basis.isMeasured ? [LabelLine(text: basis.label, bold: true, size: Style.headingSize, color: Style.ink)] : [basisLines[0]]
+        var y = top + captionBlock(title, top: top)
+        y += noteBlock(Array(basisLines.dropFirst()), top: y) + (Style.refined ? 10 : 14)
 
         struct Segment { var swatch: ResolvedSwatch?; var weight: Double; var lines: [LabelLine]; var id: String; var title: String; var meta: [SceneGroup.Metadata] }
         func shareText(_ w: Double) -> String { formatNumber(w / denominator * 100, digits: 1) + " %" }
@@ -120,6 +140,21 @@ extension Layout {
         }
 
         let legendH = segments.map { Self.blockHeight($0.lines) }.max() ?? 0
+        if Style.refined, orientation == .horizontal {
+            try refinedShares(segments.map { ($0.swatch, $0.weight / denominator, $0.lines, $0.id, $0.title, $0.meta) }, top: y)
+            return
+        }
+        // Names beside parts lower than them take one line each.
+        if Style.refined, segments.contains(where: { $0.weight / denominator * (height - (y - top)) < Self.blockHeight($0.lines) }) {
+            for i in segments.indices where segments[i].lines.count > 1 {
+                var line = segments[i].lines[0]
+                line.text = segments[i].lines.map(\.text).joined(separator: " · ")
+                line.bold = false
+                segments[i].lines = [line]
+            }
+        }
+        // Parts of a refined bar stand apart by a hairline of the page.
+        let between = Style.refined ? 2.0 : 0
         switch orientation {
         case .horizontal:
             let barH = min(96, height - (y - top) - legendH - 16)
@@ -159,7 +194,7 @@ extension Layout {
             for (i, s) in segments.enumerated() {
                 let h = s.weight / denominator * barH
                 var children: [SceneElement] = []
-                chip(s.swatch, x: left, y: sy, width: barW, height: h, radius: 0, missingText: h >= 20 ? "UNASSIGNED" : "", into: &children)
+                chip(s.swatch, x: left, y: sy, width: barW, height: max(1, h - between), radius: Style.refined ? 6 : 0, missingText: h >= 20 && !Style.refined ? "UNASSIGNED" : "", into: &children)
                 let block = Self.blockHeight(s.lines)
                 children.append(.line(SceneLine(x1: left + barW + 4, y1: centres[i], x2: left + barW + 16, y2: tops[i] + block / 2, stroke: SceneStroke(color: Style.rule))))
                 _ = labelBlock(s.lines, x: left + barW + 22, top: tops[i], maxWidth: width - barW - 22, into: &children)
@@ -207,24 +242,47 @@ extension Layout {
 
     mutating func gradientBar(_ g: ResolvedGradient, orientation: Orientation, showStops: Bool, ticks: [Double]) throws(ColorGraphicsError) {
         let fill = try gradientFill(g, vertical: orientation == .vertical)
-        let captionH = Style.lineHeight(11) + 6
+        let captionH = noteHeight
+        // A refined bar marks a stop beside it instead of drawing a line through its colours.
+        let refined = Style.refined, corner = refined ? 10.0 : 0
+        let ticks = refined && showStops ? ticks.filter { t in !g.stops.contains { abs($0.position - t) < 1e-9 } } : ticks
         var bar: [SceneElement] = []
-        let stopLines: [[LabelLine]] = g.stops.map { lines([$0.swatch.text(.name), $0.value.hex, "at \(formatNumber($0.position))"]) }
-        let stopH = showStops ? (stopLines.map(Self.blockHeight).max() ?? 0) + 10 : 0
+        let stopLines: [[LabelLine]] = g.stops.map { lines([$0.swatch.text(.name), $0.value.hex, placeText($0.position, plain: "at ")]) }
+        // Names that would touch stand on further levels of a refined horizontal bar.
+        var levels = g.stops.map { _ in 0 }
+        if refined, showStops, orientation == .horizontal {
+            var ends: [Double] = []
+            for i in g.stops.indices {
+                let w = stopLines[i].map { Style.width(of: $0.text, size: $0.size, bold: $0.bold) }.max() ?? 0
+                let x = left + g.stops[i].position * width
+                let start = i == 0 ? x : i == g.stops.count - 1 ? x - w : x - w / 2
+                let level = ends.firstIndex { $0 + 10 <= start } ?? ends.count
+                if level == ends.count { ends.append(start + w) } else { ends[level] = start + w }
+                levels[i] = level
+            }
+        }
+        let blockH = stopLines.map(Self.blockHeight).max() ?? 0
+        let stopH = showStops ? blockH + 10 : 0
+        // The second level stands below the bar.
+        let belowH = levels.contains { $0 > 0 } ? blockH + 10 : 0
+        if (levels.max() ?? 0) > 1 { throw overflow("the names of \(g.stops.count) stops") }
         switch orientation {
         case .horizontal:
-            let tickH = ticks.isEmpty ? 0 : 26.0
-            let barH = min(140, height - stopH - tickH - captionH)
+            let tickH = max(ticks.isEmpty ? 0 : 26.0, belowH)
+            let barH = min(refined ? 96 : 140, height - stopH - tickH - captionH)
             guard barH >= 24 else { throw overflow("the gradient bar") }
             let y0 = top + (height - stopH - tickH - captionH - barH) / 2 + stopH
-            bar.append(.rect(SceneRect(x: left, y: y0, width: width, height: barH, cornerRadius: 0, fill: .gradient(fill), stroke: Style.chipStroke)))
+            bar.append(.rect(SceneRect(x: left, y: y0, width: width, height: barH, cornerRadius: corner, fill: .gradient(fill), stroke: Style.chipStroke)))
             elements.append(.group(SceneGroup(id: uniqueID("gradient"), title: "Gradient path", metadata: [.init("interpolation", g.interpolation.rawValue)], children: bar)))
             if showStops {
                 for (i, s) in g.stops.enumerated() {
                     let x = left + s.position * width
                     let anchor: TextAnchor = i == 0 ? .start : i == g.stops.count - 1 ? .end : .middle
-                    var children: [SceneElement] = [.line(SceneLine(x1: x, y1: y0 - 6, x2: x, y2: y0 + barH, stroke: SceneStroke(color: Style.ink, width: 1.5)))]
-                    var ly = y0 - stopH
+                    let below = levels[i] > 0, edge = min(max(x, left + 0.5), left + width - 0.5)
+                    var children: [SceneElement] = [.line(refined
+                        ? SceneLine(x1: edge, y1: below ? y0 + barH + 3 : y0 - 8, x2: edge, y2: below ? y0 + barH + 8 : y0 - 3, stroke: SceneStroke(color: Style.muted, opacity: 0.6))
+                        : SceneLine(x1: x, y1: y0 - 6, x2: x, y2: y0 + barH, stroke: SceneStroke(color: Style.ink, width: 1.5)))]
+                    var ly = below ? y0 + barH + 12 : y0 - stopH
                     for line in stopLines[i] {
                         children.append(text(line.text, x: x, baseline: ly + line.size * 0.95, size: line.size, bold: line.bold, color: line.color, anchor: anchor))
                         ly += Style.lineHeight(line.size)
@@ -236,24 +294,27 @@ extension Layout {
             }
             for t in ticks {
                 let x = left + t * width
-                elements.append(.line(SceneLine(x1: x, y1: y0 + barH, x2: x, y2: y0 + barH + 6, stroke: SceneStroke(color: Style.ink))))
-                elements.append(text("t = " + formatNumber(t), x: x, baseline: y0 + barH + 20, size: 11, color: Style.muted,
+                // A name below the bar already tells the place.
+                if zip(g.stops, levels).contains(where: { $1 > 0 && abs(left + $0.position * width - x) < 70 }) { continue }
+                elements.append(.line(SceneLine(x1: x, y1: y0 + barH, x2: x, y2: y0 + barH + 6, stroke: SceneStroke(color: refined ? Style.rule : Style.ink))))
+                elements.append(text(placeText(t), x: x, baseline: y0 + barH + 20, size: 11, color: Style.muted,
                                      anchor: t == 0 ? .start : t == 1 ? .end : .middle))
             }
-            _ = captionBlock([caption(interpolationCaption(g), y: 0)], top: top + height - captionH + 6)
+            _ = noteBlock([caption(interpolationCaption(g), y: 0)], top: refined ? y0 + barH + tickH + 12 : top + height - captionH + 6)
         case .vertical:
-            let barW = min(160, width * 0.35)
+            let barW = min(refined ? 96 : 160, width * 0.35)
             let tickW = ticks.isEmpty ? 0 : 64.0
             let barH = height - captionH
             let x0 = left + tickW
-            bar.append(.rect(SceneRect(x: x0, y: top, width: barW, height: barH, cornerRadius: 0, fill: .gradient(fill), stroke: Style.chipStroke)))
+            bar.append(.rect(SceneRect(x: x0, y: top, width: barW, height: barH, cornerRadius: corner, fill: .gradient(fill), stroke: Style.chipStroke)))
             elements.append(.group(SceneGroup(id: uniqueID("gradient"), title: "Gradient path", metadata: [.init("interpolation", g.interpolation.rawValue)], children: bar)))
             if showStops {
                 for (i, s) in g.stops.enumerated() {
                     let y = top + s.position * barH
                     let block = Self.blockHeight(stopLines[i])
                     let ly = min(max(y - block / 2, top), top + barH - block)
-                    var children: [SceneElement] = [.line(SceneLine(x1: x0, y1: y, x2: x0 + barW + 10, y2: y, stroke: SceneStroke(color: Style.ink, width: 1.5)))]
+                    var children: [SceneElement] = [.line(SceneLine(x1: refined ? x0 + barW + 3 : x0, y1: y, x2: x0 + barW + 10, y2: y,
+                                                                            stroke: refined ? SceneStroke(color: Style.muted, opacity: 0.6) : SceneStroke(color: Style.ink, width: 1.5)))]
                     _ = labelBlock(stopLines[i], x: x0 + barW + 16, top: ly, maxWidth: width - tickW - barW - 16, into: &children)
                     let title = "Stop \(i + 1) at \(formatNumber(s.position)): \(describe(s.swatch))"
                     summary.append(title)
@@ -262,29 +323,31 @@ extension Layout {
             }
             for t in ticks {
                 let y = top + t * barH
-                elements.append(.line(SceneLine(x1: x0 - 6, y1: y, x2: x0, y2: y, stroke: SceneStroke(color: Style.ink))))
+                elements.append(.line(SceneLine(x1: x0 - 6, y1: y, x2: x0, y2: y, stroke: SceneStroke(color: refined ? Style.rule : Style.ink))))
                 let baseline = t == 0 ? y + 10 : t == 1 ? y - 2 : y + 4
-                elements.append(text("t = " + formatNumber(t), x: x0 - 10, baseline: baseline, size: 11, color: Style.muted, anchor: .end))
+                elements.append(text(placeText(t), x: x0 - 10, baseline: baseline, size: 11, color: Style.muted, anchor: .end))
             }
-            _ = captionBlock([caption(interpolationCaption(g), y: 0)], top: top + height - captionH + 6)
+            _ = noteBlock([caption(interpolationCaption(g), y: 0)], top: top + height - captionH + 6)
         }
     }
 
     mutating func gradientSamples(_ g: ResolvedGradient, samples: [GradientSample], labels: [LabelField], orientation: Orientation) throws(ColorGraphicsError) {
-        let captionH = Style.lineHeight(11) + 6
-        let refH = 18.0
+        let captionH = noteHeight
+        let refH = Style.refined ? 12.0 : 18
         let fill = try gradientFill(g, vertical: false)
         elements.append(.group(SceneGroup(id: uniqueID("gradient"), title: "Gradient path the samples are taken from",
                                           metadata: [.init("interpolation", g.interpolation.rawValue)],
-                                          children: [.rect(SceneRect(x: left, y: top, width: width, height: refH, cornerRadius: 0, fill: .gradient(fill), stroke: Style.chipStroke))])))
+                                          children: [.rect(SceneRect(x: left, y: top, width: width, height: refH, cornerRadius: Style.refined ? 6 : 0, fill: .gradient(fill), stroke: Style.chipStroke))])))
         for s in samples {
             let x = left + s.position * width
-            elements.append(.line(SceneLine(x1: x, y1: top + refH, x2: x, y2: top + refH + 8, stroke: SceneStroke(color: Style.ink, width: 1.5))))
+            let mark = Style.refined ? min(max(x, left + 0.5), left + width - 0.5) : x
+            elements.append(.line(SceneLine(x1: mark, y1: top + refH + (Style.refined ? 3 : 0), x2: mark, y2: top + refH + 8,
+                                            stroke: Style.refined ? SceneStroke(color: Style.muted, opacity: 0.6) : SceneStroke(color: Style.ink, width: 1.5))))
         }
         let items = samples.enumerated().map { i, s in
             let values = labels.map { f -> String in
                 switch f {
-                case .position: "t = " + formatNumber(s.position)
+                case .position: placeText(s.position)
                 case .rgb: s.value.rgbText
                 default: s.value.hex
                 }
@@ -296,32 +359,32 @@ extension Layout {
         }
         let y0 = top + refH + 20
         try strip(items, orientation: orientation, top: y0, height: height - (y0 - top) - captionH)
-        _ = captionBlock([caption(interpolationCaption(g) + " · \(samples.count) samples", y: 0)], top: top + height - captionH + 6)
+        _ = noteBlock([caption(interpolationCaption(g) + " · \(samples.count) samples", y: 0)], top: top + height - captionH + 6)
     }
 
     // MARK: Direct grid
 
     mutating func grid(_ cells: [[ResolvedSwatch?]], rowKeys: [String], columnKeys: [String], labels: [LabelField]) throws(ColorGraphicsError) {
         let gap = 10.0, headerH = 24.0
-        let keyW = (rowKeys.map { HelveticaMetrics.width(of: $0, size: 12, bold: true) }.max() ?? 0) + 16
+        let keyW = (rowKeys.map { Style.width(of: $0, size: 12, bold: true) }.max() ?? 0) + 16
         let rows = Double(cells.count), cols = Double(columnKeys.count)
         let colW = (width - keyW - gap * (cols - 1)) / cols
-        let cellH = (height - headerH - gap * (rows - 1)) / rows
-        let labelH = Self.blockHeight(lines(labels.map { _ in "x" }))
-        let chipH = cellH - labelH - 6
+        let texts = compact(cells.flatMap { $0 }.map { c in lines(c.map { s in labels.map { s.text($0) } } ?? [Style.refined ? "Missing" : "Missing cell"]) }, width: colW)
+        let labelH = Style.refined ? texts.map(Self.blockHeight).max() ?? 0 : Self.blockHeight(lines(labels.map { _ in "x" }))
+        let chipH = Style.highest((height - headerH - gap * (rows - 1)) / rows - labelH - 6, width: colW * 0.7)
+        let cellH = chipH + labelH + 6
         guard colW >= 48, chipH >= 20 else { throw overflow("a \(cells.count)×\(columnKeys.count) grid") }
         for (j, key) in columnKeys.enumerated() {
-            elements.append(text(key, x: left + keyW + Double(j) * (colW + gap), baseline: top + 15, size: 12, bold: true, color: Style.muted, maxWidth: colW))
+            elements.append(text(key, x: left + keyW + Double(j) * (colW + gap), baseline: top + 15, size: 12, bold: !Style.refined, color: Style.muted, maxWidth: colW))
         }
         for (i, row) in cells.enumerated() {
             let y = top + headerH + Double(i) * (cellH + gap)
-            elements.append(text(rowKeys[i], x: left, baseline: y + chipH / 2 + 4, size: 12, bold: true, color: Style.muted, maxWidth: keyW - 8))
+            elements.append(text(rowKeys[i], x: left, baseline: y + chipH / 2 + 4, size: 12, bold: !Style.refined, color: Style.muted, maxWidth: keyW - 8))
             for (j, cell) in row.enumerated() {
                 let x = left + keyW + Double(j) * (colW + gap)
                 var children: [SceneElement] = []
-                chip(cell, x: x, y: y, width: colW, height: chipH, missingText: "MISSING", into: &children)
-                let values = cell.map { s in labels.map { s.text($0) } } ?? ["Missing cell"]
-                _ = labelBlock(lines(values), x: x, top: y + chipH + 6, maxWidth: colW, into: &children)
+                chip(cell, x: x, y: y, width: colW, height: chipH, missingText: Style.refined ? "" : "MISSING", into: &children)
+                _ = labelBlock(texts[i * columnKeys.count + j], x: x, top: y + chipH + 6, maxWidth: colW, into: &children)
                 var meta: [SceneGroup.Metadata] = [.init("row", rowKeys[i]), .init("column", columnKeys[j])]
                 let title: String
                 if let cell {
@@ -355,6 +418,10 @@ extension Layout {
 
     mutating func hueWheel(entries: [HueEntry], relations: [HueRelation], radial: RadialPolicy, neutral: NeutralPolicy,
                            hueGuide: Bool, labels: [LabelField]) throws(ColorGraphicsError) {
+        if Style.refined {
+            try refinedHueWheel(entries: entries, relations: relations, radial: radial, neutral: neutral, hueGuide: hueGuide, labels: labels)
+            return
+        }
         let neutrals = entries.filter { $0.hsl.hue == nil }
         let listW = neutral == .separateList && !neutrals.isEmpty ? min(200, width * 0.3) : 0
         let side = min(height - 20, width - listW - (listW > 0 ? 16 : 0))
@@ -488,8 +555,8 @@ extension Layout {
         }
         let captionLines = [caption("HSL hue \(formatNumber(h.startHue, digits: 1))° → \(formatNumber(end, digits: 1))° (\(h.spanDegrees > 0 ? "increasing" : "decreasing")) · S \(formatNumber(h.saturation)) · L \(formatNumber(h.lightness)) · \(samplingText)", y: 0),
                             caption("Digital hue order in sRGB, not a physical or wavelength spectrum.", y: 0)]
-        let captionH = Self.blockHeight(captionLines) + 8
-        _ = captionBlock(captionLines, top: top + height - captionH + 8)
+        let captionH = Style.showsNotes ? Self.blockHeight(captionLines) + 8 : 0
+        if Style.showsNotes { _ = captionBlock(captionLines, top: top + height - captionH + 8) }
         summary.append(captionLines.map(\.text).joined(separator: " "))
         func values(_ s: HueSample) -> [String] {
             labels.map { f in
@@ -527,7 +594,7 @@ extension Layout {
                 cx = left + width / 2
                 cy = top + availH / 2
             }
-            let inner = outer * (arc ? 0.68 : 0.72)
+            let inner = outer * (Style.refined ? 0.76 : arc ? 0.68 : 0.72)
             guard outer >= 60 else { throw overflow("the hue \(arc ? "arc" : "ring")") }
             func sectorCommands(_ t0: Double, _ t1: Double, overlap: Double) -> [PathCommand] {
                 var a0 = angle(t0), a1 = angle(t1)
@@ -590,10 +657,10 @@ extension Layout {
                 for t in marks {
                     let a = angle(t)
                     let p0 = Self.polar(cx, cy, inner - 2, a), p1 = Self.polar(cx, cy, inner - 9, a), lp = Self.polar(cx, cy, inner - 22, a)
-                    guide.append(.line(SceneLine(x1: p0.x, y1: p0.y, x2: p1.x, y2: p1.y, stroke: SceneStroke(color: Style.ink))))
+                    guide.append(.line(SceneLine(x1: p0.x, y1: p0.y, x2: p1.x, y2: p1.y, stroke: SceneStroke(color: Style.refined ? Style.muted : Style.ink, opacity: Style.refined ? 0.6 : 1))))
                     guide.append(text(hueText(h.startHue + h.spanDegrees * t), x: lp.x, baseline: lp.y + 4, size: 10, color: Style.muted, anchor: .middle))
                 }
-                if case .discrete = h.sampling, !arc {
+                if case .discrete = h.sampling, !arc, !Style.refined {
                     guide.append(.circle(SceneCircle(cx: cx, cy: cy, r: inner - 6, fill: .none, stroke: SceneStroke(color: Style.rule, dash: [2, 3]))))
                     guide.append(text("0° at top, clockwise", x: cx, baseline: cy + 4, size: 11, color: Style.muted, anchor: .middle))
                 }

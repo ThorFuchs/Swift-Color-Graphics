@@ -27,7 +27,8 @@ public struct SVGRenderer: Sendable {
         let w = num(scene.width), h = num(scene.height)
         out += "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"\(w)\" height=\"\(h)\" viewBox=\"0 0 \(w) \(h)\""
         out += " role=\"img\" aria-labelledby=\"\(idPrefix)title \(idPrefix)desc\""
-        out += " font-family=\"\(HelveticaMetrics.fontFamily)\""
+        let isInter = scene.receipt.fontProfile == InterMetrics.profile
+        out += " font-family=\"\(isInter ? InterMetrics.fontFamily : HelveticaMetrics.fontFamily)\""
         out += " data-engine=\"\(escape(scene.receipt.engineVersion))\" data-profile=\"\(escape(scene.receipt.profile))\""
         out += " data-color-reference=\"\(escape(scene.receipt.colorReference))\" data-output-profile=\"\(escape(scene.receipt.outputProfile))\""
         out += " data-font-profile=\"\(escape(scene.receipt.fontProfile))\" data-unit=\"\(scene.receipt.unit.rawValue)\">\n"
@@ -56,7 +57,7 @@ public struct SVGRenderer: Sendable {
         }
         if hatch || !gradients.isEmpty { out += "</defs>\n" }
         if scene.sheet.paintsBackground { out += "<rect width=\"\(w)\" height=\"\(h)\" fill=\"\(scene.sheet.background)\"/>\n" }
-        for e in scene.elements { write(e, indent: "", gradients: gradients, haloColor: scene.sheet.background, into: &out) }
+        for e in scene.elements { write(e, indent: "", gradients: gradients, haloColor: scene.sheet.background, boldWeight: isInter ? "600" : "bold", into: &out) }
         out += "</svg>\n"
         return out
     }
@@ -89,7 +90,7 @@ public struct SVGRenderer: Sendable {
         }
     }
 
-    private func write(_ e: SceneElement, indent: String, gradients: [SceneGradient], haloColor: String, into out: inout String) {
+    private func write(_ e: SceneElement, indent: String, gradients: [SceneGradient], haloColor: String, boldWeight: String, into out: inout String) {
         switch e {
         case .rect(let r):
             out += indent + "<rect x=\"\(num(r.x))\" y=\"\(num(r.y))\" width=\"\(num(r.width))\" height=\"\(num(r.height))\""
@@ -115,7 +116,7 @@ public struct SVGRenderer: Sendable {
             out += "/>\n"
         case .text(let t):
             out += indent + "<text x=\"\(num(t.x))\" y=\"\(num(t.y))\" font-size=\"\(num(t.size))\""
-            if t.bold { out += " font-weight=\"bold\"" }
+            if t.bold { out += " font-weight=\"\(boldWeight)\"" }
             if t.anchor != .start { out += " text-anchor=\"\(t.anchor.rawValue)\"" }
             if t.halo { out += " stroke=\"\(haloColor)\" stroke-width=\"3\" stroke-linejoin=\"round\" paint-order=\"stroke\"" }
             out += " fill=\"\(t.color)\">\(escape(t.text))</text>\n"
@@ -126,7 +127,7 @@ public struct SVGRenderer: Sendable {
             for m in g.metadata { out += " data-\(m.key)=\"\(escape(m.value))\"" }
             out += ">\n"
             if let title = g.title { out += indent + "  <title>\(escape(title))</title>\n" }
-            for c in g.children { write(c, indent: indent + "  ", gradients: gradients, haloColor: haloColor, into: &out) }
+            for c in g.children { write(c, indent: indent + "  ", gradients: gradients, haloColor: haloColor, boldWeight: boldWeight, into: &out) }
             out += indent + "</g>\n"
         }
     }
