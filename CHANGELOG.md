@@ -14,6 +14,14 @@ merged (see `.github/workflows/release.yml`). Details of every wave are in
 - Doc comments for the public API of `ColorGraphicsDiagrams`
   (`ColorDrawing`, `ColorDiagramSource`, `ColorDiagramEngine`). No behaviour
   change.
+- `ColorGraphicsEngine.scene(for:in:sheet:finish:showsNotes:)`: `finish: .refined` draws all fifteen profiles in
+  a quieter look, set in Inter. Swatches have soft corners, rules are hairlines, long names take two lines, and
+  the sheet is only as high as its content. Small parts of a proportion strip have a key, and the names of a hue
+  wheel stand around its ring. `.plain` stays the default and draws as before.
+- `showsNotes` puts methods, sources and limits into the drawing or leaves them out. The summary always has them.
+  A plain sheet shows them unless told otherwise, a refined one does not.
+- `SheetColors.refined` and `.refinedDark`, and the switches `--refined`, `--notes` and `--dark` of
+  `color-graphics-render`.
 
 ## 0.1.0 (2026-12-20)
 

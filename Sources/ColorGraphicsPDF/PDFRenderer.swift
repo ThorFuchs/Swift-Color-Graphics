@@ -8,7 +8,8 @@ import Foundation
 /// Draws a ``ColorScene`` into a one-page vector PDF with CoreGraphics and
 /// CoreText, matching the SVG: the same geometry, sRGB colours, the 45°
 /// hatch for unavailable colours, linear gradients with the scene's stops,
-/// and text in Helvetica without kerning (the faces the layout measured).
+/// and text without kerning in the face the layout measured: Helvetica, or Inter for the refined finish.
+/// Where Inter is not registered, the system font takes its place, set to the measured width.
 /// Text stays text. Apple platforms only.
 public struct PDFRenderer: Sendable {
     public enum Failure: Error, Sendable {
@@ -39,11 +40,11 @@ public struct PDFRenderer: Sendable {
         context.scaleBy(x: 1, y: -1)
         context.setFillColor(color(scene.sheet.background))
         context.fill(CGRect(x: 0, y: 0, width: scene.width, height: scene.height))
-        draw(scene.elements, sheet: scene.sheet, in: context)
+        draw(scene.elements, sheet: scene.sheet, isInter: scene.receipt.fontProfile == InterMetrics.profile, in: context)
         context.restoreGState()
     }
 
-    func draw(_ elements: [SceneElement], sheet: SheetColors, in context: CGContext) {
+    func draw(_ elements: [SceneElement], sheet: SheetColors, isInter: Bool = false, in context: CGContext) {
         for element in elements {
             switch element {
             case .rect(let r):
@@ -63,9 +64,9 @@ public struct PDFRenderer: Sendable {
                 path.addLine(to: CGPoint(x: l.x2, y: l.y2))
                 paint(path, bounds: path.boundingBoxOfPath, fill: .none, stroke: l.stroke, sheet: sheet, in: context)
             case .text(let t):
-                drawText(t, sheet: sheet, in: context)
+                drawText(t, sheet: sheet, isInter: isInter, in: context)
             case .group(let g):
-                draw(g.children, sheet: sheet, in: context)
+                draw(g.children, sheet: sheet, isInter: isInter, in: context)
             }
         }
     }
@@ -151,8 +152,14 @@ public struct PDFRenderer: Sendable {
         return p
     }
 
-    func drawText(_ t: SceneText, sheet: SheetColors, in context: CGContext) {
-        let font = CTFontCreateWithName((t.bold ? "Helvetica-Bold" : "Helvetica") as CFString, t.size, nil)
+    func drawText(_ t: SceneText, sheet: SheetColors, isInter: Bool, in context: CGContext) {
+        let measured = isInter ? InterMetrics.width(of: t.text, size: t.size, bold: t.bold) : nil
+        var font = CTFontCreateWithName((isInter ? t.bold ? "Inter-SemiBold" : "Inter-Regular" : t.bold ? "Helvetica-Bold" : "Helvetica") as CFString, t.size, nil)
+        var stretch = 1.0
+        if isInter, !(CTFontCopyFamilyName(font) as String).hasPrefix("Inter") {
+            font = CTFontCreateUIFontForLanguage(t.bold ? .emphasizedSystem : .system, t.size, nil) ?? font
+            stretch = 0
+        }
         let attributes: [CFString: Any] = [
             kCTFontAttributeName: font,
             kCTForegroundColorFromContextAttributeName: true as CFBoolean,
@@ -161,12 +168,14 @@ public struct PDFRenderer: Sendable {
         ]
         guard let string = CFAttributedStringCreate(nil, t.text as CFString, attributes as CFDictionary) else { return }
         let line = CTLineCreateWithAttributedString(string)
-        let width = CTLineGetTypographicBounds(line, nil, nil, nil)
+        let natural = CTLineGetTypographicBounds(line, nil, nil, nil)
+        if stretch == 0 { stretch = natural > 0 ? min(1.1, max(0.9, (measured ?? natural) / natural)) : 1 }
+        let width = natural * stretch
         let x = t.anchor == .start ? t.x : t.anchor == .middle ? t.x - width / 2 : t.x - width
         context.saveGState()
         context.textMatrix = .identity
         context.translateBy(x: x, y: t.y)
-        context.scaleBy(x: 1, y: -1)
+        context.scaleBy(x: stretch, y: -1)
         if t.halo {
             context.setTextDrawingMode(.stroke)
             context.setLineWidth(3)

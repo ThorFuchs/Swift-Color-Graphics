@@ -45,7 +45,7 @@ let package = Package(
         .testTarget(name: "ColorGraphicsTests", dependencies: [
             "ColorGraphicsCore", "ColorGraphics", "ColorGraphicsSVG",
             .product(name: "ColorKit", package: "Swift-Color"),
-        ], exclude: ["Golden"]),
+        ], exclude: ["Golden", "Refined"]),
         .testTarget(name: "ColorGraphicsDiagramsTests", dependencies: [
             "ColorGraphicsDiagrams", "ColorGraphicsCore", "ColorGraphicsPDF",
             .product(name: "DiagramKit", package: "Swift-DiagramKit"),
