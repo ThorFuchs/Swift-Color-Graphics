@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="551" viewBox="0 0 980 551" role="img" aria-labelledby="cg-title cg-desc" font-family="Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif" data-engine="color-graphics-cg05.2" data-profile="color-vision-preview" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="inter-regular-semibold" data-unit="pt">
+<title id="cg-title">Colour-vision preview (machado-oliveira-fernandes-2009) of Ocean Blue, Terracotta, Sage, Golden, Violet, Ink: Original, Deuteranomaly severity 0.5, Deuteranomaly severity 1, Tritanomaly severity 0.5</title>
+<desc id="cg-desc">Matrices on linear-light sRGB, clipped to the sRGB cube; severity as tabulated by the model&#10;Model: machado-oliveira-fernandes-2009. A modelled approximation for one standard observer: not how every person with this deficiency sees, no clinical assessment and no proof that a palette is safe for colour-blind readers.&#10;Ocean Blue, Original: #1F5287&#10;Terracotta, Original: #C17B60&#10;Sage, Original: #A3B29A&#10;Golden, Original: #D9AC54&#10;Violet, Original: #8171AD&#10;Ink, Original: #171F26&#10;Ocean Blue, Deuteranomaly severity 0.5: #284F87&#10;Terracotta, Deuteranomaly severity 0.5: #A98A5F&#10;Sage, Deuteranomaly severity 0.5: #AEAF9B&#10;Golden, Deuteranomaly severity 0.5: #CEB355&#10;Violet, Deuteranomaly severity 0.5: #6E77AC&#10;Ink, Deuteranomaly severity 0.5: #191E26&#10;Ocean Blue, Deuteranomaly severity 1: #294C86&#10;Terracotta, Deuteranomaly severity 1: #9E925F&#10;Sage, Deuteranomaly severity 1: #B2AD9B&#10;Golden, Deuteranomaly severity 1: #CAB757&#10;Violet, Deuteranomaly severity 1: #6479AB&#10;Ink, Deuteranomaly severity 1: #1A1D26&#10;Ocean Blue, Tritanomaly severity 0.5: #11567C&#10;Terracotta, Tritanomaly severity 0.5: #C37968&#10;Sage, Tritanomaly severity 0.5: #A4B1A0&#10;Golden, Tritanomaly severity 0.5: #DCA974&#10;Violet, Tritanomaly severity 0.5: #7E75A0&#10;Ink, Tritanomaly severity 0.5: #161F24</desc>
+<text x="24" y="35.25" font-size="15" font-weight="600" fill="#1D1D1F">Colour vision</text>
+<text x="144" y="66.35" font-size="13" font-weight="600" fill="#1D1D1F">Ocean Blue</text>
+<text x="281" y="66.35" font-size="13" font-weight="600" fill="#1D1D1F">Terracotta</text>
+<text x="418" y="66.35" font-size="13" font-weight="600" fill="#1D1D1F">Sage</text>
+<text x="555" y="66.35" font-size="13" font-weight="600" fill="#1D1D1F">Golden</text>
+<text x="692" y="66.35" font-size="13" font-weight="600" fill="#1D1D1F">Violet</text>
+<text x="829" y="66.35" font-size="13" font-weight="600" fill="#1D1D1F">Ink</text>
+<text x="24" y="144.15" font-size="13" font-weight="600" fill="#1D1D1F">Original</text>
+<text x="24" y="247.25" font-size="13" font-weight="600" fill="#1D1D1F">Deuteranomaly</text>
+<text x="24" y="264.3" font-size="12" fill="#6E6E73">50 %</text>
+<text x="24" y="358.85" font-size="13" font-weight="600" fill="#1D1D1F">Deuteranomaly</text>
+<text x="24" y="375.9" font-size="12" fill="#6E6E73">Full</text>
+<text x="24" y="470.45" font-size="13" font-weight="600" fill="#1D1D1F">Tritanomaly</text>
+<text x="24" y="487.5" font-size="12" fill="#6E6E73">50 %</text>
+<g id="cg-vision-1-ocean" data-swatch-id="ocean" data-mode="Original" data-hex="#1F5287">
+  <title>Ocean Blue, Original: #1F5287</title>
+  <rect x="144" y="90" width="127" height="101.6" rx="10" fill="#1F5287" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+<g id="cg-vision-1-terra" data-swatch-id="terra" data-mode="Original" data-hex="#C17B60">
+  <title>Terracotta, Original: #C17B60</title>
+  <rect x="281" y="90" width="127" height="101.6" rx="10" fill="#C17B60" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+<g id="cg-vision-1-sage" data-swatch-id="sage" data-mode="Original" data-hex="#A3B29A">
+  <title>Sage, Original: #A3B29A</title>
+  <rect x="418" y="90" width="127" height="101.6" rx="10" fill="#A3B29A" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+<g id="cg-vision-1-gold" data-swatch-id="gold" data-mode="Original" data-hex="#D9AC54">
+  <title>Golden, Original: #D9AC54</title>
+  <rect x="555" y="90" width="127" height="101.6" rx="10" fill="#D9AC54" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+<g id="cg-vision-1-violet" data-swatch-id="violet" data-mode="Original" data-hex="#8171AD">
+  <title>Violet, Original: #8171AD</title>
+  <rect x="692" y="90" width="127" height="101.6" rx="10" fill="#8171AD" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+<g id="cg-vision-1-ink" data-swatch-id="ink" data-mode="Original" data-hex="#171F26">
+  <title>Ink, Original: #171F26</title>
+  <rect x="829" y="90" width="127" height="101.6" rx="10" fill="#171F26" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+<g id="cg-vision-2-ocean" data-swatch-id="ocean" data-mode="Deuteranomaly severity 0.5" data-hex="#284F87" data-model="machado-oliveira-fernandes-2009@reference-paper-2009">
+  <title>Ocean Blue, Deuteranomaly severity 0.5: #284F87</title>
+  <rect x="144" y="201.6" width="127" height="101.6" rx="10" fill="#284F87" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+<g id="cg-vision-2-terra" data-swatch-id="terra" data-mode="Deuteranomaly severity 0.5" data-hex="#A98A5F" data-model="machado-oliveira-fernandes-2009@reference-paper-2009">
+  <title>Terracotta, Deuteranomaly severity 0.5: #A98A5F</title>
+  <rect x="281" y="201.6" width="127" height="101.6" rx="10" fill="#A98A5F" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+<g id="cg-vision-2-sage" data-swatch-id="sage" data-mode="Deuteranomaly severity 0.5" data-hex="#AEAF9B" data-model="machado-oliveira-fernandes-2009@reference-paper-2009">
+  <title>Sage, Deuteranomaly severity 0.5: #AEAF9B</title>
+  <rect x="418" y="201.6" width="127" height="101.6" rx="10" fill="#AEAF9B" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+<g id="cg-vision-2-gold" data-swatch-id="gold" data-mode="Deuteranomaly severity 0.5" data-hex="#CEB355" data-model="machado-oliveira-fernandes-2009@reference-paper-2009">
+  <title>Golden, Deuteranomaly severity 0.5: #CEB355</title>
+  <rect x="555" y="201.6" width="127" height="101.6" rx="10" fill="#CEB355" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+<g id="cg-vision-2-violet" data-swatch-id="violet" data-mode="Deuteranomaly severity 0.5" data-hex="#6E77AC" data-model="machado-oliveira-fernandes-2009@reference-paper-2009">
+  <title>Violet, Deuteranomaly severity 0.5: #6E77AC</title>
+  <rect x="692" y="201.6" width="127" height="101.6" rx="10" fill="#6E77AC" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+<g id="cg-vision-2-ink" data-swatch-id="ink" data-mode="Deuteranomaly severity 0.5" data-hex="#191E26" data-model="machado-oliveira-fernandes-2009@reference-paper-2009">
+  <title>Ink, Deuteranomaly severity 0.5: #191E26</title>
+  <rect x="829" y="201.6" width="127" height="101.6" rx="10" fill="#191E26" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+<g id="cg-vision-3-ocean" data-swatch-id="ocean" data-mode="Deuteranomaly severity 1" data-hex="#294C86" data-model="machado-oliveira-fernandes-2009@reference-paper-2009">
+  <title>Ocean Blue, Deuteranomaly severity 1: #294C86</title>
+  <rect x="144" y="313.2" width="127" height="101.6" rx="10" fill="#294C86" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+<g id="cg-vision-3-terra" data-swatch-id="terra" data-mode="Deuteranomaly severity 1" data-hex="#9E925F" data-model="machado-oliveira-fernandes-2009@reference-paper-2009">
+  <title>Terracotta, Deuteranomaly severity 1: #9E925F</title>
+  <rect x="281" y="313.2" width="127" height="101.6" rx="10" fill="#9E925F" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+<g id="cg-vision-3-sage" data-swatch-id="sage" data-mode="Deuteranomaly severity 1" data-hex="#B2AD9B" data-model="machado-oliveira-fernandes-2009@reference-paper-2009">
+  <title>Sage, Deuteranomaly severity 1: #B2AD9B</title>
+  <rect x="418" y="313.2" width="127" height="101.6" rx="10" fill="#B2AD9B" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+<g id="cg-vision-3-gold" data-swatch-id="gold" data-mode="Deuteranomaly severity 1" data-hex="#CAB757" data-model="machado-oliveira-fernandes-2009@reference-paper-2009">
+  <title>Golden, Deuteranomaly severity 1: #CAB757</title>
+  <rect x="555" y="313.2" width="127" height="101.6" rx="10" fill="#CAB757" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+<g id="cg-vision-3-violet" data-swatch-id="violet" data-mode="Deuteranomaly severity 1" data-hex="#6479AB" data-model="machado-oliveira-fernandes-2009@reference-paper-2009">
+  <title>Violet, Deuteranomaly severity 1: #6479AB</title>
+  <rect x="692" y="313.2" width="127" height="101.6" rx="10" fill="#6479AB" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+<g id="cg-vision-3-ink" data-swatch-id="ink" data-mode="Deuteranomaly severity 1" data-hex="#1A1D26" data-model="machado-oliveira-fernandes-2009@reference-paper-2009">
+  <title>Ink, Deuteranomaly severity 1: #1A1D26</title>
+  <rect x="829" y="313.2" width="127" height="101.6" rx="10" fill="#1A1D26" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+<g id="cg-vision-4-ocean" data-swatch-id="ocean" data-mode="Tritanomaly severity 0.5" data-hex="#11567C" data-model="machado-oliveira-fernandes-2009@reference-paper-2009">
+  <title>Ocean Blue, Tritanomaly severity 0.5: #11567C</title>
+  <rect x="144" y="424.8" width="127" height="101.6" rx="10" fill="#11567C" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+<g id="cg-vision-4-terra" data-swatch-id="terra" data-mode="Tritanomaly severity 0.5" data-hex="#C37968" data-model="machado-oliveira-fernandes-2009@reference-paper-2009">
+  <title>Terracotta, Tritanomaly severity 0.5: #C37968</title>
+  <rect x="281" y="424.8" width="127" height="101.6" rx="10" fill="#C37968" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+<g id="cg-vision-4-sage" data-swatch-id="sage" data-mode="Tritanomaly severity 0.5" data-hex="#A4B1A0" data-model="machado-oliveira-fernandes-2009@reference-paper-2009">
+  <title>Sage, Tritanomaly severity 0.5: #A4B1A0</title>
+  <rect x="418" y="424.8" width="127" height="101.6" rx="10" fill="#A4B1A0" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+<g id="cg-vision-4-gold" data-swatch-id="gold" data-mode="Tritanomaly severity 0.5" data-hex="#DCA974" data-model="machado-oliveira-fernandes-2009@reference-paper-2009">
+  <title>Golden, Tritanomaly severity 0.5: #DCA974</title>
+  <rect x="555" y="424.8" width="127" height="101.6" rx="10" fill="#DCA974" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+<g id="cg-vision-4-violet" data-swatch-id="violet" data-mode="Tritanomaly severity 0.5" data-hex="#7E75A0" data-model="machado-oliveira-fernandes-2009@reference-paper-2009">
+  <title>Violet, Tritanomaly severity 0.5: #7E75A0</title>
+  <rect x="692" y="424.8" width="127" height="101.6" rx="10" fill="#7E75A0" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+<g id="cg-vision-4-ink" data-swatch-id="ink" data-mode="Tritanomaly severity 0.5" data-hex="#161F24" data-model="machado-oliveira-fernandes-2009@reference-paper-2009">
+  <title>Ink, Tritanomaly severity 0.5: #161F24</title>
+  <rect x="829" y="424.8" width="127" height="101.6" rx="10" fill="#161F24" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+</svg>

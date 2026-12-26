@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="616" viewBox="0 0 760 616" role="img" aria-labelledby="cg-title cg-desc" font-family="Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif" data-engine="color-graphics-cg05.2" data-profile="color-role-board" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="inter-regular-semibold" data-unit="pt">
+<title id="cg-title">Colour roles of brand v1, mode brand-incomplete</title>
+<desc id="cg-desc">Brand:&#10;Primary Ocean Blue (ocean) #1F5287&#10;On Primary White (white) #FFFFFF&#10;Primary Container Missing · required role&#10;On Primary Container Missing · required role&#10;Secondary Forest (forest) #30462B&#10;Accent Not assigned · optional role&#10;Surface:&#10;Surface Paper (paper) #FAFAF5&#10;On Surface Ink (ink) #171F26&#10;Outline Missing · required role&#10;Status:&#10;Error Missing · required role&#10;On Error Missing · required role&#10;Pairs:&#10;On Primary on Primary&#10;On Primary Container on Primary Container&#10;On Surface on Surface&#10;On Error on Error&#10;Pair previews show assignments only; they are not contrast or accessibility assessments.</desc>
+<defs>
+<pattern id="cg-unavailable" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#F7F7F9"/><line x1="0" y1="0" x2="0" y2="8" stroke="#D5D5DB" stroke-width="3"/></pattern>
+</defs>
+<text x="24" y="35" font-size="15" font-weight="600" fill="#1D1D1F">Brand</text>
+<g id="cg-role-primary" data-role="primary" data-mode="brand-incomplete" data-required="true" data-swatch-id="ocean" data-name="Ocean Blue" data-hex="#1F5287">
+  <title>Primary Ocean Blue (ocean) #1F5287</title>
+  <rect x="24" y="47" width="169" height="46.5" rx="10" fill="#1F5287" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="24" y="113.85" font-size="13" font-weight="600" fill="#1D1D1F">Primary</text>
+  <text x="24" y="130.9" font-size="12" fill="#6E6E73">Ocean Blue · #1F5287</text>
+</g>
+<g id="cg-role-onPrimary" data-role="onPrimary" data-mode="brand-incomplete" data-required="true" data-swatch-id="white" data-name="White" data-hex="#FFFFFF">
+  <title>On Primary White (white) #FFFFFF</title>
+  <rect x="205" y="47" width="169" height="46.5" rx="10" fill="#FFFFFF" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="205" y="113.85" font-size="13" font-weight="600" fill="#1D1D1F">On Primary</text>
+  <text x="205" y="130.9" font-size="12" fill="#6E6E73">White · #FFFFFF</text>
+</g>
+<g id="cg-role-primaryContainer" data-role="primaryContainer" data-mode="brand-incomplete" data-required="true" data-state="missing">
+  <title>Primary Container Missing · required role</title>
+  <rect x="386" y="47" width="169" height="46.5" rx="10" fill="url(#cg-unavailable)" data-unavailable="true" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="386" y="113.85" font-size="13" font-weight="600" fill="#1D1D1F">Primary Container</text>
+  <text x="386" y="130.9" font-size="12" fill="#6E6E73">Missing</text>
+</g>
+<g id="cg-role-onPrimaryContainer" data-role="onPrimaryContainer" data-mode="brand-incomplete" data-required="true" data-state="missing">
+  <title>On Primary Container Missing · required role</title>
+  <rect x="567" y="47" width="169" height="46.5" rx="10" fill="url(#cg-unavailable)" data-unavailable="true" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="567" y="113.85" font-size="13" font-weight="600" fill="#1D1D1F">On Primary Container</text>
+  <text x="567" y="130.9" font-size="12" fill="#6E6E73">Missing</text>
+</g>
+<g id="cg-role-secondary" data-role="secondary" data-mode="brand-incomplete" data-required="true" data-swatch-id="forest" data-name="Forest" data-hex="#30462B">
+  <title>Secondary Forest (forest) #30462B</title>
+  <rect x="24" y="148.5" width="169" height="46.5" rx="10" fill="#30462B" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="24" y="215.35" font-size="13" font-weight="600" fill="#1D1D1F">Secondary</text>
+  <text x="24" y="232.4" font-size="12" fill="#6E6E73">Forest · #30462B</text>
+</g>
+<g id="cg-role-accent" data-role="accent" data-mode="brand-incomplete" data-required="false" data-state="missing">
+  <title>Accent Not assigned · optional role</title>
+  <rect x="205" y="148.5" width="169" height="46.5" rx="10" fill="url(#cg-unavailable)" data-unavailable="true" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="205" y="215.35" font-size="13" font-weight="600" fill="#1D1D1F">Accent</text>
+  <text x="205" y="232.4" font-size="12" fill="#6E6E73">Not assigned</text>
+</g>
+<text x="24" y="271" font-size="15" font-weight="600" fill="#1D1D1F">Surface</text>
+<g id="cg-role-surface" data-role="surface" data-mode="brand-incomplete" data-required="true" data-swatch-id="paper" data-name="Paper" data-hex="#FAFAF5">
+  <title>Surface Paper (paper) #FAFAF5</title>
+  <rect x="24" y="283" width="169" height="46.5" rx="10" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="24" y="349.85" font-size="13" font-weight="600" fill="#1D1D1F">Surface</text>
+  <text x="24" y="366.9" font-size="12" fill="#6E6E73">Paper · #FAFAF5</text>
+</g>
+<g id="cg-role-onSurface" data-role="onSurface" data-mode="brand-incomplete" data-required="true" data-swatch-id="ink" data-name="Ink" data-hex="#171F26">
+  <title>On Surface Ink (ink) #171F26</title>
+  <rect x="205" y="283" width="169" height="46.5" rx="10" fill="#171F26" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="205" y="349.85" font-size="13" font-weight="600" fill="#1D1D1F">On Surface</text>
+  <text x="205" y="366.9" font-size="12" fill="#6E6E73">Ink · #171F26</text>
+</g>
+<g id="cg-role-outline" data-role="outline" data-mode="brand-incomplete" data-required="true" data-state="missing">
+  <title>Outline Missing · required role</title>
+  <rect x="386" y="283" width="169" height="46.5" rx="10" fill="url(#cg-unavailable)" data-unavailable="true" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="386" y="349.85" font-size="13" font-weight="600" fill="#1D1D1F">Outline</text>
+  <text x="386" y="366.9" font-size="12" fill="#6E6E73">Missing</text>
+</g>
+<text x="24" y="405.5" font-size="15" font-weight="600" fill="#1D1D1F">Status</text>
+<g id="cg-role-error" data-role="error" data-mode="brand-incomplete" data-required="true" data-state="missing">
+  <title>Error Missing · required role</title>
+  <rect x="24" y="417.5" width="169" height="46.5" rx="10" fill="url(#cg-unavailable)" data-unavailable="true" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="24" y="484.35" font-size="13" font-weight="600" fill="#1D1D1F">Error</text>
+  <text x="24" y="501.4" font-size="12" fill="#6E6E73">Missing</text>
+</g>
+<g id="cg-role-onError" data-role="onError" data-mode="brand-incomplete" data-required="true" data-state="missing">
+  <title>On Error Missing · required role</title>
+  <rect x="205" y="417.5" width="169" height="46.5" rx="10" fill="url(#cg-unavailable)" data-unavailable="true" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="205" y="484.35" font-size="13" font-weight="600" fill="#1D1D1F">On Error</text>
+  <text x="205" y="501.4" font-size="12" fill="#6E6E73">Missing</text>
+</g>
+<text x="24" y="540" font-size="15" font-weight="600" fill="#1D1D1F">Text on background</text>
+<g id="cg-pair-onPrimary-on-primary" data-foreground-role="onPrimary" data-background-role="primary" data-foreground-hex="#FFFFFF" data-background-hex="#1F5287">
+  <title>On Primary on Primary</title>
+  <rect x="24" y="552" width="169" height="40" rx="10" fill="#1F5287" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="36" y="578.5" font-size="18" font-weight="600" fill="#FFFFFF">Aa</text>
+  <text x="68" y="576.5" font-size="12" fill="#FFFFFF">On Primary</text>
+</g>
+<g id="cg-pair-onPrimaryContainer-on-primaryContainer" data-foreground-role="onPrimaryContainer" data-background-role="primaryContainer">
+  <title>On Primary Container on Primary Container</title>
+  <rect x="205" y="552" width="169" height="40" rx="10" fill="url(#cg-unavailable)" data-unavailable="true" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="289.5" y="575.5" font-size="10" text-anchor="middle" fill="#6E6E73">No background</text>
+</g>
+<g id="cg-pair-onSurface-on-surface" data-foreground-role="onSurface" data-background-role="surface" data-foreground-hex="#171F26" data-background-hex="#FAFAF5">
+  <title>On Surface on Surface</title>
+  <rect x="386" y="552" width="169" height="40" rx="10" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="398" y="578.5" font-size="18" font-weight="600" fill="#171F26">Aa</text>
+  <text x="430" y="576.5" font-size="12" fill="#171F26">On Surface</text>
+</g>
+<g id="cg-pair-onError-on-error" data-foreground-role="onError" data-background-role="error">
+  <title>On Error on Error</title>
+  <rect x="567" y="552" width="169" height="40" rx="10" fill="url(#cg-unavailable)" data-unavailable="true" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="651.5" y="575.5" font-size="10" text-anchor="middle" fill="#6E6E73">No background</text>
+</g>
+</svg>

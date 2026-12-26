@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="501" viewBox="0 0 480 501" role="img" aria-labelledby="cg-title cg-desc" font-family="Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif" data-engine="color-graphics-cg05.2" data-profile="color-tone-scale" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="inter-regular-semibold" data-unit="pt">
+<title id="cg-title">Tone scale warm: 10, 30, 50, 70, 90</title>
+<desc id="cg-desc">warm: Author-defined levels&#10;warm 10: Paper (paper) #FAFAF5&#10;warm 30: Sand (sand) #D8C6AA&#10;warm 50: Golden (gold) #D9AC54&#10;warm 70: Terracotta (terra) #C17B60&#10;warm 90: Clay (clay) #A84540</desc>
+<text x="24" y="35.25" font-size="15" font-weight="600" fill="#1D1D1F">warm</text>
+<text x="24" y="52.45" font-size="11" fill="#6E6E73">Author-defined levels</text>
+<g id="cg-step-10-paper" data-index="10" data-swatch-id="paper" data-name="Paper" data-hex="#FAFAF5">
+  <title>warm 10: Paper (paper) #FAFAF5</title>
+  <rect x="24" y="69" width="194.4" height="72" rx="10" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="234.4" y="99.85" font-size="13" font-weight="600" fill="#1D1D1F">10</text>
+  <text x="234.4" y="116.9" font-size="12" fill="#6E6E73">Paper · #FAFAF5</text>
+</g>
+<g id="cg-step-30-sand" data-index="30" data-swatch-id="sand" data-name="Sand" data-hex="#D8C6AA">
+  <title>warm 30: Sand (sand) #D8C6AA</title>
+  <rect x="24" y="153" width="194.4" height="72" rx="10" fill="#D8C6AA" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="234.4" y="183.85" font-size="13" font-weight="600" fill="#1D1D1F">30</text>
+  <text x="234.4" y="200.9" font-size="12" fill="#6E6E73">Sand · #D8C6AA</text>
+</g>
+<g id="cg-step-50-gold" data-index="50" data-swatch-id="gold" data-name="Golden" data-hex="#D9AC54">
+  <title>warm 50: Golden (gold) #D9AC54</title>
+  <rect x="24" y="237" width="194.4" height="72" rx="10" fill="#D9AC54" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="234.4" y="267.85" font-size="13" font-weight="600" fill="#1D1D1F">50</text>
+  <text x="234.4" y="284.9" font-size="12" fill="#6E6E73">Golden · #D9AC54</text>
+</g>
+<g id="cg-step-70-terra" data-index="70" data-swatch-id="terra" data-name="Terracotta" data-hex="#C17B60">
+  <title>warm 70: Terracotta (terra) #C17B60</title>
+  <rect x="24" y="321" width="194.4" height="72" rx="10" fill="#C17B60" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="234.4" y="351.85" font-size="13" font-weight="600" fill="#1D1D1F">70</text>
+  <text x="234.4" y="368.9" font-size="12" fill="#6E6E73">Terracotta · #C17B60</text>
+</g>
+<g id="cg-step-90-clay" data-index="90" data-swatch-id="clay" data-name="Clay" data-hex="#A84540">
+  <title>warm 90: Clay (clay) #A84540</title>
+  <rect x="24" y="405" width="194.4" height="72" rx="10" fill="#A84540" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="234.4" y="435.85" font-size="13" font-weight="600" fill="#1D1D1F">90</text>
+  <text x="234.4" y="452.9" font-size="12" fill="#6E6E73">Clay · #A84540</text>
+</g>
+</svg>

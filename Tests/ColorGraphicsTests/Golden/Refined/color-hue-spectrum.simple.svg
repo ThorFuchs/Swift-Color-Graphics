@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="182" viewBox="0 0 640 182" role="img" aria-labelledby="cg-title cg-desc" font-family="Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif" data-engine="color-graphics-cg05.2" data-profile="color-hue-spectrum" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="inter-regular-semibold" data-unit="pt">
+<title id="cg-title">Hue spectrum (HSL) from 0° over 270°</title>
+<desc id="cg-desc">HSL hue 0° → 270° (increasing) · S 0.8 · L 0.5 · 7 samples, both ends included Digital hue order in sRGB, not a physical or wavelength spectrum.&#10;Hue 0°: #E61A1A&#10;Hue 45°: #E6B21A&#10;Hue 90°: #80E61A&#10;Hue 135°: #1AE64C&#10;Hue 180°: #1AE6E6&#10;Hue 225°: #1A4CE6&#10;Hue 270°: #801AE6</desc>
+<g id="cg-hue-1" data-t="0" data-hsl-hue="0" data-hex="#E61A1A">
+  <title>Hue 0°: #E61A1A</title>
+  <rect x="24" y="24" width="74.29" height="92.86" rx="10" fill="#E61A1A" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="24" y="137.21" font-size="13" font-weight="600" fill="#1D1D1F">0°</text>
+  <text x="24" y="154.26" font-size="12" fill="#6E6E73">#E61A1A</text>
+</g>
+<g id="cg-hue-2" data-t="0.166666667" data-hsl-hue="45" data-hex="#E6B21A">
+  <title>Hue 45°: #E6B21A</title>
+  <rect x="110.29" y="24" width="74.29" height="92.86" rx="10" fill="#E6B21A" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="110.29" y="137.21" font-size="13" font-weight="600" fill="#1D1D1F">45°</text>
+  <text x="110.29" y="154.26" font-size="12" fill="#6E6E73">#E6B21A</text>
+</g>
+<g id="cg-hue-3" data-t="0.333333333" data-hsl-hue="90" data-hex="#80E61A">
+  <title>Hue 90°: #80E61A</title>
+  <rect x="196.57" y="24" width="74.29" height="92.86" rx="10" fill="#80E61A" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="196.57" y="137.21" font-size="13" font-weight="600" fill="#1D1D1F">90°</text>
+  <text x="196.57" y="154.26" font-size="12" fill="#6E6E73">#80E61A</text>
+</g>
+<g id="cg-hue-4" data-t="0.5" data-hsl-hue="135" data-hex="#1AE64C">
+  <title>Hue 135°: #1AE64C</title>
+  <rect x="282.86" y="24" width="74.29" height="92.86" rx="10" fill="#1AE64C" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="282.86" y="137.21" font-size="13" font-weight="600" fill="#1D1D1F">135°</text>
+  <text x="282.86" y="154.26" font-size="12" fill="#6E6E73">#1AE64C</text>
+</g>
+<g id="cg-hue-5" data-t="0.666666667" data-hsl-hue="180" data-hex="#1AE6E6">
+  <title>Hue 180°: #1AE6E6</title>
+  <rect x="369.14" y="24" width="74.29" height="92.86" rx="10" fill="#1AE6E6" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="369.14" y="137.21" font-size="13" font-weight="600" fill="#1D1D1F">180°</text>
+  <text x="369.14" y="154.26" font-size="12" fill="#6E6E73">#1AE6E6</text>
+</g>
+<g id="cg-hue-6" data-t="0.833333333" data-hsl-hue="225" data-hex="#1A4CE6">
+  <title>Hue 225°: #1A4CE6</title>
+  <rect x="455.43" y="24" width="74.29" height="92.86" rx="10" fill="#1A4CE6" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="455.43" y="137.21" font-size="13" font-weight="600" fill="#1D1D1F">225°</text>
+  <text x="455.43" y="154.26" font-size="12" fill="#6E6E73">#1A4CE6</text>
+</g>
+<g id="cg-hue-7" data-t="1" data-hsl-hue="270" data-hex="#801AE6">
+  <title>Hue 270°: #801AE6</title>
+  <rect x="541.71" y="24" width="74.29" height="92.86" rx="10" fill="#801AE6" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="541.71" y="137.21" font-size="13" font-weight="600" fill="#1D1D1F">270°</text>
+  <text x="541.71" y="154.26" font-size="12" fill="#6E6E73">#801AE6</text>
+</g>
+</svg>

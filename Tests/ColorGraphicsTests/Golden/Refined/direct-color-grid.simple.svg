@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="392" viewBox="0 0 640 392" role="img" aria-labelledby="cg-title cg-desc" font-family="Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif" data-engine="color-graphics-cg05.2" data-profile="direct-color-grid" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="inter-regular-semibold" data-unit="pt">
+<title id="cg-title">Colour grid, 2 × 2</title>
+<desc id="cg-desc">A / 1: Ocean Blue (ocean) #1F5287&#10;A / 2: Sky (sky) #679DCC&#10;B / 1: Terracotta (terra) #C17B60&#10;B / 2: Sand (sand) #D8C6AA</desc>
+<text x="48.74" y="33" font-size="12" fill="#6E6E73">1</text>
+<text x="337.37" y="33" font-size="12" fill="#6E6E73">2</text>
+<text x="24" y="113.5" font-size="12" fill="#6E6E73">A</text>
+<g id="cg-cell-1-1" data-row="A" data-column="1" data-swatch-id="ocean" data-name="Ocean Blue" data-hex="#1F5287">
+  <title>A / 1: Ocean Blue (ocean) #1F5287</title>
+  <rect x="48.74" y="42" width="278.63" height="135" rx="10" fill="#1F5287" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="48.74" y="195.35" font-size="13" font-weight="600" fill="#1D1D1F">Ocean Blue</text>
+</g>
+<g id="cg-cell-1-2" data-row="A" data-column="2" data-swatch-id="sky" data-name="Sky" data-hex="#679DCC">
+  <title>A / 2: Sky (sky) #679DCC</title>
+  <rect x="337.37" y="42" width="278.63" height="135" rx="10" fill="#679DCC" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="337.37" y="195.35" font-size="13" font-weight="600" fill="#1D1D1F">Sky</text>
+</g>
+<text x="24" y="282.5" font-size="12" fill="#6E6E73">B</text>
+<g id="cg-cell-2-1" data-row="B" data-column="1" data-swatch-id="terra" data-name="Terracotta" data-hex="#C17B60">
+  <title>B / 1: Terracotta (terra) #C17B60</title>
+  <rect x="48.74" y="211" width="278.63" height="135" rx="10" fill="#C17B60" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="48.74" y="364.35" font-size="13" font-weight="600" fill="#1D1D1F">Terracotta</text>
+</g>
+<g id="cg-cell-2-2" data-row="B" data-column="2" data-swatch-id="sand" data-name="Sand" data-hex="#D8C6AA">
+  <title>B / 2: Sand (sand) #D8C6AA</title>
+  <rect x="337.37" y="211" width="278.63" height="135" rx="10" fill="#D8C6AA" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="337.37" y="364.35" font-size="13" font-weight="600" fill="#1D1D1F">Sand</text>
+</g>
+</svg>

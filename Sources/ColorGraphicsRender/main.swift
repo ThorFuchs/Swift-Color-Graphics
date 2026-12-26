@@ -8,11 +8,11 @@ import Foundation
 //   --catalog <specimens.json> --out <dir> [--specimen <id>]   render every admitted specimen
 //   --context <context.json> --request <request.json> [--out <file.svg>] [--bind css-named-color]
 //   --context <context.json> --export-dtcg <tokens.json> [--bind css-named-color]
-//   --refined draws the refined finish, --notes adds its small print, --dark takes a dark sheet
+//   --plain draws the plain finish, --notes adds the small print of a refined one, --dark takes a dark sheet
 // Diagnostics go to standard error; the exit status is 1 if anything failed.
 
 let usage = """
-usage: color-graphics-render --catalog <specimens.json> --out <dir> [--specimen <id>] [--refined] [--notes] [--dark]
+usage: color-graphics-render --catalog <specimens.json> --out <dir> [--specimen <id>] [--plain] [--notes] [--dark]
        color-graphics-render --context <context.json> --request <request.json> [--out <file.svg>] [--bind css-named-color]
        color-graphics-render --context <context.json> --export-dtcg <tokens.json> [--bind css-named-color]
 """
@@ -20,7 +20,7 @@ usage: color-graphics-render --catalog <specimens.json> --out <dir> [--specimen 
 var options: [String: String] = [:]
 var arguments = CommandLine.arguments.dropFirst()
 while let flag = arguments.popFirst() {
-    if ["--refined", "--notes", "--dark"].contains(flag) { options[String(flag.dropFirst(2))] = ""; continue }
+    if ["--plain", "--notes", "--dark"].contains(flag) { options[String(flag.dropFirst(2))] = ""; continue }
     guard flag.hasPrefix("--"), let value = arguments.popFirst() else {
         FileHandle.standardError.write(Data((usage + "\n").utf8))
         exit(2)
@@ -40,9 +40,9 @@ func report(_ prefix: String, _ diagnostics: [ColorDiagnostic]) {
     for d in diagnostics { FileHandle.standardError.write(Data("\(prefix): \(d)\n".utf8)) }
 }
 
-let finish = options["refined"] == nil ? ColorFinish.plain : .refined
+let finish = options["plain"] == nil ? ColorFinish.refined : .plain
 let notes: Bool? = options["notes"] == nil ? nil : true
-let sheet: SheetColors? = options["dark"] == nil ? nil : finish == .refined ? .refinedDark : .styled(background: "#1C1C1E", ink: "#F5F5F7")
+let sheet: SheetColors? = options["dark"] == nil ? nil : finish == .refined ? .refinedDark : .styled(background: "#1C1C1E", ink: "#F5F5F7", finish: .plain)
 
 var failed = false
 do {

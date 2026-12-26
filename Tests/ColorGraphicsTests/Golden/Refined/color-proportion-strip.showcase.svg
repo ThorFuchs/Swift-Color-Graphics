@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="715" viewBox="0 0 480 715" role="img" aria-labelledby="cg-title cg-desc" font-family="Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif" data-engine="color-graphics-cg05.2" data-profile="color-proportion-strip" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="inter-regular-semibold" data-unit="pt">
+<title id="cg-title">Colour proportions: Deep Blue 40 %, Paper 35 %, Sage 15 %, Golden 5 %, unassigned 5 %</title>
+<desc id="cg-desc">Author target allocation of 100 · not a measurement&#10;Deep Blue 40 % (40 of 100)&#10;Paper 35 % (35 of 100)&#10;Sage 15 % (15 of 100)&#10;Golden 5 % (5 of 100)&#10;Unassigned 5 % (5 of 100)</desc>
+<defs>
+<pattern id="cg-unavailable" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#F7F7F9"/><line x1="0" y1="0" x2="0" y2="8" stroke="#D5D5DB" stroke-width="3"/></pattern>
+</defs>
+<text x="24" y="35.25" font-size="15" font-weight="600" fill="#1D1D1F">Editorial guide target</text>
+<g id="cg-share-1-deep" data-position="1" data-weight="40" data-denominator="100" data-swatch-id="deep" data-name="Deep Blue" data-hex="#143357">
+  <title>Deep Blue 40 % (40 of 100)</title>
+  <rect x="24" y="52" width="129.6" height="254.4" rx="6" fill="#143357" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <line x1="157.6" y1="180.2" x2="169.6" y2="180.2" stroke="#E3E3E8" stroke-width="1"/>
+  <text x="175.6" y="183.55" font-size="13" fill="#1D1D1F">Deep Blue · 40 %</text>
+</g>
+<g id="cg-share-2-paper" data-position="2" data-weight="35" data-denominator="100" data-swatch-id="paper" data-name="Paper" data-hex="#FAFAF5">
+  <title>Paper 35 % (35 of 100)</title>
+  <rect x="24" y="308.4" width="129.6" height="222.35" rx="6" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <line x1="157.6" y1="420.58" x2="169.6" y2="420.58" stroke="#E3E3E8" stroke-width="1"/>
+  <text x="175.6" y="423.93" font-size="13" fill="#1D1D1F">Paper · 35 %</text>
+</g>
+<g id="cg-share-3-sage" data-position="3" data-weight="15" data-denominator="100" data-swatch-id="sage" data-name="Sage" data-hex="#A3B29A">
+  <title>Sage 15 % (15 of 100)</title>
+  <rect x="24" y="532.75" width="129.6" height="94.15" rx="6" fill="#A3B29A" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <line x1="157.6" y1="580.83" x2="169.6" y2="580.83" stroke="#E3E3E8" stroke-width="1"/>
+  <text x="175.6" y="584.18" font-size="13" fill="#1D1D1F">Sage · 15 %</text>
+</g>
+<g id="cg-share-4-gold" data-position="4" data-weight="5" data-denominator="100" data-swatch-id="gold" data-name="Golden" data-hex="#D9AC54">
+  <title>Golden 5 % (5 of 100)</title>
+  <rect x="24" y="628.9" width="129.6" height="30.05" rx="6" fill="#D9AC54" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <line x1="157.6" y1="644.92" x2="169.6" y2="644.92" stroke="#E3E3E8" stroke-width="1"/>
+  <text x="175.6" y="648.28" font-size="13" fill="#1D1D1F">Golden · 5 %</text>
+</g>
+<g id="cg-residual" data-residual="5" data-denominator="100">
+  <title>Unassigned 5 % (5 of 100)</title>
+  <rect x="24" y="660.95" width="129.6" height="30.05" rx="6" fill="url(#cg-unavailable)" data-unavailable="true" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <line x1="157.6" y1="676.97" x2="169.6" y2="676.97" stroke="#E3E3E8" stroke-width="1"/>
+  <text x="175.6" y="680.33" font-size="13" fill="#1D1D1F">Unassigned · 5 %</text>
+</g>
+</svg>

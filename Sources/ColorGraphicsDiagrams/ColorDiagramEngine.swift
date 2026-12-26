@@ -149,20 +149,25 @@ public final class ColorDiagramEngine: DiagramEngine {
     }
 
     /// The sheet in a document style. A colour with alpha counts as the opaque one.
-    nonisolated static func sheet(for style: DiagramStyle?) throws(DiagramError) -> SheetColors {
-        guard let style, !style.isEmpty else { return .light }
+    nonisolated static func sheet(for style: DiagramStyle?, finish: ColorFinish) throws(DiagramError) -> SheetColors? {
+        guard let style, !style.isEmpty else { return nil }
         do { try style.validate() } catch let error as DiagramError { throw error } catch { throw .invalidOptions("\(error)") }
-        return .styled(background: style.background?.hex, ink: style.ink?.hex, line: style.lineColor?.hex)
+        return .styled(background: style.background?.hex, ink: style.ink?.hex, line: style.lineColor?.hex, finish: finish)
     }
 
     /// Resolves, lays out and draws a request as SVG on the calling thread. Every platform.
-    public nonisolated static func drawing(for request: DiagramRequest) throws(DiagramError) -> ColorDrawing {
+    ///
+    /// - Parameters:
+    ///   - finish: How the sheet is finished. A refined sheet is only as high as its content, at most the height of `chartSize`.
+    ///   - showsNotes: Whether methods, sources and limits are in the drawing. When nil, only in a plain one.
+    public nonisolated static func drawing(for request: DiagramRequest, finish: ColorFinish = .refined,
+                                           showsNotes: Bool? = nil) throws(DiagramError) -> ColorDrawing {
         guard request.language == .color else { throw .unsupportedLanguage(request.language) }
         if let prefix = request.idPrefix, !isValidIDPrefix(prefix) {
             throw .invalidOptions("idPrefix must be 1 to 64 ASCII letters, digits, - or _, starting with a letter")
         }
         guard request.source.utf8.count <= maximumSourceLength else { throw .tooLong(limit: maximumSourceLength) }
-        let sheet = try sheet(for: request.style)
+        let sheet = try sheet(for: request.style, finish: finish)
         do throws(ColorGraphicsError) {
             let source = try ColorDiagramSource(json: request.source)
             var colorRequest = source.request
@@ -172,7 +177,7 @@ public final class ColorDiagramEngine: DiagramEngine {
                                                 frame: ColorFrame(width: size.width, height: size.height, unit: f.unit, padding: f.padding),
                                                 parameters: colorRequest.parameters)
             }
-            let scene = try ColorGraphicsEngine.scene(for: colorRequest, in: source.context, sheet: sheet)
+            let scene = try ColorGraphicsEngine.scene(for: colorRequest, in: source.context, sheet: sheet, finish: finish, showsNotes: showsNotes)
             let svg = try SVGRenderer(idPrefix: (request.idPrefix ?? "cg") + "-").render(scene)
             return ColorDrawing(scene: scene, svg: svg)
         } catch {

@@ -3,17 +3,17 @@ import ColorGraphicsCore
 
 /// How a sheet is finished. The colours and values it shows are the same.
 public enum ColorFinish: String, Hashable, Sendable, CaseIterable {
-    /// Helvetica, square bars and every technical line. The default.
+    /// Helvetica, square bars and every technical line.
     case plain
     /// Inter, soft corners, hairlines and more room for the colours. The sheet is only as high as its content,
-    /// at most the height of the frame.
+    /// at most the height of the frame. The default.
     case refined
 }
 
 /// What a layout runs with besides its spec.
 struct SheetFinish: Sendable {
-    var finish = ColorFinish.plain
-    var showsNotes = true
+    var finish = ColorFinish.refined
+    var showsNotes = false
 
     @TaskLocal static var current = SheetFinish()
 }

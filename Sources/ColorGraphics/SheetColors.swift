@@ -28,11 +28,13 @@ public struct SheetColors: Hashable, Sendable {
 
     /// A sheet in the colours of a document, each `#RRGGBB`. What is nil suits the others; quiet text,
     /// tracks and rules are mixed from them, and text stays at 4.5 to 1 or more against the page.
-    public static func styled(background: String? = nil, ink: String? = nil, line: String? = nil) -> SheetColors {
-        guard background != nil || ink != nil || line != nil else { return .light }
-        var sheet = SheetColors.light
+    public static func styled(background: String? = nil, ink: String? = nil, line: String? = nil,
+                              finish: ColorFinish = .refined) -> SheetColors {
+        let base = finish == .refined ? SheetColors.refined : .light
+        guard background != nil || ink != nil || line != nil else { return base }
+        var sheet = base
         if background != nil || ink != nil {
-            let white = RGB(hex: "#FFFFFF"), dark = RGB(hex: SheetColors.light.ink)
+            let white = RGB(hex: "#FFFFFF"), dark = RGB(hex: base.ink)
             let given = ink.map(RGB.init(hex:))
             let paper = background.map(RGB.init(hex:)) ?? (given.map { $0.luminance > 0.4 ? dark : white } ?? white)
             let text = given ?? (dark.contrast(paper) >= white.contrast(paper) ? dark : white)

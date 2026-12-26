@@ -6,11 +6,11 @@ import ColorKit
 public enum ColorGraphicsEngine {
     /// The version of the scene output. It changes whenever an equal request
     /// can produce a different scene, so it belongs in every cache key.
-    public static let version = "color-graphics-cg05.1"
+    public static let version = "color-graphics-cg05.2"
 
     /// Resolves and lays out a request.
     public static func scene(for request: ColorRequest, in context: ColorContext, sheet: SheetColors? = nil,
-                             finish: ColorFinish = .plain, showsNotes: Bool? = nil) throws(ColorGraphicsError) -> ColorScene {
+                             finish: ColorFinish = .refined, showsNotes: Bool? = nil) throws(ColorGraphicsError) -> ColorScene {
         try scene(for: ColorResolver.resolve(request, in: context), sheet: sheet, finish: finish, showsNotes: showsNotes)
     }
 
@@ -21,7 +21,7 @@ public enum ColorGraphicsEngine {
     ///   - sheet: The colours around the swatches; the neutral light sheet of the finish when nil.
     ///   - showsNotes: Whether the sheet names methods, sources and limits in small print. When nil, a plain
     ///     sheet does and a refined one leaves them to the document. ``ColorScene/summary`` always has them.
-    public static func scene(for spec: ColorSpec, sheet: SheetColors? = nil, finish: ColorFinish = .plain,
+    public static func scene(for spec: ColorSpec, sheet: SheetColors? = nil, finish: ColorFinish = .refined,
                              showsNotes: Bool? = nil) throws(ColorGraphicsError) -> ColorScene {
         let sheet = sheet ?? (finish == .refined ? .refined : .light)
         let result = SheetFinish.$current.withValue(SheetFinish(finish: finish, showsNotes: showsNotes ?? (finish == .plain))) {

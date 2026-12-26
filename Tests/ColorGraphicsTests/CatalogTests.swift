@@ -28,7 +28,7 @@ func exampleRequest(_ id: String) throws -> ColorRequest {
 }
 
 func exampleScene(_ id: String) throws -> ColorScene {
-    try ColorGraphicsEngine.scene(for: exampleRequest(id), in: id.hasPrefix("dtcg") ? harbour.context : cssContext)
+    try ColorGraphicsEngine.scene(for: exampleRequest(id), in: id.hasPrefix("dtcg") ? harbour.context : cssContext, finish: .plain)
 }
 
 func context(_ json: String) throws -> ColorContext { try ColorContext.decode(JSONValue.parse(Data(json.utf8))) }

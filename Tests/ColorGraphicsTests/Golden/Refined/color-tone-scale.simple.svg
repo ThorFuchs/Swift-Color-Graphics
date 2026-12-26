@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="354" viewBox="0 0 640 354" role="img" aria-labelledby="cg-title cg-desc" font-family="Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif" data-engine="color-graphics-cg05.2" data-profile="color-tone-scale" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="inter-regular-semibold" data-unit="pt">
+<title id="cg-title">Tone scale ocean: 1, 2, 3</title>
+<desc id="cg-desc">ocean: Author-defined ordinal levels&#10;ocean 1: Ice (ice) #EAF1F8&#10;ocean 2: Sky (sky) #679DCC&#10;ocean 3: Deep Blue (deep) #143357</desc>
+<text x="24" y="35.25" font-size="15" font-weight="600" fill="#1D1D1F">ocean</text>
+<text x="24" y="52.45" font-size="11" fill="#6E6E73">Author-defined ordinal levels</text>
+<g id="cg-step-1-ice" data-index="1" data-swatch-id="ice" data-name="Ice" data-hex="#EAF1F8">
+  <title>ocean 1: Ice (ice) #EAF1F8</title>
+  <rect x="24" y="69" width="189.33" height="220" rx="10" fill="#EAF1F8" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="24" y="309.35" font-size="13" font-weight="600" fill="#1D1D1F">1</text>
+  <text x="24" y="326.4" font-size="12" fill="#6E6E73">#EAF1F8</text>
+</g>
+<g id="cg-step-2-sky" data-index="2" data-swatch-id="sky" data-name="Sky" data-hex="#679DCC">
+  <title>ocean 2: Sky (sky) #679DCC</title>
+  <rect x="225.33" y="69" width="189.33" height="220" rx="10" fill="#679DCC" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="225.33" y="309.35" font-size="13" font-weight="600" fill="#1D1D1F">2</text>
+  <text x="225.33" y="326.4" font-size="12" fill="#6E6E73">#679DCC</text>
+</g>
+<g id="cg-step-3-deep" data-index="3" data-swatch-id="deep" data-name="Deep Blue" data-hex="#143357">
+  <title>ocean 3: Deep Blue (deep) #143357</title>
+  <rect x="426.67" y="69" width="189.33" height="220" rx="10" fill="#143357" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="426.67" y="309.35" font-size="13" font-weight="600" fill="#1D1D1F">3</text>
+  <text x="426.67" y="326.4" font-size="12" fill="#6E6E73">#143357</text>
+</g>
+</svg>

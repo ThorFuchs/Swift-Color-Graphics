@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="568" viewBox="0 0 760 568" role="img" aria-labelledby="cg-title cg-desc" font-family="Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif" data-engine="color-graphics-cg05.2" data-profile="color-hue-wheel" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="inter-regular-semibold" data-unit="pt">
+<title id="cg-title">Hue wheel (HSL): Ocean Blue, Golden, Terracotta, Teal, Violet, Paper</title>
+<desc id="cg-desc">Relation ocean – gold: Brand contrast pair&#10;Relation teal – violet: Accent relationship&#10;Ocean Blue (ocean) #1F5287 at hue 210.6°&#10;Golden (gold) #D9AC54 at hue 39.7°&#10;Terracotta (terra) #C17B60 at hue 16.7°&#10;Teal (teal) #379D99 at hue 177.6°&#10;Violet (violet) #8171AD at hue 256°&#10;Paper (paper) #FAFAF5 at hue 60°</desc>
+<g id="cg-hue-guide" data-model="hsl-srgb" data-angle-convention="0-top-clockwise">
+  <title>Hue guide: HSL hue at saturation 1, lightness 0.5; 0° at the top, clockwise</title>
+  <path d="M380 24 A260 260 0 0 1 395.42 24.46 L394.95 32.44 A252 252 0 0 0 380 32 Z" fill="#FF0600"/>
+  <path d="M393.61 24.36 A260 260 0 0 1 408.98 25.62 L408.09 33.57 A252 252 0 0 0 393.19 32.35 Z" fill="#FF1300"/>
+  <path d="M407.18 25.42 A260 260 0 0 1 422.46 27.49 L421.16 35.38 A252 252 0 0 0 406.34 33.38 Z" fill="#FF2000"/>
+  <path d="M420.67 27.2 A260 260 0 0 1 435.83 30.07 L434.11 37.88 A252 252 0 0 0 419.42 35.1 Z" fill="#FF2D00"/>
+  <path d="M434.06 29.68 A260 260 0 0 1 449.04 33.34 L446.92 41.05 A252 252 0 0 0 432.39 37.51 Z" fill="#FF3900"/>
+  <path d="M447.29 32.86 A260 260 0 0 1 462.07 37.29 L459.54 44.88 A252 252 0 0 0 445.22 40.59 Z" fill="#FF4600"/>
+  <path d="M460.34 36.73 A260 260 0 0 1 474.87 41.93 L471.95 49.37 A252 252 0 0 0 457.87 44.33 Z" fill="#FF5300"/>
+  <path d="M473.18 41.27 A260 260 0 0 1 487.41 47.22 L484.1 54.51 A252 252 0 0 0 470.31 48.74 Z" fill="#FF6000"/>
+  <path d="M485.75 46.48 A260 260 0 0 1 499.65 53.17 L495.97 60.27 A252 252 0 0 0 482.5 53.79 Z" fill="#FF6C00"/>
+  <path d="M498.04 52.34 A260 260 0 0 1 511.57 59.75 L507.52 66.65 A252 252 0 0 0 494.41 59.47 Z" fill="#FF7900"/>
+  <path d="M510 58.83 A260 260 0 0 1 523.12 66.94 L518.72 73.62 A252 252 0 0 0 506 65.76 Z" fill="#FF8600"/>
+  <path d="M521.61 65.95 A260 260 0 0 1 534.29 74.73 L529.54 81.17 A252 252 0 0 0 517.25 72.66 Z" fill="#FF9300"/>
+  <path d="M532.82 73.66 A260 260 0 0 1 545.03 83.09 L539.95 89.27 A252 252 0 0 0 528.12 80.13 Z" fill="#FF9F00"/>
+  <path d="M543.62 81.94 A260 260 0 0 1 555.32 92 L549.92 97.91 A252 252 0 0 0 538.59 88.16 Z" fill="#FFAC00"/>
+  <path d="M553.97 90.78 A260 260 0 0 1 565.13 101.44 L559.43 107.06 A252 252 0 0 0 548.62 96.73 Z" fill="#FFB900"/>
+  <path d="M563.85 100.15 A260 260 0 0 1 574.43 111.38 L568.45 116.69 A252 252 0 0 0 558.19 105.81 Z" fill="#FFC600"/>
+  <path d="M573.22 110.03 A260 260 0 0 1 583.2 121.79 L576.94 126.78 A252 252 0 0 0 567.27 115.38 Z" fill="#FFD200"/>
+  <path d="M582.06 120.38 A260 260 0 0 1 591.41 132.65 L584.9 137.31 A252 252 0 0 0 575.84 125.41 Z" fill="#FFDF00"/>
+  <path d="M590.34 131.18 A260 260 0 0 1 599.04 143.92 L592.3 148.23 A252 252 0 0 0 583.87 135.88 Z" fill="#FFEC00"/>
+  <path d="M598.05 142.39 A260 260 0 0 1 606.07 155.58 L599.11 159.53 A252 252 0 0 0 591.34 146.75 Z" fill="#FFF900"/>
+  <path d="M605.17 154 A260 260 0 0 1 612.48 167.58 L605.33 171.16 A252 252 0 0 0 598.24 158 Z" fill="#F9FF00"/>
+  <path d="M611.66 165.96 A260 260 0 0 1 618.25 179.91 L610.92 183.11 A252 252 0 0 0 604.53 169.59 Z" fill="#ECFF00"/>
+  <path d="M617.52 178.25 A260 260 0 0 1 623.38 192.52 L615.89 195.34 A252 252 0 0 0 610.21 181.5 Z" fill="#DFFF00"/>
+  <path d="M622.73 190.82 A260 260 0 0 1 627.83 205.38 L620.2 207.8 A252 252 0 0 0 615.26 193.69 Z" fill="#D2FF00"/>
+  <path d="M627.27 203.66 A260 260 0 0 1 631.6 218.46 L623.86 220.48 A252 252 0 0 0 619.67 206.13 Z" fill="#C6FF00"/>
+  <path d="M631.14 216.71 A260 260 0 0 1 634.69 231.72 L626.85 233.33 A252 252 0 0 0 623.41 218.78 Z" fill="#B9FF00"/>
+  <path d="M634.32 229.94 A260 260 0 0 1 637.08 245.12 L629.17 246.32 A252 252 0 0 0 626.49 231.61 Z" fill="#ACFF00"/>
+  <path d="M636.8 243.33 A260 260 0 0 1 638.76 258.63 L630.8 259.41 A252 252 0 0 0 628.9 244.58 Z" fill="#9FFF00"/>
+  <path d="M638.58 256.82 A260 260 0 0 1 639.73 272.21 L631.74 272.57 A252 252 0 0 0 630.62 257.66 Z" fill="#93FF00"/>
+  <path d="M639.64 270.39 A260 260 0 0 1 639.99 285.82 L631.99 285.76 A252 252 0 0 0 631.65 270.81 Z" fill="#86FF00"/>
+  <path d="M640 284 A260 260 0 0 1 639.54 299.42 L631.56 298.95 A252 252 0 0 0 632 284 Z" fill="#79FF00"/>
+  <path d="M639.64 297.61 A260 260 0 0 1 638.38 312.98 L630.43 312.09 A252 252 0 0 0 631.65 297.19 Z" fill="#6CFF00"/>
+  <path d="M638.58 311.18 A260 260 0 0 1 636.51 326.46 L628.62 325.16 A252 252 0 0 0 630.62 310.34 Z" fill="#60FF00"/>
+  <path d="M636.8 324.67 A260 260 0 0 1 633.93 339.83 L626.12 338.11 A252 252 0 0 0 628.9 323.42 Z" fill="#53FF00"/>
+  <path d="M634.32 338.06 A260 260 0 0 1 630.66 353.04 L622.95 350.92 A252 252 0 0 0 626.49 336.39 Z" fill="#46FF00"/>
+  <path d="M631.14 351.29 A260 260 0 0 1 626.71 366.07 L619.12 363.54 A252 252 0 0 0 623.41 349.22 Z" fill="#39FF00"/>
+  <path d="M627.27 364.34 A260 260 0 0 1 622.07 378.87 L614.63 375.95 A252 252 0 0 0 619.67 361.87 Z" fill="#2DFF00"/>
+  <path d="M622.73 377.18 A260 260 0 0 1 616.78 391.41 L609.49 388.1 A252 252 0 0 0 615.26 374.31 Z" fill="#20FF00"/>
+  <path d="M617.52 389.75 A260 260 0 0 1 610.83 403.65 L603.73 399.97 A252 252 0 0 0 610.21 386.5 Z" fill="#13FF00"/>
+  <path d="M611.66 402.04 A260 260 0 0 1 604.25 415.57 L597.35 411.52 A252 252 0 0 0 604.53 398.41 Z" fill="#06FF00"/>
+  <path d="M605.17 414 A260 260 0 0 1 597.06 427.12 L590.38 422.72 A252 252 0 0 0 598.24 410 Z" fill="#00FF06"/>
+  <path d="M598.05 425.61 A260 260 0 0 1 589.27 438.29 L582.83 433.54 A252 252 0 0 0 591.34 421.25 Z" fill="#00FF13"/>
+  <path d="M590.34 436.82 A260 260 0 0 1 580.91 449.03 L574.73 443.95 A252 252 0 0 0 583.87 432.12 Z" fill="#00FF20"/>
+  <path d="M582.06 447.62 A260 260 0 0 1 572 459.32 L566.09 453.92 A252 252 0 0 0 575.84 442.59 Z" fill="#00FF2D"/>
+  <path d="M573.22 457.97 A260 260 0 0 1 562.56 469.13 L556.94 463.43 A252 252 0 0 0 567.27 452.62 Z" fill="#00FF39"/>
+  <path d="M563.85 467.85 A260 260 0 0 1 552.62 478.43 L547.31 472.45 A252 252 0 0 0 558.19 462.19 Z" fill="#00FF46"/>
+  <path d="M553.97 477.22 A260 260 0 0 1 542.21 487.2 L537.22 480.94 A252 252 0 0 0 548.62 471.27 Z" fill="#00FF53"/>
+  <path d="M543.62 486.06 A260 260 0 0 1 531.35 495.41 L526.69 488.9 A252 252 0 0 0 538.59 479.84 Z" fill="#00FF60"/>
+  <path d="M532.82 494.34 A260 260 0 0 1 520.08 503.04 L515.77 496.3 A252 252 0 0 0 528.12 487.87 Z" fill="#00FF6C"/>
+  <path d="M521.61 502.05 A260 260 0 0 1 508.42 510.07 L504.47 503.11 A252 252 0 0 0 517.25 495.34 Z" fill="#00FF79"/>
+  <path d="M510 509.17 A260 260 0 0 1 496.42 516.48 L492.84 509.33 A252 252 0 0 0 506 502.24 Z" fill="#00FF86"/>
+  <path d="M498.04 515.66 A260 260 0 0 1 484.09 522.25 L480.89 514.92 A252 252 0 0 0 494.41 508.53 Z" fill="#00FF93"/>
+  <path d="M485.75 521.52 A260 260 0 0 1 471.48 527.38 L468.66 519.89 A252 252 0 0 0 482.5 514.21 Z" fill="#00FF9F"/>
+  <path d="M473.18 526.73 A260 260 0 0 1 458.62 531.83 L456.2 524.2 A252 252 0 0 0 470.31 519.26 Z" fill="#00FFAC"/>
+  <path d="M460.34 531.27 A260 260 0 0 1 445.54 535.6 L443.52 527.86 A252 252 0 0 0 457.87 523.67 Z" fill="#00FFB9"/>
+  <path d="M447.29 535.14 A260 260 0 0 1 432.28 538.69 L430.67 530.85 A252 252 0 0 0 445.22 527.41 Z" fill="#00FFC6"/>
+  <path d="M434.06 538.32 A260 260 0 0 1 418.88 541.08 L417.68 533.17 A252 252 0 0 0 432.39 530.49 Z" fill="#00FFD2"/>
+  <path d="M420.67 540.8 A260 260 0 0 1 405.37 542.76 L404.59 534.8 A252 252 0 0 0 419.42 532.9 Z" fill="#00FFDF"/>
+  <path d="M407.18 542.58 A260 260 0 0 1 391.79 543.73 L391.43 535.74 A252 252 0 0 0 406.34 534.62 Z" fill="#00FFEC"/>
+  <path d="M393.61 543.64 A260 260 0 0 1 378.18 543.99 L378.24 535.99 A252 252 0 0 0 393.19 535.65 Z" fill="#00FFF9"/>
+  <path d="M380 544 A260 260 0 0 1 364.58 543.54 L365.05 535.56 A252 252 0 0 0 380 536 Z" fill="#00F9FF"/>
+  <path d="M366.39 543.64 A260 260 0 0 1 351.02 542.38 L351.91 534.43 A252 252 0 0 0 366.81 535.65 Z" fill="#00ECFF"/>
+  <path d="M352.82 542.58 A260 260 0 0 1 337.54 540.51 L338.84 532.62 A252 252 0 0 0 353.66 534.62 Z" fill="#00DFFF"/>
+  <path d="M339.33 540.8 A260 260 0 0 1 324.17 537.93 L325.89 530.12 A252 252 0 0 0 340.58 532.9 Z" fill="#00D2FF"/>
+  <path d="M325.94 538.32 A260 260 0 0 1 310.96 534.66 L313.08 526.95 A252 252 0 0 0 327.61 530.49 Z" fill="#00C6FF"/>
+  <path d="M312.71 535.14 A260 260 0 0 1 297.93 530.71 L300.46 523.12 A252 252 0 0 0 314.78 527.41 Z" fill="#00B9FF"/>
+  <path d="M299.66 531.27 A260 260 0 0 1 285.13 526.07 L288.05 518.63 A252 252 0 0 0 302.13 523.67 Z" fill="#00ACFF"/>
+  <path d="M286.82 526.73 A260 260 0 0 1 272.59 520.78 L275.9 513.49 A252 252 0 0 0 289.69 519.26 Z" fill="#009FFF"/>
+  <path d="M274.25 521.52 A260 260 0 0 1 260.35 514.83 L264.03 507.73 A252 252 0 0 0 277.5 514.21 Z" fill="#0093FF"/>
+  <path d="M261.96 515.66 A260 260 0 0 1 248.43 508.25 L252.48 501.35 A252 252 0 0 0 265.59 508.53 Z" fill="#0086FF"/>
+  <path d="M250 509.17 A260 260 0 0 1 236.88 501.06 L241.28 494.38 A252 252 0 0 0 254 502.24 Z" fill="#0079FF"/>
+  <path d="M238.39 502.05 A260 260 0 0 1 225.71 493.27 L230.46 486.83 A252 252 0 0 0 242.75 495.34 Z" fill="#006CFF"/>
+  <path d="M227.18 494.34 A260 260 0 0 1 214.97 484.91 L220.05 478.73 A252 252 0 0 0 231.88 487.87 Z" fill="#0060FF"/>
+  <path d="M216.38 486.06 A260 260 0 0 1 204.68 476 L210.08 470.09 A252 252 0 0 0 221.41 479.84 Z" fill="#0053FF"/>
+  <path d="M206.03 477.22 A260 260 0 0 1 194.87 466.56 L200.57 460.94 A252 252 0 0 0 211.38 471.27 Z" fill="#0046FF"/>
+  <path d="M196.15 467.85 A260 260 0 0 1 185.57 456.62 L191.55 451.31 A252 252 0 0 0 201.81 462.19 Z" fill="#0039FF"/>
+  <path d="M186.78 457.97 A260 260 0 0 1 176.8 446.21 L183.06 441.22 A252 252 0 0 0 192.73 452.62 Z" fill="#002DFF"/>
+  <path d="M177.94 447.62 A260 260 0 0 1 168.59 435.35 L175.1 430.69 A252 252 0 0 0 184.16 442.59 Z" fill="#0020FF"/>
+  <path d="M169.66 436.82 A260 260 0 0 1 160.96 424.08 L167.7 419.77 A252 252 0 0 0 176.13 432.12 Z" fill="#0013FF"/>
+  <path d="M161.95 425.61 A260 260 0 0 1 153.93 412.42 L160.89 408.47 A252 252 0 0 0 168.66 421.25 Z" fill="#0006FF"/>
+  <path d="M154.83 414 A260 260 0 0 1 147.52 400.42 L154.67 396.84 A252 252 0 0 0 161.76 410 Z" fill="#0600FF"/>
+  <path d="M148.34 402.04 A260 260 0 0 1 141.75 388.09 L149.08 384.89 A252 252 0 0 0 155.47 398.41 Z" fill="#1300FF"/>
+  <path d="M142.48 389.75 A260 260 0 0 1 136.62 375.48 L144.11 372.66 A252 252 0 0 0 149.79 386.5 Z" fill="#2000FF"/>
+  <path d="M137.27 377.18 A260 260 0 0 1 132.17 362.62 L139.8 360.2 A252 252 0 0 0 144.74 374.31 Z" fill="#2D00FF"/>
+  <path d="M132.73 364.34 A260 260 0 0 1 128.4 349.54 L136.14 347.52 A252 252 0 0 0 140.33 361.87 Z" fill="#3900FF"/>
+  <path d="M128.86 351.29 A260 260 0 0 1 125.31 336.28 L133.15 334.67 A252 252 0 0 0 136.59 349.22 Z" fill="#4600FF"/>
+  <path d="M125.68 338.06 A260 260 0 0 1 122.92 322.88 L130.83 321.68 A252 252 0 0 0 133.51 336.39 Z" fill="#5300FF"/>
+  <path d="M123.2 324.67 A260 260 0 0 1 121.24 309.37 L129.2 308.59 A252 252 0 0 0 131.1 323.42 Z" fill="#6000FF"/>
+  <path d="M121.42 311.18 A260 260 0 0 1 120.27 295.79 L128.26 295.43 A252 252 0 0 0 129.38 310.34 Z" fill="#6C00FF"/>
+  <path d="M120.36 297.61 A260 260 0 0 1 120.01 282.18 L128.01 282.24 A252 252 0 0 0 128.35 297.19 Z" fill="#7900FF"/>
+  <path d="M120 284 A260 260 0 0 1 120.46 268.58 L128.44 269.05 A252 252 0 0 0 128 284 Z" fill="#8600FF"/>
+  <path d="M120.36 270.39 A260 260 0 0 1 121.62 255.02 L129.57 255.91 A252 252 0 0 0 128.35 270.81 Z" fill="#9300FF"/>
+  <path d="M121.42 256.82 A260 260 0 0 1 123.49 241.54 L131.38 242.84 A252 252 0 0 0 129.38 257.66 Z" fill="#9F00FF"/>
+  <path d="M123.2 243.33 A260 260 0 0 1 126.07 228.17 L133.88 229.89 A252 252 0 0 0 131.1 244.58 Z" fill="#AC00FF"/>
+  <path d="M125.68 229.94 A260 260 0 0 1 129.34 214.96 L137.05 217.08 A252 252 0 0 0 133.51 231.61 Z" fill="#B900FF"/>
+  <path d="M128.86 216.71 A260 260 0 0 1 133.29 201.93 L140.88 204.46 A252 252 0 0 0 136.59 218.78 Z" fill="#C600FF"/>
+  <path d="M132.73 203.66 A260 260 0 0 1 137.93 189.13 L145.37 192.05 A252 252 0 0 0 140.33 206.13 Z" fill="#D200FF"/>
+  <path d="M137.27 190.82 A260 260 0 0 1 143.22 176.59 L150.51 179.9 A252 252 0 0 0 144.74 193.69 Z" fill="#DF00FF"/>
+  <path d="M142.48 178.25 A260 260 0 0 1 149.17 164.35 L156.27 168.03 A252 252 0 0 0 149.79 181.5 Z" fill="#EC00FF"/>
+  <path d="M148.34 165.96 A260 260 0 0 1 155.75 152.43 L162.65 156.48 A252 252 0 0 0 155.47 169.59 Z" fill="#F900FF"/>
+  <path d="M154.83 154 A260 260 0 0 1 162.94 140.88 L169.62 145.28 A252 252 0 0 0 161.76 158 Z" fill="#FF00F9"/>
+  <path d="M161.95 142.39 A260 260 0 0 1 170.73 129.71 L177.17 134.46 A252 252 0 0 0 168.66 146.75 Z" fill="#FF00EC"/>
+  <path d="M169.66 131.18 A260 260 0 0 1 179.09 118.97 L185.27 124.05 A252 252 0 0 0 176.13 135.88 Z" fill="#FF00DF"/>
+  <path d="M177.94 120.38 A260 260 0 0 1 188 108.68 L193.91 114.08 A252 252 0 0 0 184.16 125.41 Z" fill="#FF00D2"/>
+  <path d="M186.78 110.03 A260 260 0 0 1 197.44 98.87 L203.06 104.57 A252 252 0 0 0 192.73 115.38 Z" fill="#FF00C6"/>
+  <path d="M196.15 100.15 A260 260 0 0 1 207.38 89.57 L212.69 95.55 A252 252 0 0 0 201.81 105.81 Z" fill="#FF00B9"/>
+  <path d="M206.03 90.78 A260 260 0 0 1 217.79 80.8 L222.78 87.06 A252 252 0 0 0 211.38 96.73 Z" fill="#FF00AC"/>
+  <path d="M216.38 81.94 A260 260 0 0 1 228.65 72.59 L233.31 79.1 A252 252 0 0 0 221.41 88.16 Z" fill="#FF009F"/>
+  <path d="M227.18 73.66 A260 260 0 0 1 239.92 64.96 L244.23 71.7 A252 252 0 0 0 231.88 80.13 Z" fill="#FF0093"/>
+  <path d="M238.39 65.95 A260 260 0 0 1 251.58 57.93 L255.53 64.89 A252 252 0 0 0 242.75 72.66 Z" fill="#FF0086"/>
+  <path d="M250 58.83 A260 260 0 0 1 263.58 51.52 L267.16 58.67 A252 252 0 0 0 254 65.76 Z" fill="#FF0079"/>
+  <path d="M261.96 52.34 A260 260 0 0 1 275.91 45.75 L279.11 53.08 A252 252 0 0 0 265.59 59.47 Z" fill="#FF006C"/>
+  <path d="M274.25 46.48 A260 260 0 0 1 288.52 40.62 L291.34 48.11 A252 252 0 0 0 277.5 53.79 Z" fill="#FF0060"/>
+  <path d="M286.82 41.27 A260 260 0 0 1 301.38 36.17 L303.8 43.8 A252 252 0 0 0 289.69 48.74 Z" fill="#FF0053"/>
+  <path d="M299.66 36.73 A260 260 0 0 1 314.46 32.4 L316.48 40.14 A252 252 0 0 0 302.13 44.33 Z" fill="#FF0046"/>
+  <path d="M312.71 32.86 A260 260 0 0 1 327.72 29.31 L329.33 37.15 A252 252 0 0 0 314.78 40.59 Z" fill="#FF0039"/>
+  <path d="M325.94 29.68 A260 260 0 0 1 341.12 26.92 L342.32 34.83 A252 252 0 0 0 327.61 37.51 Z" fill="#FF002D"/>
+  <path d="M339.33 27.2 A260 260 0 0 1 354.63 25.24 L355.41 33.2 A252 252 0 0 0 340.58 35.1 Z" fill="#FF0020"/>
+  <path d="M352.82 25.42 A260 260 0 0 1 368.21 24.27 L368.57 32.26 A252 252 0 0 0 353.66 33.38 Z" fill="#FF0013"/>
+  <path d="M366.39 24.36 A260 260 0 0 1 380 24 L380 32 A252 252 0 0 0 366.81 32.35 Z" fill="#FF0006"/>
+  <text x="380" y="54" font-size="11" text-anchor="middle" fill="#6E6E73">0°</text>
+  <text x="614" y="288" font-size="11" text-anchor="middle" fill="#6E6E73">90°</text>
+  <text x="380" y="522" font-size="11" text-anchor="middle" fill="#6E6E73">180°</text>
+  <text x="146" y="288" font-size="11" text-anchor="middle" fill="#6E6E73">270°</text>
+</g>
+<line x1="298.41" y1="422.08" x2="484.06" y2="158.66" stroke="#6E6E73" stroke-width="1" stroke-opacity="0.7"/>
+<line x1="385.06" y1="407.07" x2="313.47" y2="300.59" stroke="#6E6E73" stroke-width="1" stroke-opacity="0.7"/>
+<g id="cg-hue-ocean" data-swatch-id="ocean" data-name="Ocean Blue" data-hex="#1F5287" data-hsl-hue="210.577" data-hsl-saturation="0.6265" data-hsl-lightness="0.3255">
+  <title>Ocean Blue (ocean) #1F5287 at hue 210.6°</title>
+  <line x1="285.41" y1="422.08" x2="138.65" y2="422.08" stroke="#6E6E73" stroke-width="1" stroke-opacity="0.6"/>
+  <circle cx="298.41" cy="422.08" r="12.5" fill="#FFFFFF"/>
+  <circle cx="298.41" cy="422.08" r="11" fill="#1F5287" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="133.65" y="416.93" font-size="13" font-weight="600" text-anchor="end" fill="#1D1D1F">Ocean Blue</text>
+  <text x="133.65" y="433.98" font-size="12" text-anchor="end" fill="#6E6E73">#1F5287</text>
+</g>
+<g id="cg-hue-gold" data-swatch-id="gold" data-name="Golden" data-hex="#D9AC54" data-hsl-hue="39.699" data-hsl-saturation="0.6364" data-hsl-lightness="0.5902">
+  <title>Golden (gold) #D9AC54 at hue 39.7°</title>
+  <line x1="497.06" y1="158.66" x2="627.58" y2="158.66" stroke="#6E6E73" stroke-width="1" stroke-opacity="0.6"/>
+  <circle cx="484.06" cy="158.66" r="12.5" fill="#FFFFFF"/>
+  <circle cx="484.06" cy="158.66" r="11" fill="#D9AC54" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="632.58" y="153.51" font-size="13" font-weight="600" fill="#1D1D1F">Golden</text>
+  <text x="632.58" y="170.56" font-size="12" fill="#6E6E73">#D9AC54</text>
+</g>
+<g id="cg-hue-terra" data-swatch-id="terra" data-name="Terracotta" data-hex="#C17B60" data-hsl-hue="16.701" data-hsl-saturation="0.4389" data-hsl-lightness="0.5667">
+  <title>Terracotta (terra) #C17B60 at hue 16.7°</title>
+  <line x1="425.29" y1="176.38" x2="642.26" y2="199.66" stroke="#6E6E73" stroke-width="1" stroke-opacity="0.6"/>
+  <circle cx="412.29" cy="176.38" r="12.5" fill="#FFFFFF"/>
+  <circle cx="412.29" cy="176.38" r="11" fill="#C17B60" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="647.26" y="194.51" font-size="13" font-weight="600" fill="#1D1D1F">Terracotta</text>
+  <text x="647.26" y="211.56" font-size="12" fill="#6E6E73">#C17B60</text>
+</g>
+<g id="cg-hue-teal" data-swatch-id="teal" data-name="Teal" data-hex="#379D99" data-hsl-hue="177.647" data-hsl-saturation="0.4811" data-hsl-lightness="0.4157">
+  <title>Teal (teal) #379D99 at hue 177.6°</title>
+  <line x1="398.06" y1="407.07" x2="628.6" y2="407.07" stroke="#6E6E73" stroke-width="1" stroke-opacity="0.6"/>
+  <circle cx="385.06" cy="407.07" r="12.5" fill="#FFFFFF"/>
+  <circle cx="385.06" cy="407.07" r="11" fill="#379D99" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="633.6" y="401.92" font-size="13" font-weight="600" fill="#1D1D1F">Teal</text>
+  <text x="633.6" y="418.97" font-size="12" fill="#6E6E73">#379D99</text>
+</g>
+<g id="cg-hue-violet" data-swatch-id="violet" data-name="Violet" data-hex="#8171AD" data-hsl-hue="256" data-hsl-saturation="0.2679" data-hsl-lightness="0.5608">
+  <title>Violet (violet) #8171AD at hue 256°</title>
+  <line x1="300.47" y1="300.59" x2="109" y2="300.59" stroke="#6E6E73" stroke-width="1" stroke-opacity="0.6"/>
+  <circle cx="313.47" cy="300.59" r="12.5" fill="#FFFFFF"/>
+  <circle cx="313.47" cy="300.59" r="11" fill="#8171AD" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="104" y="295.44" font-size="13" font-weight="600" text-anchor="end" fill="#1D1D1F">Violet</text>
+  <text x="104" y="312.49" font-size="12" text-anchor="end" fill="#6E6E73">#8171AD</text>
+</g>
+<g id="cg-hue-paper" data-swatch-id="paper" data-name="Paper" data-hex="#FAFAF5" data-hsl-hue="60" data-hsl-saturation="0.3333" data-hsl-lightness="0.9706">
+  <title>Paper (paper) #FAFAF5 at hue 60°</title>
+  <line x1="466.9" y1="241.33" x2="649.78" y2="241.33" stroke="#6E6E73" stroke-width="1" stroke-opacity="0.6"/>
+  <circle cx="453.9" cy="241.33" r="12.5" fill="#FFFFFF"/>
+  <circle cx="453.9" cy="241.33" r="11" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="654.78" y="236.18" font-size="13" font-weight="600" fill="#1D1D1F">Paper</text>
+  <text x="654.78" y="253.23" font-size="12" fill="#6E6E73">#FAFAF5</text>
+</g>
+<g id="cg-relation-1" data-from="ocean" data-to="gold" data-note="author annotation, not a harmony claim">
+  <title>Relation ocean – gold: Brand contrast pair</title>
+  <text x="391.24" y="294.37" font-size="12" text-anchor="middle" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" paint-order="stroke" fill="#1D1D1F">Brand contrast pair</text>
+</g>
+<g id="cg-relation-2" data-from="teal" data-to="violet" data-note="author annotation, not a harmony claim">
+  <title>Relation teal – violet: Accent relationship</title>
+  <text x="349.26" y="357.83" font-size="12" text-anchor="middle" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" paint-order="stroke" fill="#1D1D1F">Accent relationship</text>
+</g>
+</svg>

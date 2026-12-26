@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg05.1" data-profile="color-hue-wheel" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480" role="img" aria-labelledby="cg-title cg-desc" font-family="Helvetica, Arial, sans-serif" data-engine="color-graphics-cg05.2" data-profile="color-hue-wheel" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="helvetica-afm-core14" data-unit="pt">
 <title id="cg-title">Hue wheel (HSL): Terracotta, Golden, Teal, Violet</title>
 <desc id="cg-desc">Terracotta (terra) #C17B60 at hue 16.7°&#10;Golden (gold) #D9AC54 at hue 39.7°&#10;Teal (teal) #379D99 at hue 177.6°&#10;Violet (violet) #8171AD at hue 256°</desc>
 <g id="cg-hue-guide" data-model="hsl-srgb" data-angle-convention="0-top-clockwise">

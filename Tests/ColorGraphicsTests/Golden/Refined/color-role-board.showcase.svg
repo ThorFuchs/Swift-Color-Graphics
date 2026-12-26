@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="696" viewBox="0 0 960 696" role="img" aria-labelledby="cg-title cg-desc" font-family="Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif" data-engine="color-graphics-cg05.2" data-profile="color-role-board" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="inter-regular-semibold" data-unit="pt">
+<title id="cg-title">Colour roles of brand v1, mode brand-light</title>
+<desc id="cg-desc">Brand:&#10;Primary Ocean Blue (ocean) #1F5287&#10;On Primary White (white) #FFFFFF&#10;Primary Container Mist (mist) #CBDDF0&#10;On Primary Container Deep Blue (deep) #143357&#10;Secondary Forest (forest) #30462B&#10;Accent Forest (forest) #30462B alias of secondary&#10;Surface:&#10;Surface Paper (paper) #FAFAF5&#10;On Surface Ink (ink) #171F26&#10;Outline Gray (gray) #858C91&#10;Status:&#10;Error Clay (clay) #A84540&#10;On Error White (white) #FFFFFF&#10;Pairs:&#10;On Primary on Primary&#10;On Primary Container on Primary Container&#10;On Surface on Surface&#10;On Error on Error&#10;Pair previews show assignments only; they are not contrast or accessibility assessments.</desc>
+<text x="24" y="35" font-size="15" font-weight="600" fill="#1D1D1F">Brand</text>
+<g id="cg-role-primary" data-role="primary" data-mode="brand-light" data-required="true" data-swatch-id="ocean" data-name="Ocean Blue" data-hex="#1F5287">
+  <title>Primary Ocean Blue (ocean) #1F5287</title>
+  <rect x="24" y="47" width="172.8" height="49.5" rx="10" fill="#1F5287" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="24" y="116.85" font-size="13" font-weight="600" fill="#1D1D1F">Primary</text>
+  <text x="24" y="133.9" font-size="12" fill="#6E6E73">Ocean Blue · #1F5287</text>
+  <text x="24" y="150.9" font-size="12" fill="#6E6E73"></text>
+</g>
+<g id="cg-role-onPrimary" data-role="onPrimary" data-mode="brand-light" data-required="true" data-swatch-id="white" data-name="White" data-hex="#FFFFFF">
+  <title>On Primary White (white) #FFFFFF</title>
+  <rect x="208.8" y="47" width="172.8" height="49.5" rx="10" fill="#FFFFFF" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="208.8" y="116.85" font-size="13" font-weight="600" fill="#1D1D1F">On Primary</text>
+  <text x="208.8" y="133.9" font-size="12" fill="#6E6E73">White · #FFFFFF</text>
+  <text x="208.8" y="150.9" font-size="12" fill="#6E6E73"></text>
+</g>
+<g id="cg-role-primaryContainer" data-role="primaryContainer" data-mode="brand-light" data-required="true" data-swatch-id="mist" data-name="Mist" data-hex="#CBDDF0">
+  <title>Primary Container Mist (mist) #CBDDF0</title>
+  <rect x="393.6" y="47" width="172.8" height="49.5" rx="10" fill="#CBDDF0" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="393.6" y="116.85" font-size="13" font-weight="600" fill="#1D1D1F">Primary Container</text>
+  <text x="393.6" y="133.9" font-size="12" fill="#6E6E73">Mist · #CBDDF0</text>
+  <text x="393.6" y="150.9" font-size="12" fill="#6E6E73"></text>
+</g>
+<g id="cg-role-onPrimaryContainer" data-role="onPrimaryContainer" data-mode="brand-light" data-required="true" data-swatch-id="deep" data-name="Deep Blue" data-hex="#143357">
+  <title>On Primary Container Deep Blue (deep) #143357</title>
+  <rect x="578.4" y="47" width="172.8" height="49.5" rx="10" fill="#143357" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="578.4" y="116.85" font-size="13" font-weight="600" fill="#1D1D1F">On Primary Container</text>
+  <text x="578.4" y="133.9" font-size="12" fill="#6E6E73">Deep Blue · #143357</text>
+  <text x="578.4" y="150.9" font-size="12" fill="#6E6E73"></text>
+</g>
+<g id="cg-role-secondary" data-role="secondary" data-mode="brand-light" data-required="true" data-swatch-id="forest" data-name="Forest" data-hex="#30462B">
+  <title>Secondary Forest (forest) #30462B</title>
+  <rect x="763.2" y="47" width="172.8" height="49.5" rx="10" fill="#30462B" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="763.2" y="116.85" font-size="13" font-weight="600" fill="#1D1D1F">Secondary</text>
+  <text x="763.2" y="133.9" font-size="12" fill="#6E6E73">Forest · #30462B</text>
+  <text x="763.2" y="150.9" font-size="12" fill="#6E6E73"></text>
+</g>
+<g id="cg-role-accent" data-role="accent" data-mode="brand-light" data-required="false" data-alias-path="secondary" data-swatch-id="forest" data-name="Forest" data-hex="#30462B">
+  <title>Accent Forest (forest) #30462B alias of secondary</title>
+  <rect x="24" y="168.5" width="172.8" height="49.5" rx="10" fill="#30462B" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="24" y="238.35" font-size="13" font-weight="600" fill="#1D1D1F">Accent (optional)</text>
+  <text x="24" y="255.4" font-size="12" fill="#6E6E73">Forest · #30462B</text>
+  <text x="24" y="272.4" font-size="12" fill="#6E6E73">alias of secondary</text>
+</g>
+<text x="24" y="311" font-size="15" font-weight="600" fill="#1D1D1F">Surface</text>
+<g id="cg-role-surface" data-role="surface" data-mode="brand-light" data-required="true" data-swatch-id="paper" data-name="Paper" data-hex="#FAFAF5">
+  <title>Surface Paper (paper) #FAFAF5</title>
+  <rect x="24" y="323" width="172.8" height="49.5" rx="10" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="24" y="392.85" font-size="13" font-weight="600" fill="#1D1D1F">Surface</text>
+  <text x="24" y="409.9" font-size="12" fill="#6E6E73">Paper · #FAFAF5</text>
+  <text x="24" y="426.9" font-size="12" fill="#6E6E73"></text>
+</g>
+<g id="cg-role-onSurface" data-role="onSurface" data-mode="brand-light" data-required="true" data-swatch-id="ink" data-name="Ink" data-hex="#171F26">
+  <title>On Surface Ink (ink) #171F26</title>
+  <rect x="208.8" y="323" width="172.8" height="49.5" rx="10" fill="#171F26" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="208.8" y="392.85" font-size="13" font-weight="600" fill="#1D1D1F">On Surface</text>
+  <text x="208.8" y="409.9" font-size="12" fill="#6E6E73">Ink · #171F26</text>
+  <text x="208.8" y="426.9" font-size="12" fill="#6E6E73"></text>
+</g>
+<g id="cg-role-outline" data-role="outline" data-mode="brand-light" data-required="true" data-swatch-id="gray" data-name="Gray" data-hex="#858C91">
+  <title>Outline Gray (gray) #858C91</title>
+  <rect x="393.6" y="323" width="172.8" height="49.5" rx="10" fill="#858C91" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="393.6" y="392.85" font-size="13" font-weight="600" fill="#1D1D1F">Outline</text>
+  <text x="393.6" y="409.9" font-size="12" fill="#6E6E73">Gray · #858C91</text>
+  <text x="393.6" y="426.9" font-size="12" fill="#6E6E73"></text>
+</g>
+<text x="24" y="465.5" font-size="15" font-weight="600" fill="#1D1D1F">Status</text>
+<g id="cg-role-error" data-role="error" data-mode="brand-light" data-required="true" data-swatch-id="clay" data-name="Clay" data-hex="#A84540">
+  <title>Error Clay (clay) #A84540</title>
+  <rect x="24" y="477.5" width="172.8" height="49.5" rx="10" fill="#A84540" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="24" y="547.35" font-size="13" font-weight="600" fill="#1D1D1F">Error</text>
+  <text x="24" y="564.4" font-size="12" fill="#6E6E73">Clay · #A84540</text>
+  <text x="24" y="581.4" font-size="12" fill="#6E6E73"></text>
+</g>
+<g id="cg-role-onError" data-role="onError" data-mode="brand-light" data-required="true" data-swatch-id="white" data-name="White" data-hex="#FFFFFF">
+  <title>On Error White (white) #FFFFFF</title>
+  <rect x="208.8" y="477.5" width="172.8" height="49.5" rx="10" fill="#FFFFFF" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="208.8" y="547.35" font-size="13" font-weight="600" fill="#1D1D1F">On Error</text>
+  <text x="208.8" y="564.4" font-size="12" fill="#6E6E73">White · #FFFFFF</text>
+  <text x="208.8" y="581.4" font-size="12" fill="#6E6E73"></text>
+</g>
+<text x="24" y="620" font-size="15" font-weight="600" fill="#1D1D1F">Text on background</text>
+<g id="cg-pair-onPrimary-on-primary" data-foreground-role="onPrimary" data-background-role="primary" data-foreground-hex="#FFFFFF" data-background-hex="#1F5287">
+  <title>On Primary on Primary</title>
+  <rect x="24" y="632" width="172.8" height="40" rx="10" fill="#1F5287" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="36" y="658.5" font-size="18" font-weight="600" fill="#FFFFFF">Aa</text>
+  <text x="68" y="656.5" font-size="12" fill="#FFFFFF">On Primary</text>
+</g>
+<g id="cg-pair-onPrimaryContainer-on-primaryContainer" data-foreground-role="onPrimaryContainer" data-background-role="primaryContainer" data-foreground-hex="#143357" data-background-hex="#CBDDF0">
+  <title>On Primary Container on Primary Container</title>
+  <rect x="208.8" y="632" width="172.8" height="40" rx="10" fill="#CBDDF0" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="220.8" y="658.5" font-size="18" font-weight="600" fill="#143357">Aa</text>
+  <text x="252.8" y="656.5" font-size="11.5" fill="#143357">On Primary Container</text>
+</g>
+<g id="cg-pair-onSurface-on-surface" data-foreground-role="onSurface" data-background-role="surface" data-foreground-hex="#171F26" data-background-hex="#FAFAF5">
+  <title>On Surface on Surface</title>
+  <rect x="393.6" y="632" width="172.8" height="40" rx="10" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="405.6" y="658.5" font-size="18" font-weight="600" fill="#171F26">Aa</text>
+  <text x="437.6" y="656.5" font-size="12" fill="#171F26">On Surface</text>
+</g>
+<g id="cg-pair-onError-on-error" data-foreground-role="onError" data-background-role="error" data-foreground-hex="#FFFFFF" data-background-hex="#A84540">
+  <title>On Error on Error</title>
+  <rect x="578.4" y="632" width="172.8" height="40" rx="10" fill="#A84540" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="590.4" y="658.5" font-size="18" font-weight="600" fill="#FFFFFF">Aa</text>
+  <text x="622.4" y="656.5" font-size="12" fill="#FFFFFF">On Error</text>
+</g>
+</svg>

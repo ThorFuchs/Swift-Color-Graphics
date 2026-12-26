@@ -25,7 +25,7 @@ func spec(_ id: String) throws -> ColorSpec {
 }
 
 func scene(_ id: String) throws -> ColorScene {
-    try ColorGraphicsEngine.scene(for: ColorRequest.decode(specimen(id).request), in: catalog.context)
+    try ColorGraphicsEngine.scene(for: ColorRequest.decode(specimen(id).request), in: catalog.context, finish: .plain)
 }
 
 /// All groups of a scene, depth first.
@@ -65,11 +65,22 @@ func meta(_ g: SceneGroup, _ key: String) -> String? { g.metadata.first { $0.key
 
     @Test(arguments: admitted.map(\.id))
     func goldenSVG(_ id: String) throws {
-        let svg = try SVGRenderer().render(scene(id))
-        #expect(try SVGRenderer().render(scene(id)) == svg, "rendering is deterministic")
-        let url = goldenDirectory.appendingPathComponent("\(id).svg")
+        try compare(SVGRenderer().render(scene(id)), again: SVGRenderer().render(scene(id)), id, in: goldenDirectory)
+    }
+
+    @Test(arguments: admitted.map(\.id))
+    func refinedGoldenSVG(_ id: String) throws {
+        func svg() throws -> String {
+            try SVGRenderer().render(ColorGraphicsEngine.scene(for: ColorRequest.decode(specimen(id).request), in: catalog.context))
+        }
+        try compare(svg(), again: svg(), id, in: goldenDirectory.appendingPathComponent("Refined"))
+    }
+
+    private func compare(_ svg: String, again: String, _ id: String, in directory: URL) throws {
+        #expect(again == svg, "rendering is deterministic")
+        let url = directory.appendingPathComponent("\(id).svg")
         if ProcessInfo.processInfo.environment["UPDATE_GOLDEN"] == "1" {
-            try FileManager.default.createDirectory(at: goldenDirectory, withIntermediateDirectories: true)
+            try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
             try Data(svg.utf8).write(to: url)
             return
         }
@@ -160,7 +171,7 @@ func meta(_ g: SceneGroup, _ key: String) -> String? { g.metadata.first { $0.key
     @Test func frameTooSmall() throws {
         let request = try ColorRequest(profile: .palette, input: .palette(swatches: Array(repeating: "ocean", count: 20), groups: []),
                                        frame: ColorFrame(width: 300, height: 200), parameters: .palette(layout: .strip, labels: [.name]))
-        expectError(.layoutOverflow) { _ = try ColorGraphicsEngine.scene(for: request, in: catalog.context) }
+        expectError(.layoutOverflow) { _ = try ColorGraphicsEngine.scene(for: request, in: catalog.context, finish: .plain) }
     }
 }
 
@@ -282,7 +293,7 @@ func meta(_ g: SceneGroup, _ key: String) -> String? { g.metadata.first { $0.key
         let c = try ColorContext(swatches: [Swatch(id: "q", name: "Salt & <Pepper>", value: .color(.srgb(0.5, 0.5, 0.5)))])
         let r = try ColorRequest(profile: .swatch, input: .swatch("q"), frame: ColorFrame(width: 320, height: 240),
                                  parameters: .swatch(labels: [.name], chipShape: .rectangle))
-        let svg = try SVGRenderer().render(ColorGraphicsEngine.scene(for: r, in: c))
+        let svg = try SVGRenderer().render(ColorGraphicsEngine.scene(for: r, in: c, finish: .plain))
         #expect(svg.contains("Salt &amp; &lt;Pepper&gt;") && !svg.contains("<Pepper>"))
     }
 }

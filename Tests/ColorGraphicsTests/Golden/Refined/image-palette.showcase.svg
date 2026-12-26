@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="523" viewBox="0 0 880 523" role="img" aria-labelledby="cg-title cg-desc" font-family="Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif" data-engine="color-graphics-cg05.2" data-profile="image-palette" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="inter-regular-semibold" data-unit="pt">
+<title id="cg-title">Image palette of detail-scene (medianCutRGB8): #1D4C7E 11, #C17B60 8, #FAFAF5 7, #A3B29A 6, #D9AC54 4 of 36</title>
+<desc id="cg-desc">medianCutRGB8 candidate-1 · region x 1, y 0, 6×6 · alpha ≥ 255 · all pixels · srgb 36 eligible · 0 excluded · 36 shown · 0 not shown · counts are cluster population Colours are population-weighted cluster means, not pixels of that exact value&#10;Image detail-scene, 8×6 px, region x 1, y 0, 6×6: 36 eligible, 0 excluded&#10;Shown: analysed region x 1, y 0, 6×6 of 8×6 px&#10;#1 #1D4C7E: 11 in cluster of 36 eligible (30.6 %)&#10;#2 #C17B60: 8 in cluster of 36 eligible (22.2 %)&#10;#3 #FAFAF5: 7 in cluster of 36 eligible (19.4 %)&#10;#4 #A3B29A: 6 in cluster of 36 eligible (16.7 %)&#10;#5 #D9AC54: 4 in cluster of 36 eligible (11.1 %)</desc>
+<text x="24" y="35.25" font-size="15" font-weight="600" fill="#1D1D1F">detail-scene</text>
+<g id="cg-image-detail-scene" data-image-id="detail-scene" data-width="8" data-height="6" data-region="x 1, y 0, 6×6" data-aspect="analyzedCrop" data-source="Original synthetic pixel fixture; no external image">
+  <title>Source image detail-scene, 8×6 px</title>
+  <rect x="24" y="52" width="45" height="45" fill="#143357"/>
+  <rect x="69" y="52" width="135" height="45" fill="#1F5287"/>
+  <rect x="204" y="52" width="90" height="45" fill="#FAFAF5"/>
+  <rect x="24" y="97" width="45" height="45" fill="#143357"/>
+  <rect x="69" y="97" width="135" height="45" fill="#1F5287"/>
+  <rect x="204" y="97" width="90" height="45" fill="#FAFAF5"/>
+  <rect x="24" y="142" width="90" height="45" fill="#1F5287"/>
+  <rect x="114" y="142" width="90" height="45" fill="#C17B60"/>
+  <rect x="204" y="142" width="90" height="45" fill="#FAFAF5"/>
+  <rect x="24" y="187" width="45" height="45" fill="#A3B29A"/>
+  <rect x="69" y="187" width="45" height="45" fill="#1F5287"/>
+  <rect x="114" y="187" width="90" height="45" fill="#C17B60"/>
+  <rect x="204" y="187" width="45" height="45" fill="#FAFAF5"/>
+  <rect x="249" y="187" width="45" height="45" fill="#D9AC54"/>
+  <rect x="24" y="232" width="90" height="45" fill="#A3B29A"/>
+  <rect x="114" y="232" width="90" height="45" fill="#C17B60"/>
+  <rect x="204" y="232" width="90" height="45" fill="#D9AC54"/>
+  <rect x="24" y="277" width="135" height="45" fill="#A3B29A"/>
+  <rect x="159" y="277" width="90" height="45" fill="#C17B60"/>
+  <rect x="249" y="277" width="45" height="45" fill="#D9AC54"/>
+  <rect x="24" y="52" width="270" height="270" fill="none" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+<g id="cg-color-1-1D4C7E" data-rank="1" data-hex="#1D4C7E" data-count="11" data-eligible="36" data-population="cluster population" data-cluster-members="2">
+  <title>#1 #1D4C7E: 11 in cluster of 36 eligible (30.6 %)</title>
+  <rect x="24" y="330" width="156.8" height="120" rx="10" fill="#1D4C7E" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <rect x="24" y="456" width="156.8" height="4" rx="2" fill="#ECECF0"/>
+  <rect x="24" y="456" width="47.91" height="4" rx="2" fill="#6E6E73"/>
+  <text x="24" y="478.35" font-size="13" font-weight="600" fill="#1D1D1F">#1D4C7E</text>
+  <text x="24" y="495.4" font-size="12" fill="#6E6E73">11 in cluster</text>
+</g>
+<g id="cg-color-2-C17B60" data-rank="2" data-hex="#C17B60" data-count="8" data-eligible="36" data-population="cluster population" data-cluster-members="1">
+  <title>#2 #C17B60: 8 in cluster of 36 eligible (22.2 %)</title>
+  <rect x="192.8" y="330" width="156.8" height="120" rx="10" fill="#C17B60" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <rect x="192.8" y="456" width="156.8" height="4" rx="2" fill="#ECECF0"/>
+  <rect x="192.8" y="456" width="34.84" height="4" rx="2" fill="#6E6E73"/>
+  <text x="192.8" y="478.35" font-size="13" font-weight="600" fill="#1D1D1F">#C17B60</text>
+  <text x="192.8" y="495.4" font-size="12" fill="#6E6E73">8 in cluster</text>
+</g>
+<g id="cg-color-3-FAFAF5" data-rank="3" data-hex="#FAFAF5" data-count="7" data-eligible="36" data-population="cluster population" data-cluster-members="1">
+  <title>#3 #FAFAF5: 7 in cluster of 36 eligible (19.4 %)</title>
+  <rect x="361.6" y="330" width="156.8" height="120" rx="10" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <rect x="361.6" y="456" width="156.8" height="4" rx="2" fill="#ECECF0"/>
+  <rect x="361.6" y="456" width="30.49" height="4" rx="2" fill="#6E6E73"/>
+  <text x="361.6" y="478.35" font-size="13" font-weight="600" fill="#1D1D1F">#FAFAF5</text>
+  <text x="361.6" y="495.4" font-size="12" fill="#6E6E73">7 in cluster</text>
+</g>
+<g id="cg-color-4-A3B29A" data-rank="4" data-hex="#A3B29A" data-count="6" data-eligible="36" data-population="cluster population" data-cluster-members="1">
+  <title>#4 #A3B29A: 6 in cluster of 36 eligible (16.7 %)</title>
+  <rect x="530.4" y="330" width="156.8" height="120" rx="10" fill="#A3B29A" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <rect x="530.4" y="456" width="156.8" height="4" rx="2" fill="#ECECF0"/>
+  <rect x="530.4" y="456" width="26.13" height="4" rx="2" fill="#6E6E73"/>
+  <text x="530.4" y="478.35" font-size="13" font-weight="600" fill="#1D1D1F">#A3B29A</text>
+  <text x="530.4" y="495.4" font-size="12" fill="#6E6E73">6 in cluster</text>
+</g>
+<g id="cg-color-5-D9AC54" data-rank="5" data-hex="#D9AC54" data-count="4" data-eligible="36" data-population="cluster population" data-cluster-members="1">
+  <title>#5 #D9AC54: 4 in cluster of 36 eligible (11.1 %)</title>
+  <rect x="699.2" y="330" width="156.8" height="120" rx="10" fill="#D9AC54" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <rect x="699.2" y="456" width="156.8" height="4" rx="2" fill="#ECECF0"/>
+  <rect x="699.2" y="456" width="17.42" height="4" rx="2" fill="#6E6E73"/>
+  <text x="699.2" y="478.35" font-size="13" font-weight="600" fill="#1D1D1F">#D9AC54</text>
+  <text x="699.2" y="495.4" font-size="12" fill="#6E6E73">4 in cluster</text>
+</g>
+</svg>
