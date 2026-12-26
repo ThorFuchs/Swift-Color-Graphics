@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="170" viewBox="0 0 640 170" role="img" aria-labelledby="cg-title cg-desc" font-family="Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif" data-engine="color-graphics-cg05.2" data-profile="color-table" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="inter-regular-semibold" data-unit="pt">
+<title id="cg-title">Colour table with 3 rows</title>
+<desc id="cg-desc">1. Ocean Blue (ocean) #1F5287&#10;2. Paper (paper) #FAFAF5&#10;3. Ink (ink) #171F26</desc>
+<text x="24" y="33" font-size="12" fill="#6E6E73">Name</text>
+<text x="182.67" y="33" font-size="12" fill="#6E6E73">Swatch</text>
+<text x="238.67" y="33" font-size="12" fill="#6E6E73">Hex</text>
+<text x="372.37" y="33" font-size="12" fill="#6E6E73">RGB</text>
+<line x1="24" y1="42" x2="616" y2="42" stroke="#E3E3E8" stroke-width="1"/>
+<g id="cg-row-1-ocean" data-row="1" data-swatch-id="ocean" data-name="Ocean Blue" data-hex="#1F5287">
+  <title>Ocean Blue (ocean) #1F5287</title>
+  <text x="24" y="64.55" font-size="13" fill="#1D1D1F">Ocean Blue</text>
+  <rect x="182.67" y="46" width="44" height="28" rx="7" fill="#1F5287" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="238.67" y="64.55" font-size="13" fill="#1D1D1F">#1F5287</text>
+  <text x="372.37" y="64.55" font-size="13" fill="#1D1D1F">rgb(31, 82, 135)</text>
+  <line x1="24" y1="78" x2="616" y2="78" stroke="#E3E3E8" stroke-width="1"/>
+</g>
+<g id="cg-row-2-paper" data-row="2" data-swatch-id="paper" data-name="Paper" data-hex="#FAFAF5">
+  <title>Paper (paper) #FAFAF5</title>
+  <text x="24" y="100.55" font-size="13" fill="#1D1D1F">Paper</text>
+  <rect x="182.67" y="82" width="44" height="28" rx="7" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="238.67" y="100.55" font-size="13" fill="#1D1D1F">#FAFAF5</text>
+  <text x="372.37" y="100.55" font-size="13" fill="#1D1D1F">rgb(250, 250, 245)</text>
+  <line x1="24" y1="114" x2="616" y2="114" stroke="#E3E3E8" stroke-width="1"/>
+</g>
+<g id="cg-row-3-ink" data-row="3" data-swatch-id="ink" data-name="Ink" data-hex="#171F26">
+  <title>Ink (ink) #171F26</title>
+  <text x="24" y="136.55" font-size="13" fill="#1D1D1F">Ink</text>
+  <rect x="182.67" y="118" width="44" height="28" rx="7" fill="#171F26" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="238.67" y="136.55" font-size="13" fill="#1D1D1F">#171F26</text>
+  <text x="372.37" y="136.55" font-size="13" fill="#1D1D1F">rgb(23, 31, 38)</text>
+</g>
+</svg>

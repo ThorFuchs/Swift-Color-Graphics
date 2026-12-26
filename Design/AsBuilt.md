@@ -33,6 +33,8 @@ Dependencies: Swift-Color `from: 0.1.1` (`ColorKit`) only. The scaffold's unused
 | `color-role-board` | Cards per schema group (or `groupOrder`), optional pair tiles | Aliases resolve with their path (`alias of secondary`); cycles always fail; required missing fails under `strict`, is drawn as MISSING under `annotate`. Pair tiles carry a note that they are not contrast assessments. |
 | `color-theme-matrix` | Roles × modes, aligned by role ID | All modes must use the requested schema and version; each mode listed once. |
 
+The refined finish (`finish: .refined`) is the default since the engine version `color-graphics-cg05.2`: Inter widths, soft corners, no technical lines, and a sheet that is only as high as its content. What follows describes the plain finish.
+
 Layout is deterministic: Helvetica Core 14 AFM widths (taken over from Swift-Composition-Graphics) measure every label, long labels are shortened with an ellipsis and reported as `label-truncated` notes, and a frame that cannot hold the content fails with `layout-overflow`. The scene receipt records engine version (`color-graphics-cg02.1`), profile, Swift-Color reference (`xyz-d50.bradford.v1`), output profile (`srgb`), font profile and unit.
 
 ## CG02B and CG03 projections (2026-12-20)

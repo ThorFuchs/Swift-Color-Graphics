@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="170" viewBox="0 0 800 170" role="img" aria-labelledby="cg-title cg-desc" font-family="Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif" data-engine="color-graphics-cg05.2" data-profile="color-table" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="inter-regular-semibold" data-unit="pt">
+<title id="cg-title">Colour table with 3 rows</title>
+<desc id="cg-desc">1. Ocean Blue (ocean) #1F5287&#10;2. Editorial Accent (ocean-alt) #1F5287&#10;3. Studio Special Ink (studio-ink) unavailable example.studio-ink 1 SP-01</desc>
+<defs>
+<pattern id="cg-unavailable" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#F7F7F9"/><line x1="0" y1="0" x2="0" y2="8" stroke="#D5D5DB" stroke-width="3"/></pattern>
+</defs>
+<text x="24" y="33" font-size="12" fill="#6E6E73">ID</text>
+<text x="115.51" y="33" font-size="12" fill="#6E6E73">Name</text>
+<text x="263.65" y="33" font-size="12" fill="#6E6E73">Swatch</text>
+<text x="319.65" y="33" font-size="12" fill="#6E6E73">Hex</text>
+<text x="418.91" y="33" font-size="12" fill="#6E6E73">Catalogue</text>
+<text x="613.73" y="33" font-size="12" fill="#6E6E73">Entry</text>
+<text x="675.16" y="33" font-size="12" fill="#6E6E73">Resolution</text>
+<line x1="24" y1="42" x2="776" y2="42" stroke="#E3E3E8" stroke-width="1"/>
+<g id="cg-row-1-ocean" data-row="1" data-swatch-id="ocean" data-name="Ocean Blue" data-hex="#1F5287">
+  <title>Ocean Blue (ocean) #1F5287</title>
+  <text x="24" y="64.55" font-size="13" fill="#1D1D1F">ocean</text>
+  <text x="115.51" y="64.55" font-size="13" fill="#1D1D1F">Ocean Blue</text>
+  <rect x="263.65" y="46" width="44" height="28" rx="7" fill="#1F5287" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="319.65" y="64.55" font-size="13" fill="#1D1D1F">#1F5287</text>
+  <text x="418.91" y="64.55" font-size="13" fill="#1D1D1F">not catalogued</text>
+  <text x="613.73" y="64.55" font-size="13" fill="#1D1D1F">—</text>
+  <text x="675.16" y="64.55" font-size="13" fill="#1D1D1F">literal</text>
+  <line x1="24" y1="78" x2="776" y2="78" stroke="#E3E3E8" stroke-width="1"/>
+</g>
+<g id="cg-row-2-ocean-alt" data-row="2" data-swatch-id="ocean-alt" data-name="Editorial Accent" data-hex="#1F5287">
+  <title>Editorial Accent (ocean-alt) #1F5287</title>
+  <text x="24" y="100.55" font-size="13" fill="#1D1D1F">ocean-alt</text>
+  <text x="115.51" y="100.55" font-size="13" fill="#1D1D1F">Editorial Accent</text>
+  <rect x="263.65" y="82" width="44" height="28" rx="7" fill="#1F5287" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="319.65" y="100.55" font-size="13" fill="#1D1D1F">#1F5287</text>
+  <text x="418.91" y="100.55" font-size="13" fill="#1D1D1F">not catalogued</text>
+  <text x="613.73" y="100.55" font-size="13" fill="#1D1D1F">—</text>
+  <text x="675.16" y="100.55" font-size="13" fill="#1D1D1F">literal</text>
+  <line x1="24" y1="114" x2="776" y2="114" stroke="#E3E3E8" stroke-width="1"/>
+</g>
+<g id="cg-row-3-studio-ink" data-row="3" data-swatch-id="studio-ink" data-name="Studio Special Ink" data-resolution="unavailable" data-catalog="example.studio-ink@1/SP-01">
+  <title>Studio Special Ink (studio-ink) unavailable example.studio-ink 1 SP-01</title>
+  <text x="24" y="136.55" font-size="13" fill="#1D1D1F">studio-ink</text>
+  <text x="115.51" y="136.55" font-size="13" fill="#1D1D1F">Studio Special Ink</text>
+  <rect x="263.65" y="118" width="44" height="28" rx="7" fill="url(#cg-unavailable)" data-unavailable="true" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="319.65" y="136.55" font-size="13" fill="#1D1D1F">no preview</text>
+  <text x="418.91" y="136.55" font-size="13" fill="#1D1D1F">example.studio-ink ed. 1</text>
+  <text x="613.73" y="136.55" font-size="13" fill="#1D1D1F">SP-01</text>
+  <text x="675.16" y="136.55" font-size="13" fill="#1D1D1F">unavailable</text>
+</g>
+</svg>

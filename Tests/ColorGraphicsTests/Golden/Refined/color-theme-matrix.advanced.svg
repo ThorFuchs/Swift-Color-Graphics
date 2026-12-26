@@ -1,0 +1,241 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="739" viewBox="0 0 960 739" role="img" aria-labelledby="cg-title cg-desc" font-family="Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif" data-engine="color-graphics-cg05.2" data-profile="color-theme-matrix" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="inter-regular-semibold" data-unit="pt">
+<title id="cg-title">Theme matrix of brand v1: brand-light, brand-dark, brand-editorial</title>
+<desc id="cg-desc">brand-light: Primary Ocean Blue (ocean) #1F5287&#10;brand-dark: Primary Sky (sky) #679DCC&#10;brand-editorial: Primary Deep Blue (deep) #143357&#10;brand-light: On Primary White (white) #FFFFFF&#10;brand-dark: On Primary Deep Blue (deep) #143357&#10;brand-editorial: On Primary Paper (paper) #FAFAF5&#10;brand-light: Primary Container Mist (mist) #CBDDF0&#10;brand-dark: Primary Container Deep Blue (deep) #143357&#10;brand-editorial: Primary Container Sand (sand) #D8C6AA&#10;brand-light: On Primary Container Deep Blue (deep) #143357&#10;brand-dark: On Primary Container Ice (ice) #EAF1F8&#10;brand-editorial: On Primary Container Ink (ink) #171F26&#10;brand-light: Secondary Forest (forest) #30462B&#10;brand-dark: Secondary Sage (sage) #A3B29A&#10;brand-editorial: Secondary Terracotta (terra) #C17B60&#10;brand-light: Surface Paper (paper) #FAFAF5&#10;brand-dark: Surface Ink (ink) #171F26&#10;brand-editorial: Surface Paper (paper) #FAFAF5&#10;brand-light: On Surface Ink (ink) #171F26&#10;brand-dark: On Surface Paper (paper) #FAFAF5&#10;brand-editorial: On Surface Deep Blue (deep) #143357&#10;brand-light: Outline Gray (gray) #858C91&#10;brand-dark: Outline Gray (gray) #858C91&#10;brand-editorial: Outline Gray (gray) #858C91&#10;brand-light: Error Clay (clay) #A84540&#10;brand-dark: Error Rose (rose) #EAC9C6&#10;brand-editorial: Error Clay (clay) #A84540&#10;brand-light: On Error White (white) #FFFFFF&#10;brand-dark: On Error Clay (clay) #A84540&#10;brand-editorial: On Error White (white) #FFFFFF&#10;brand-light: Accent Forest (forest) #30462B alias of secondary&#10;brand-dark: Accent Golden (gold) #D9AC54&#10;brand-editorial: Accent Not assigned · optional role</desc>
+<defs>
+<pattern id="cg-unavailable" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#F7F7F9"/><line x1="0" y1="0" x2="0" y2="8" stroke="#D5D5DB" stroke-width="3"/></pattern>
+</defs>
+<text x="173.94" y="35" font-size="15" font-weight="600" fill="#1D1D1F">brand-light</text>
+<text x="432.63" y="35" font-size="15" font-weight="600" fill="#1D1D1F">brand-dark</text>
+<text x="691.31" y="35" font-size="15" font-weight="600" fill="#1D1D1F">brand-editorial</text>
+<line x1="24" y1="43" x2="936" y2="43" stroke="#E3E3E8" stroke-width="1"/>
+<text x="24" y="76.55" font-size="12.5" font-weight="600" fill="#1D1D1F">Primary</text>
+<text x="24" y="90.55" font-size="12" fill="#6E6E73">Brand</text>
+<g id="cg-cell-brand-light-primary" data-role="primary" data-mode="brand-light" data-required="true" data-swatch-id="ocean" data-name="Ocean Blue" data-hex="#1F5287">
+  <title>brand-light: Primary Ocean Blue (ocean) #1F5287</title>
+  <rect x="173.94" y="52" width="56" height="51.09" rx="8" fill="#1F5287" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="239.94" y="71.95" font-size="12" font-weight="600" fill="#1D1D1F">Ocean Blue</text>
+  <text x="239.94" y="88.95" font-size="12" fill="#6E6E73">#1F5287</text>
+</g>
+<g id="cg-cell-brand-dark-primary" data-role="primary" data-mode="brand-dark" data-required="true" data-swatch-id="sky" data-name="Sky" data-hex="#679DCC">
+  <title>brand-dark: Primary Sky (sky) #679DCC</title>
+  <rect x="432.63" y="52" width="56" height="51.09" rx="8" fill="#679DCC" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="498.63" y="71.95" font-size="12" font-weight="600" fill="#1D1D1F">Sky</text>
+  <text x="498.63" y="88.95" font-size="12" fill="#6E6E73">#679DCC</text>
+</g>
+<g id="cg-cell-brand-editorial-primary" data-role="primary" data-mode="brand-editorial" data-required="true" data-swatch-id="deep" data-name="Deep Blue" data-hex="#143357">
+  <title>brand-editorial: Primary Deep Blue (deep) #143357</title>
+  <rect x="691.31" y="52" width="56" height="51.09" rx="8" fill="#143357" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="757.31" y="71.95" font-size="12" font-weight="600" fill="#1D1D1F">Deep Blue</text>
+  <text x="757.31" y="88.95" font-size="12" fill="#6E6E73">#143357</text>
+</g>
+<line x1="24" y1="108.09" x2="936" y2="108.09" stroke="#E3E3E8" stroke-width="1"/>
+<text x="24" y="137.64" font-size="12.5" font-weight="600" fill="#1D1D1F">On Primary</text>
+<text x="24" y="151.64" font-size="12" fill="#6E6E73">Brand</text>
+<g id="cg-cell-brand-light-onPrimary" data-role="onPrimary" data-mode="brand-light" data-required="true" data-swatch-id="white" data-name="White" data-hex="#FFFFFF">
+  <title>brand-light: On Primary White (white) #FFFFFF</title>
+  <rect x="173.94" y="113.09" width="56" height="51.09" rx="8" fill="#FFFFFF" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="239.94" y="133.04" font-size="12" font-weight="600" fill="#1D1D1F">White</text>
+  <text x="239.94" y="150.04" font-size="12" fill="#6E6E73">#FFFFFF</text>
+</g>
+<g id="cg-cell-brand-dark-onPrimary" data-role="onPrimary" data-mode="brand-dark" data-required="true" data-swatch-id="deep" data-name="Deep Blue" data-hex="#143357">
+  <title>brand-dark: On Primary Deep Blue (deep) #143357</title>
+  <rect x="432.63" y="113.09" width="56" height="51.09" rx="8" fill="#143357" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="498.63" y="133.04" font-size="12" font-weight="600" fill="#1D1D1F">Deep Blue</text>
+  <text x="498.63" y="150.04" font-size="12" fill="#6E6E73">#143357</text>
+</g>
+<g id="cg-cell-brand-editorial-onPrimary" data-role="onPrimary" data-mode="brand-editorial" data-required="true" data-swatch-id="paper" data-name="Paper" data-hex="#FAFAF5">
+  <title>brand-editorial: On Primary Paper (paper) #FAFAF5</title>
+  <rect x="691.31" y="113.09" width="56" height="51.09" rx="8" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="757.31" y="133.04" font-size="12" font-weight="600" fill="#1D1D1F">Paper</text>
+  <text x="757.31" y="150.04" font-size="12" fill="#6E6E73">#FAFAF5</text>
+</g>
+<line x1="24" y1="169.18" x2="936" y2="169.18" stroke="#E3E3E8" stroke-width="1"/>
+<text x="24" y="198.73" font-size="12.5" font-weight="600" fill="#1D1D1F">Primary Container</text>
+<text x="24" y="212.73" font-size="12" fill="#6E6E73">Brand</text>
+<g id="cg-cell-brand-light-primaryContainer" data-role="primaryContainer" data-mode="brand-light" data-required="true" data-swatch-id="mist" data-name="Mist" data-hex="#CBDDF0">
+  <title>brand-light: Primary Container Mist (mist) #CBDDF0</title>
+  <rect x="173.94" y="174.18" width="56" height="51.09" rx="8" fill="#CBDDF0" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="239.94" y="194.13" font-size="12" font-weight="600" fill="#1D1D1F">Mist</text>
+  <text x="239.94" y="211.13" font-size="12" fill="#6E6E73">#CBDDF0</text>
+</g>
+<g id="cg-cell-brand-dark-primaryContainer" data-role="primaryContainer" data-mode="brand-dark" data-required="true" data-swatch-id="deep" data-name="Deep Blue" data-hex="#143357">
+  <title>brand-dark: Primary Container Deep Blue (deep) #143357</title>
+  <rect x="432.63" y="174.18" width="56" height="51.09" rx="8" fill="#143357" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="498.63" y="194.13" font-size="12" font-weight="600" fill="#1D1D1F">Deep Blue</text>
+  <text x="498.63" y="211.13" font-size="12" fill="#6E6E73">#143357</text>
+</g>
+<g id="cg-cell-brand-editorial-primaryContainer" data-role="primaryContainer" data-mode="brand-editorial" data-required="true" data-swatch-id="sand" data-name="Sand" data-hex="#D8C6AA">
+  <title>brand-editorial: Primary Container Sand (sand) #D8C6AA</title>
+  <rect x="691.31" y="174.18" width="56" height="51.09" rx="8" fill="#D8C6AA" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="757.31" y="194.13" font-size="12" font-weight="600" fill="#1D1D1F">Sand</text>
+  <text x="757.31" y="211.13" font-size="12" fill="#6E6E73">#D8C6AA</text>
+</g>
+<line x1="24" y1="230.27" x2="936" y2="230.27" stroke="#E3E3E8" stroke-width="1"/>
+<text x="24" y="259.82" font-size="12.5" font-weight="600" fill="#1D1D1F">On Primary Container</text>
+<text x="24" y="273.82" font-size="12" fill="#6E6E73">Brand</text>
+<g id="cg-cell-brand-light-onPrimaryContainer" data-role="onPrimaryContainer" data-mode="brand-light" data-required="true" data-swatch-id="deep" data-name="Deep Blue" data-hex="#143357">
+  <title>brand-light: On Primary Container Deep Blue (deep) #143357</title>
+  <rect x="173.94" y="235.27" width="56" height="51.09" rx="8" fill="#143357" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="239.94" y="255.22" font-size="12" font-weight="600" fill="#1D1D1F">Deep Blue</text>
+  <text x="239.94" y="272.22" font-size="12" fill="#6E6E73">#143357</text>
+</g>
+<g id="cg-cell-brand-dark-onPrimaryContainer" data-role="onPrimaryContainer" data-mode="brand-dark" data-required="true" data-swatch-id="ice" data-name="Ice" data-hex="#EAF1F8">
+  <title>brand-dark: On Primary Container Ice (ice) #EAF1F8</title>
+  <rect x="432.63" y="235.27" width="56" height="51.09" rx="8" fill="#EAF1F8" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="498.63" y="255.22" font-size="12" font-weight="600" fill="#1D1D1F">Ice</text>
+  <text x="498.63" y="272.22" font-size="12" fill="#6E6E73">#EAF1F8</text>
+</g>
+<g id="cg-cell-brand-editorial-onPrimaryContainer" data-role="onPrimaryContainer" data-mode="brand-editorial" data-required="true" data-swatch-id="ink" data-name="Ink" data-hex="#171F26">
+  <title>brand-editorial: On Primary Container Ink (ink) #171F26</title>
+  <rect x="691.31" y="235.27" width="56" height="51.09" rx="8" fill="#171F26" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="757.31" y="255.22" font-size="12" font-weight="600" fill="#1D1D1F">Ink</text>
+  <text x="757.31" y="272.22" font-size="12" fill="#6E6E73">#171F26</text>
+</g>
+<line x1="24" y1="291.36" x2="936" y2="291.36" stroke="#E3E3E8" stroke-width="1"/>
+<text x="24" y="320.91" font-size="12.5" font-weight="600" fill="#1D1D1F">Secondary</text>
+<text x="24" y="334.91" font-size="12" fill="#6E6E73">Brand</text>
+<g id="cg-cell-brand-light-secondary" data-role="secondary" data-mode="brand-light" data-required="true" data-swatch-id="forest" data-name="Forest" data-hex="#30462B">
+  <title>brand-light: Secondary Forest (forest) #30462B</title>
+  <rect x="173.94" y="296.36" width="56" height="51.09" rx="8" fill="#30462B" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="239.94" y="316.31" font-size="12" font-weight="600" fill="#1D1D1F">Forest</text>
+  <text x="239.94" y="333.31" font-size="12" fill="#6E6E73">#30462B</text>
+</g>
+<g id="cg-cell-brand-dark-secondary" data-role="secondary" data-mode="brand-dark" data-required="true" data-swatch-id="sage" data-name="Sage" data-hex="#A3B29A">
+  <title>brand-dark: Secondary Sage (sage) #A3B29A</title>
+  <rect x="432.63" y="296.36" width="56" height="51.09" rx="8" fill="#A3B29A" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="498.63" y="316.31" font-size="12" font-weight="600" fill="#1D1D1F">Sage</text>
+  <text x="498.63" y="333.31" font-size="12" fill="#6E6E73">#A3B29A</text>
+</g>
+<g id="cg-cell-brand-editorial-secondary" data-role="secondary" data-mode="brand-editorial" data-required="true" data-swatch-id="terra" data-name="Terracotta" data-hex="#C17B60">
+  <title>brand-editorial: Secondary Terracotta (terra) #C17B60</title>
+  <rect x="691.31" y="296.36" width="56" height="51.09" rx="8" fill="#C17B60" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="757.31" y="316.31" font-size="12" font-weight="600" fill="#1D1D1F">Terracotta</text>
+  <text x="757.31" y="333.31" font-size="12" fill="#6E6E73">#C17B60</text>
+</g>
+<line x1="24" y1="352.45" x2="936" y2="352.45" stroke="#E3E3E8" stroke-width="1"/>
+<text x="24" y="382" font-size="12.5" font-weight="600" fill="#1D1D1F">Surface</text>
+<text x="24" y="396" font-size="12" fill="#6E6E73">Surface</text>
+<g id="cg-cell-brand-light-surface" data-role="surface" data-mode="brand-light" data-required="true" data-swatch-id="paper" data-name="Paper" data-hex="#FAFAF5">
+  <title>brand-light: Surface Paper (paper) #FAFAF5</title>
+  <rect x="173.94" y="357.45" width="56" height="51.09" rx="8" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="239.94" y="377.4" font-size="12" font-weight="600" fill="#1D1D1F">Paper</text>
+  <text x="239.94" y="394.4" font-size="12" fill="#6E6E73">#FAFAF5</text>
+</g>
+<g id="cg-cell-brand-dark-surface" data-role="surface" data-mode="brand-dark" data-required="true" data-swatch-id="ink" data-name="Ink" data-hex="#171F26">
+  <title>brand-dark: Surface Ink (ink) #171F26</title>
+  <rect x="432.63" y="357.45" width="56" height="51.09" rx="8" fill="#171F26" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="498.63" y="377.4" font-size="12" font-weight="600" fill="#1D1D1F">Ink</text>
+  <text x="498.63" y="394.4" font-size="12" fill="#6E6E73">#171F26</text>
+</g>
+<g id="cg-cell-brand-editorial-surface" data-role="surface" data-mode="brand-editorial" data-required="true" data-swatch-id="paper" data-name="Paper" data-hex="#FAFAF5">
+  <title>brand-editorial: Surface Paper (paper) #FAFAF5</title>
+  <rect x="691.31" y="357.45" width="56" height="51.09" rx="8" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="757.31" y="377.4" font-size="12" font-weight="600" fill="#1D1D1F">Paper</text>
+  <text x="757.31" y="394.4" font-size="12" fill="#6E6E73">#FAFAF5</text>
+</g>
+<line x1="24" y1="413.55" x2="936" y2="413.55" stroke="#E3E3E8" stroke-width="1"/>
+<text x="24" y="443.09" font-size="12.5" font-weight="600" fill="#1D1D1F">On Surface</text>
+<text x="24" y="457.09" font-size="12" fill="#6E6E73">Surface</text>
+<g id="cg-cell-brand-light-onSurface" data-role="onSurface" data-mode="brand-light" data-required="true" data-swatch-id="ink" data-name="Ink" data-hex="#171F26">
+  <title>brand-light: On Surface Ink (ink) #171F26</title>
+  <rect x="173.94" y="418.55" width="56" height="51.09" rx="8" fill="#171F26" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="239.94" y="438.49" font-size="12" font-weight="600" fill="#1D1D1F">Ink</text>
+  <text x="239.94" y="455.49" font-size="12" fill="#6E6E73">#171F26</text>
+</g>
+<g id="cg-cell-brand-dark-onSurface" data-role="onSurface" data-mode="brand-dark" data-required="true" data-swatch-id="paper" data-name="Paper" data-hex="#FAFAF5">
+  <title>brand-dark: On Surface Paper (paper) #FAFAF5</title>
+  <rect x="432.63" y="418.55" width="56" height="51.09" rx="8" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="498.63" y="438.49" font-size="12" font-weight="600" fill="#1D1D1F">Paper</text>
+  <text x="498.63" y="455.49" font-size="12" fill="#6E6E73">#FAFAF5</text>
+</g>
+<g id="cg-cell-brand-editorial-onSurface" data-role="onSurface" data-mode="brand-editorial" data-required="true" data-swatch-id="deep" data-name="Deep Blue" data-hex="#143357">
+  <title>brand-editorial: On Surface Deep Blue (deep) #143357</title>
+  <rect x="691.31" y="418.55" width="56" height="51.09" rx="8" fill="#143357" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="757.31" y="438.49" font-size="12" font-weight="600" fill="#1D1D1F">Deep Blue</text>
+  <text x="757.31" y="455.49" font-size="12" fill="#6E6E73">#143357</text>
+</g>
+<line x1="24" y1="474.64" x2="936" y2="474.64" stroke="#E3E3E8" stroke-width="1"/>
+<text x="24" y="504.18" font-size="12.5" font-weight="600" fill="#1D1D1F">Outline</text>
+<text x="24" y="518.18" font-size="12" fill="#6E6E73">Surface</text>
+<g id="cg-cell-brand-light-outline" data-role="outline" data-mode="brand-light" data-required="true" data-swatch-id="gray" data-name="Gray" data-hex="#858C91">
+  <title>brand-light: Outline Gray (gray) #858C91</title>
+  <rect x="173.94" y="479.64" width="56" height="51.09" rx="8" fill="#858C91" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="239.94" y="499.58" font-size="12" font-weight="600" fill="#1D1D1F">Gray</text>
+  <text x="239.94" y="516.58" font-size="12" fill="#6E6E73">#858C91</text>
+</g>
+<g id="cg-cell-brand-dark-outline" data-role="outline" data-mode="brand-dark" data-required="true" data-swatch-id="gray" data-name="Gray" data-hex="#858C91">
+  <title>brand-dark: Outline Gray (gray) #858C91</title>
+  <rect x="432.63" y="479.64" width="56" height="51.09" rx="8" fill="#858C91" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="498.63" y="499.58" font-size="12" font-weight="600" fill="#1D1D1F">Gray</text>
+  <text x="498.63" y="516.58" font-size="12" fill="#6E6E73">#858C91</text>
+</g>
+<g id="cg-cell-brand-editorial-outline" data-role="outline" data-mode="brand-editorial" data-required="true" data-swatch-id="gray" data-name="Gray" data-hex="#858C91">
+  <title>brand-editorial: Outline Gray (gray) #858C91</title>
+  <rect x="691.31" y="479.64" width="56" height="51.09" rx="8" fill="#858C91" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="757.31" y="499.58" font-size="12" font-weight="600" fill="#1D1D1F">Gray</text>
+  <text x="757.31" y="516.58" font-size="12" fill="#6E6E73">#858C91</text>
+</g>
+<line x1="24" y1="535.73" x2="936" y2="535.73" stroke="#E3E3E8" stroke-width="1"/>
+<text x="24" y="565.27" font-size="12.5" font-weight="600" fill="#1D1D1F">Error</text>
+<text x="24" y="579.27" font-size="12" fill="#6E6E73">Status</text>
+<g id="cg-cell-brand-light-error" data-role="error" data-mode="brand-light" data-required="true" data-swatch-id="clay" data-name="Clay" data-hex="#A84540">
+  <title>brand-light: Error Clay (clay) #A84540</title>
+  <rect x="173.94" y="540.73" width="56" height="51.09" rx="8" fill="#A84540" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="239.94" y="560.67" font-size="12" font-weight="600" fill="#1D1D1F">Clay</text>
+  <text x="239.94" y="577.67" font-size="12" fill="#6E6E73">#A84540</text>
+</g>
+<g id="cg-cell-brand-dark-error" data-role="error" data-mode="brand-dark" data-required="true" data-swatch-id="rose" data-name="Rose" data-hex="#EAC9C6">
+  <title>brand-dark: Error Rose (rose) #EAC9C6</title>
+  <rect x="432.63" y="540.73" width="56" height="51.09" rx="8" fill="#EAC9C6" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="498.63" y="560.67" font-size="12" font-weight="600" fill="#1D1D1F">Rose</text>
+  <text x="498.63" y="577.67" font-size="12" fill="#6E6E73">#EAC9C6</text>
+</g>
+<g id="cg-cell-brand-editorial-error" data-role="error" data-mode="brand-editorial" data-required="true" data-swatch-id="clay" data-name="Clay" data-hex="#A84540">
+  <title>brand-editorial: Error Clay (clay) #A84540</title>
+  <rect x="691.31" y="540.73" width="56" height="51.09" rx="8" fill="#A84540" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="757.31" y="560.67" font-size="12" font-weight="600" fill="#1D1D1F">Clay</text>
+  <text x="757.31" y="577.67" font-size="12" fill="#6E6E73">#A84540</text>
+</g>
+<line x1="24" y1="596.82" x2="936" y2="596.82" stroke="#E3E3E8" stroke-width="1"/>
+<text x="24" y="626.36" font-size="12.5" font-weight="600" fill="#1D1D1F">On Error</text>
+<text x="24" y="640.36" font-size="12" fill="#6E6E73">Status</text>
+<g id="cg-cell-brand-light-onError" data-role="onError" data-mode="brand-light" data-required="true" data-swatch-id="white" data-name="White" data-hex="#FFFFFF">
+  <title>brand-light: On Error White (white) #FFFFFF</title>
+  <rect x="173.94" y="601.82" width="56" height="51.09" rx="8" fill="#FFFFFF" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="239.94" y="621.76" font-size="12" font-weight="600" fill="#1D1D1F">White</text>
+  <text x="239.94" y="638.76" font-size="12" fill="#6E6E73">#FFFFFF</text>
+</g>
+<g id="cg-cell-brand-dark-onError" data-role="onError" data-mode="brand-dark" data-required="true" data-swatch-id="clay" data-name="Clay" data-hex="#A84540">
+  <title>brand-dark: On Error Clay (clay) #A84540</title>
+  <rect x="432.63" y="601.82" width="56" height="51.09" rx="8" fill="#A84540" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="498.63" y="621.76" font-size="12" font-weight="600" fill="#1D1D1F">Clay</text>
+  <text x="498.63" y="638.76" font-size="12" fill="#6E6E73">#A84540</text>
+</g>
+<g id="cg-cell-brand-editorial-onError" data-role="onError" data-mode="brand-editorial" data-required="true" data-swatch-id="white" data-name="White" data-hex="#FFFFFF">
+  <title>brand-editorial: On Error White (white) #FFFFFF</title>
+  <rect x="691.31" y="601.82" width="56" height="51.09" rx="8" fill="#FFFFFF" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="757.31" y="621.76" font-size="12" font-weight="600" fill="#1D1D1F">White</text>
+  <text x="757.31" y="638.76" font-size="12" fill="#6E6E73">#FFFFFF</text>
+</g>
+<line x1="24" y1="657.91" x2="936" y2="657.91" stroke="#E3E3E8" stroke-width="1"/>
+<text x="24" y="687.45" font-size="12.5" font-weight="600" fill="#1D1D1F">Accent</text>
+<text x="24" y="701.45" font-size="12" fill="#6E6E73">Brand · optional</text>
+<g id="cg-cell-brand-light-accent" data-role="accent" data-mode="brand-light" data-required="false" data-alias-path="secondary" data-swatch-id="forest" data-name="Forest" data-hex="#30462B">
+  <title>brand-light: Accent Forest (forest) #30462B alias of secondary</title>
+  <rect x="173.94" y="662.91" width="56" height="51.09" rx="8" fill="#30462B" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="239.94" y="674.35" font-size="12" font-weight="600" fill="#1D1D1F">Forest</text>
+  <text x="239.94" y="691.35" font-size="12" fill="#6E6E73">#30462B</text>
+  <text x="239.94" y="708.35" font-size="12" fill="#6E6E73">alias of secondary</text>
+</g>
+<g id="cg-cell-brand-dark-accent" data-role="accent" data-mode="brand-dark" data-required="false" data-swatch-id="gold" data-name="Golden" data-hex="#D9AC54">
+  <title>brand-dark: Accent Golden (gold) #D9AC54</title>
+  <rect x="432.63" y="662.91" width="56" height="51.09" rx="8" fill="#D9AC54" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="498.63" y="682.85" font-size="12" font-weight="600" fill="#1D1D1F">Golden</text>
+  <text x="498.63" y="699.85" font-size="12" fill="#6E6E73">#D9AC54</text>
+</g>
+<g id="cg-cell-brand-editorial-accent" data-role="accent" data-mode="brand-editorial" data-required="false" data-state="missing">
+  <title>brand-editorial: Accent Not assigned · optional role</title>
+  <rect x="691.31" y="662.91" width="56" height="51.09" rx="8" fill="url(#cg-unavailable)" data-unavailable="true" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="757.31" y="691.35" font-size="12" fill="#6E6E73">Not assigned</text>
+</g>
+</svg>

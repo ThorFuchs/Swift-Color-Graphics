@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="720" viewBox="0 0 480 720" role="img" aria-labelledby="cg-title cg-desc" font-family="Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif" data-engine="color-graphics-cg05.2" data-profile="color-gradient-bar" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="inter-regular-semibold" data-unit="pt">
+<title id="cg-title">Colour gradient (srgb-encoded): Deep Blue → Teal → Sage → Sand</title>
+<desc id="cg-desc">Stop 1 at 0: Deep Blue (deep) #143357&#10;Stop 2 at 0.25: Teal (teal) #379D99&#10;Stop 3 at 0.6: Sage (sage) #A3B29A&#10;Stop 4 at 1: Sand (sand) #D8C6AA&#10;Interpolation: encoded sRGB (srgb-encoded), drawn exactly</desc>
+<defs>
+<linearGradient id="cg-gradient-1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#143357"/><stop offset="0.25" stop-color="#379D99"/><stop offset="0.6" stop-color="#A3B29A"/><stop offset="1" stop-color="#D8C6AA"/></linearGradient>
+</defs>
+<g id="cg-gradient" data-interpolation="srgb-encoded">
+  <title>Gradient path</title>
+  <rect x="24" y="24" width="96" height="672" rx="10" fill="url(#cg-gradient-1)" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+<g id="cg-stop-1-deep" data-position="0" data-swatch-id="deep" data-name="Deep Blue" data-hex="#143357">
+  <title>Stop 1 at 0: Deep Blue (deep) #143357</title>
+  <line x1="123" y1="24" x2="130" y2="24" stroke="#6E6E73" stroke-width="1" stroke-opacity="0.6"/>
+  <text x="136" y="36.35" font-size="13" font-weight="600" fill="#1D1D1F">Deep Blue</text>
+  <text x="136" y="53.4" font-size="12" fill="#6E6E73">#143357</text>
+  <text x="136" y="70.4" font-size="12" fill="#6E6E73">0 %</text>
+</g>
+<g id="cg-stop-2-teal" data-position="0.25" data-swatch-id="teal" data-name="Teal" data-hex="#379D99">
+  <title>Stop 2 at 0.25: Teal (teal) #379D99</title>
+  <line x1="123" y1="192" x2="130" y2="192" stroke="#6E6E73" stroke-width="1" stroke-opacity="0.6"/>
+  <text x="136" y="178.35" font-size="13" font-weight="600" fill="#1D1D1F">Teal</text>
+  <text x="136" y="195.4" font-size="12" fill="#6E6E73">#379D99</text>
+  <text x="136" y="212.4" font-size="12" fill="#6E6E73">25 %</text>
+</g>
+<g id="cg-stop-3-sage" data-position="0.6" data-swatch-id="sage" data-name="Sage" data-hex="#A3B29A">
+  <title>Stop 3 at 0.6: Sage (sage) #A3B29A</title>
+  <line x1="123" y1="427.2" x2="130" y2="427.2" stroke="#6E6E73" stroke-width="1" stroke-opacity="0.6"/>
+  <text x="136" y="413.55" font-size="13" font-weight="600" fill="#1D1D1F">Sage</text>
+  <text x="136" y="430.6" font-size="12" fill="#6E6E73">#A3B29A</text>
+  <text x="136" y="447.6" font-size="12" fill="#6E6E73">60 %</text>
+</g>
+<g id="cg-stop-4-sand" data-position="1" data-swatch-id="sand" data-name="Sand" data-hex="#D8C6AA">
+  <title>Stop 4 at 1: Sand (sand) #D8C6AA</title>
+  <line x1="123" y1="696" x2="130" y2="696" stroke="#6E6E73" stroke-width="1" stroke-opacity="0.6"/>
+  <text x="136" y="656.35" font-size="13" font-weight="600" fill="#1D1D1F">Sand</text>
+  <text x="136" y="673.4" font-size="12" fill="#6E6E73">#D8C6AA</text>
+  <text x="136" y="690.4" font-size="12" fill="#6E6E73">100 %</text>
+</g>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="258" viewBox="0 0 640 258" role="img" aria-labelledby="cg-title cg-desc" font-family="Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif" data-engine="color-graphics-cg05.2" data-profile="color-theme-matrix" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="inter-regular-semibold" data-unit="pt">
+<title id="cg-title">Theme matrix of basic v1: basic-light, basic-dark</title>
+<desc id="cg-desc">basic-light: Primary Ocean Blue (ocean) #1F5287&#10;basic-dark: Primary Sky (sky) #679DCC&#10;basic-light: Surface Paper (paper) #FAFAF5&#10;basic-dark: Surface Ink (ink) #171F26&#10;basic-light: On Surface Ink (ink) #171F26&#10;basic-dark: On Surface Paper (paper) #FAFAF5</desc>
+<text x="111.86" y="35" font-size="15" font-weight="600" fill="#1D1D1F">basic-light</text>
+<text x="370.93" y="35" font-size="15" font-weight="600" fill="#1D1D1F">basic-dark</text>
+<line x1="24" y1="43" x2="616" y2="43" stroke="#E3E3E8" stroke-width="1"/>
+<text x="24" y="78" font-size="12.5" font-weight="600" fill="#1D1D1F">Primary</text>
+<text x="24" y="92" font-size="12" fill="#6E6E73">Brand</text>
+<g id="cg-cell-basic-light-primary" data-role="primary" data-mode="basic-light" data-required="true" data-swatch-id="ocean" data-name="Ocean Blue" data-hex="#1F5287">
+  <title>basic-light: Primary Ocean Blue (ocean) #1F5287</title>
+  <rect x="111.86" y="52" width="56" height="54" rx="8" fill="#1F5287" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="177.86" y="73.4" font-size="12" font-weight="600" fill="#1D1D1F">Ocean Blue</text>
+  <text x="177.86" y="90.4" font-size="12" fill="#6E6E73">#1F5287</text>
+</g>
+<g id="cg-cell-basic-dark-primary" data-role="primary" data-mode="basic-dark" data-required="true" data-swatch-id="sky" data-name="Sky" data-hex="#679DCC">
+  <title>basic-dark: Primary Sky (sky) #679DCC</title>
+  <rect x="370.93" y="52" width="56" height="54" rx="8" fill="#679DCC" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="436.93" y="73.4" font-size="12" font-weight="600" fill="#1D1D1F">Sky</text>
+  <text x="436.93" y="90.4" font-size="12" fill="#6E6E73">#679DCC</text>
+</g>
+<line x1="24" y1="111" x2="616" y2="111" stroke="#E3E3E8" stroke-width="1"/>
+<text x="24" y="142" font-size="12.5" font-weight="600" fill="#1D1D1F">Surface</text>
+<text x="24" y="156" font-size="12" fill="#6E6E73">Surface</text>
+<g id="cg-cell-basic-light-surface" data-role="surface" data-mode="basic-light" data-required="true" data-swatch-id="paper" data-name="Paper" data-hex="#FAFAF5">
+  <title>basic-light: Surface Paper (paper) #FAFAF5</title>
+  <rect x="111.86" y="116" width="56" height="54" rx="8" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="177.86" y="137.4" font-size="12" font-weight="600" fill="#1D1D1F">Paper</text>
+  <text x="177.86" y="154.4" font-size="12" fill="#6E6E73">#FAFAF5</text>
+</g>
+<g id="cg-cell-basic-dark-surface" data-role="surface" data-mode="basic-dark" data-required="true" data-swatch-id="ink" data-name="Ink" data-hex="#171F26">
+  <title>basic-dark: Surface Ink (ink) #171F26</title>
+  <rect x="370.93" y="116" width="56" height="54" rx="8" fill="#171F26" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="436.93" y="137.4" font-size="12" font-weight="600" fill="#1D1D1F">Ink</text>
+  <text x="436.93" y="154.4" font-size="12" fill="#6E6E73">#171F26</text>
+</g>
+<line x1="24" y1="175" x2="616" y2="175" stroke="#E3E3E8" stroke-width="1"/>
+<text x="24" y="206" font-size="12.5" font-weight="600" fill="#1D1D1F">On Surface</text>
+<text x="24" y="220" font-size="12" fill="#6E6E73">Surface</text>
+<g id="cg-cell-basic-light-onSurface" data-role="onSurface" data-mode="basic-light" data-required="true" data-swatch-id="ink" data-name="Ink" data-hex="#171F26">
+  <title>basic-light: On Surface Ink (ink) #171F26</title>
+  <rect x="111.86" y="180" width="56" height="54" rx="8" fill="#171F26" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="177.86" y="201.4" font-size="12" font-weight="600" fill="#1D1D1F">Ink</text>
+  <text x="177.86" y="218.4" font-size="12" fill="#6E6E73">#171F26</text>
+</g>
+<g id="cg-cell-basic-dark-onSurface" data-role="onSurface" data-mode="basic-dark" data-required="true" data-swatch-id="paper" data-name="Paper" data-hex="#FAFAF5">
+  <title>basic-dark: On Surface Paper (paper) #FAFAF5</title>
+  <rect x="370.93" y="180" width="56" height="54" rx="8" fill="#FAFAF5" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="436.93" y="201.4" font-size="12" font-weight="600" fill="#1D1D1F">Paper</text>
+  <text x="436.93" y="218.4" font-size="12" fill="#6E6E73">#FAFAF5</text>
+</g>
+</svg>

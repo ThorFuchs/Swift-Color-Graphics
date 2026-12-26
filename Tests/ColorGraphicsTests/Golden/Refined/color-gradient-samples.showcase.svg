@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-labelledby="cg-title cg-desc" font-family="Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif" data-engine="color-graphics-cg05.2" data-profile="color-gradient-samples" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="inter-regular-semibold" data-unit="pt">
+<title id="cg-title">9 samples of a colour gradient (srgb-encoded): Deep Blue → Sky → Sage → Sand</title>
+<desc id="cg-desc">Sample 1 at t = 0: #143357&#10;Sample 2 at t = 0.125: #2E547C&#10;Sample 3 at t = 0.25: #4875A0&#10;Sample 4 at t = 0.375: #6296C5&#10;Sample 5 at t = 0.5: #78A3BE&#10;Sample 6 at t = 0.625: #8EAAAC&#10;Sample 7 at t = 0.75: #A3B29A&#10;Sample 8 at t = 0.875: #BEBCA2&#10;Sample 9 at t = 1: #D8C6AA&#10;Interpolation: encoded sRGB (srgb-encoded), drawn exactly · 9 samples</desc>
+<defs>
+<linearGradient id="cg-gradient-1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#143357"/><stop offset="0.4" stop-color="#679DCC"/><stop offset="0.75" stop-color="#A3B29A"/><stop offset="1" stop-color="#D8C6AA"/></linearGradient>
+</defs>
+<g id="cg-gradient" data-interpolation="srgb-encoded">
+  <title>Gradient path the samples are taken from</title>
+  <rect x="24" y="24" width="952" height="12" rx="6" fill="url(#cg-gradient-1)" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+<line x1="24.5" y1="39" x2="24.5" y2="44" stroke="#6E6E73" stroke-width="1" stroke-opacity="0.6"/>
+<line x1="143" y1="39" x2="143" y2="44" stroke="#6E6E73" stroke-width="1" stroke-opacity="0.6"/>
+<line x1="262" y1="39" x2="262" y2="44" stroke="#6E6E73" stroke-width="1" stroke-opacity="0.6"/>
+<line x1="381" y1="39" x2="381" y2="44" stroke="#6E6E73" stroke-width="1" stroke-opacity="0.6"/>
+<line x1="500" y1="39" x2="500" y2="44" stroke="#6E6E73" stroke-width="1" stroke-opacity="0.6"/>
+<line x1="619" y1="39" x2="619" y2="44" stroke="#6E6E73" stroke-width="1" stroke-opacity="0.6"/>
+<line x1="738" y1="39" x2="738" y2="44" stroke="#6E6E73" stroke-width="1" stroke-opacity="0.6"/>
+<line x1="857" y1="39" x2="857" y2="44" stroke="#6E6E73" stroke-width="1" stroke-opacity="0.6"/>
+<line x1="975.5" y1="39" x2="975.5" y2="44" stroke="#6E6E73" stroke-width="1" stroke-opacity="0.6"/>
+<g id="cg-sample-1" data-position="0" data-hex="#143357">
+  <title>Sample 1 at t = 0: #143357</title>
+  <rect x="24" y="56" width="95.11" height="118.89" rx="10" fill="#143357" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="24" y="195.24" font-size="13" font-weight="600" fill="#1D1D1F">0 %</text>
+  <text x="24" y="212.29" font-size="12" fill="#6E6E73">#143357</text>
+</g>
+<g id="cg-sample-2" data-position="0.125" data-hex="#2E547C">
+  <title>Sample 2 at t = 0.125: #2E547C</title>
+  <rect x="131.11" y="56" width="95.11" height="118.89" rx="10" fill="#2E547C" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="131.11" y="195.24" font-size="13" font-weight="600" fill="#1D1D1F">12.5 %</text>
+  <text x="131.11" y="212.29" font-size="12" fill="#6E6E73">#2E547C</text>
+</g>
+<g id="cg-sample-3" data-position="0.25" data-hex="#4875A0">
+  <title>Sample 3 at t = 0.25: #4875A0</title>
+  <rect x="238.22" y="56" width="95.11" height="118.89" rx="10" fill="#4875A0" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="238.22" y="195.24" font-size="13" font-weight="600" fill="#1D1D1F">25 %</text>
+  <text x="238.22" y="212.29" font-size="12" fill="#6E6E73">#4875A0</text>
+</g>
+<g id="cg-sample-4" data-position="0.375" data-hex="#6296C5">
+  <title>Sample 4 at t = 0.375: #6296C5</title>
+  <rect x="345.33" y="56" width="95.11" height="118.89" rx="10" fill="#6296C5" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="345.33" y="195.24" font-size="13" font-weight="600" fill="#1D1D1F">37.5 %</text>
+  <text x="345.33" y="212.29" font-size="12" fill="#6E6E73">#6296C5</text>
+</g>
+<g id="cg-sample-5" data-position="0.5" data-hex="#78A3BE">
+  <title>Sample 5 at t = 0.5: #78A3BE</title>
+  <rect x="452.44" y="56" width="95.11" height="118.89" rx="10" fill="#78A3BE" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="452.44" y="195.24" font-size="13" font-weight="600" fill="#1D1D1F">50 %</text>
+  <text x="452.44" y="212.29" font-size="12" fill="#6E6E73">#78A3BE</text>
+</g>
+<g id="cg-sample-6" data-position="0.625" data-hex="#8EAAAC">
+  <title>Sample 6 at t = 0.625: #8EAAAC</title>
+  <rect x="559.56" y="56" width="95.11" height="118.89" rx="10" fill="#8EAAAC" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="559.56" y="195.24" font-size="13" font-weight="600" fill="#1D1D1F">62.5 %</text>
+  <text x="559.56" y="212.29" font-size="12" fill="#6E6E73">#8EAAAC</text>
+</g>
+<g id="cg-sample-7" data-position="0.75" data-hex="#A3B29A">
+  <title>Sample 7 at t = 0.75: #A3B29A</title>
+  <rect x="666.67" y="56" width="95.11" height="118.89" rx="10" fill="#A3B29A" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="666.67" y="195.24" font-size="13" font-weight="600" fill="#1D1D1F">75 %</text>
+  <text x="666.67" y="212.29" font-size="12" fill="#6E6E73">#A3B29A</text>
+</g>
+<g id="cg-sample-8" data-position="0.875" data-hex="#BEBCA2">
+  <title>Sample 8 at t = 0.875: #BEBCA2</title>
+  <rect x="773.78" y="56" width="95.11" height="118.89" rx="10" fill="#BEBCA2" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="773.78" y="195.24" font-size="13" font-weight="600" fill="#1D1D1F">87.5 %</text>
+  <text x="773.78" y="212.29" font-size="12" fill="#6E6E73">#BEBCA2</text>
+</g>
+<g id="cg-sample-9" data-position="1" data-hex="#D8C6AA">
+  <title>Sample 9 at t = 1: #D8C6AA</title>
+  <rect x="880.89" y="56" width="95.11" height="118.89" rx="10" fill="#D8C6AA" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="880.89" y="195.24" font-size="13" font-weight="600" fill="#1D1D1F">100 %</text>
+  <text x="880.89" y="212.29" font-size="12" fill="#6E6E73">#D8C6AA</text>
+</g>
+</svg>

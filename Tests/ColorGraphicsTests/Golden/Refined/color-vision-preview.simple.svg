@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="364" viewBox="0 0 640 364" role="img" aria-labelledby="cg-title cg-desc" font-family="Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif" data-engine="color-graphics-cg05.2" data-profile="color-vision-preview" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="inter-regular-semibold" data-unit="pt">
+<title id="cg-title">Colour-vision preview (machado-oliveira-fernandes-2009) of Ocean Blue, Terracotta, Sage: Original, Deuteranomaly severity 1</title>
+<desc id="cg-desc">Matrices on linear-light sRGB, clipped to the sRGB cube; severity as tabulated by the model&#10;Model: machado-oliveira-fernandes-2009. A modelled approximation for one standard observer: not how every person with this deficiency sees, no clinical assessment and no proof that a palette is safe for colour-blind readers.&#10;Ocean Blue, Original: #1F5287&#10;Terracotta, Original: #C17B60&#10;Sage, Original: #A3B29A&#10;Ocean Blue, Deuteranomaly severity 1: #294C86&#10;Terracotta, Deuteranomaly severity 1: #9E925F&#10;Sage, Deuteranomaly severity 1: #B2AD9B</desc>
+<text x="24" y="35.25" font-size="15" font-weight="600" fill="#1D1D1F">Colour vision</text>
+<text x="144" y="66.35" font-size="13" font-weight="600" fill="#1D1D1F">Ocean Blue</text>
+<text x="304.67" y="66.35" font-size="13" font-weight="600" fill="#1D1D1F">Terracotta</text>
+<text x="465.33" y="66.35" font-size="13" font-weight="600" fill="#1D1D1F">Sage</text>
+<text x="24" y="153.35" font-size="13" font-weight="600" fill="#1D1D1F">Original</text>
+<text x="24" y="274.85" font-size="13" font-weight="600" fill="#1D1D1F">Deuteranomaly</text>
+<text x="24" y="291.9" font-size="12" fill="#6E6E73">Full</text>
+<g id="cg-vision-1-ocean" data-swatch-id="ocean" data-mode="Original" data-hex="#1F5287">
+  <title>Ocean Blue, Original: #1F5287</title>
+  <rect x="144" y="90" width="150.67" height="120" rx="10" fill="#1F5287" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+<g id="cg-vision-1-terra" data-swatch-id="terra" data-mode="Original" data-hex="#C17B60">
+  <title>Terracotta, Original: #C17B60</title>
+  <rect x="304.67" y="90" width="150.67" height="120" rx="10" fill="#C17B60" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+<g id="cg-vision-1-sage" data-swatch-id="sage" data-mode="Original" data-hex="#A3B29A">
+  <title>Sage, Original: #A3B29A</title>
+  <rect x="465.33" y="90" width="150.67" height="120" rx="10" fill="#A3B29A" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+<g id="cg-vision-2-ocean" data-swatch-id="ocean" data-mode="Deuteranomaly severity 1" data-hex="#294C86" data-model="machado-oliveira-fernandes-2009@reference-paper-2009">
+  <title>Ocean Blue, Deuteranomaly severity 1: #294C86</title>
+  <rect x="144" y="220" width="150.67" height="120" rx="10" fill="#294C86" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+<g id="cg-vision-2-terra" data-swatch-id="terra" data-mode="Deuteranomaly severity 1" data-hex="#9E925F" data-model="machado-oliveira-fernandes-2009@reference-paper-2009">
+  <title>Terracotta, Deuteranomaly severity 1: #9E925F</title>
+  <rect x="304.67" y="220" width="150.67" height="120" rx="10" fill="#9E925F" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+<g id="cg-vision-2-sage" data-swatch-id="sage" data-mode="Deuteranomaly severity 1" data-hex="#B2AD9B" data-model="machado-oliveira-fernandes-2009@reference-paper-2009">
+  <title>Sage, Deuteranomaly severity 1: #B2AD9B</title>
+  <rect x="465.33" y="220" width="150.67" height="120" rx="10" fill="#B2AD9B" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+</g>
+</svg>

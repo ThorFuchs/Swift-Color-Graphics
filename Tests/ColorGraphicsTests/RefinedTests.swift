@@ -84,7 +84,7 @@ import Testing
         for c in Self.catalogues {
             for s in c.specimens {
                 let request = try ColorRequest.decode(s.request)
-                let plain = try ColorGraphicsEngine.scene(for: request, in: c.context), refined = try ColorGraphicsEngine.scene(for: request, in: c.context, finish: .refined)
+                let plain = try ColorGraphicsEngine.scene(for: request, in: c.context, finish: .plain), refined = try ColorGraphicsEngine.scene(for: request, in: c.context, finish: .refined)
                 #expect(Set(hexes(plain.elements)) == Set(hexes(refined.elements)), "\(s.id)")
             }
         }

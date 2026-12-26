@@ -39,8 +39,8 @@ import Testing
 
     @Test func missingColoursSuitTheOthers() {
         #expect(SheetColors.styled(background: "#101418").ink == "#FFFFFF")
-        #expect(SheetColors.styled(background: "#FFF4D6").ink == SheetColors.light.ink)
-        #expect(SheetColors.styled(ink: "#FFFFFF").background == SheetColors.light.ink && !SheetColors.styled(ink: "#FFFFFF").paintsBackground)
-        #expect(SheetColors.styled() == .light)
+        #expect(SheetColors.styled(background: "#FFF4D6").ink == SheetColors.refined.ink)
+        #expect(SheetColors.styled(ink: "#FFFFFF").background == SheetColors.refined.ink && !SheetColors.styled(ink: "#FFFFFF").paintsBackground)
+        #expect(SheetColors.styled() == .refined && SheetColors.styled(finish: .plain) == .light)
     }
 }

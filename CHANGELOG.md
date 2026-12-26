@@ -9,19 +9,22 @@ merged (see `.github/workflows/release.yml`). Details of every wave are in
 - `DiagramRequest.style` gives the sheet around the swatches the background,
   ink and line colour of a document, light or dark (`SheetColors`, also a
   parameter of `ColorGraphicsEngine.scene`). Swatches are data and keep their
-  colours; accent and palette have no use here. Without a style every drawing
-  is the same as before.
+  colours; accent and palette have no use here. Without a style the
+  sheet is the neutral one of the finish.
 - Doc comments for the public API of `ColorGraphicsDiagrams`
   (`ColorDrawing`, `ColorDiagramSource`, `ColorDiagramEngine`). No behaviour
   change.
 - `ColorGraphicsEngine.scene(for:in:sheet:finish:showsNotes:)`: `finish: .refined` draws all fifteen profiles in
   a quieter look, set in Inter. Swatches have soft corners, rules are hairlines, long names take two lines, and
   the sheet is only as high as its content. Small parts of a proportion strip have a key, and the names of a hue
-  wheel stand around its ring. `.plain` stays the default and draws as before.
+  wheel stand around its ring.
 - `showsNotes` puts methods, sources and limits into the drawing or leaves them out. The summary always has them.
   A plain sheet shows them unless told otherwise, a refined one does not.
-- `SheetColors.refined` and `.refinedDark`, and the switches `--refined`, `--notes` and `--dark` of
-  `color-graphics-render`.
+- **Changed look:** the refined finish is the default of `ColorGraphicsEngine` and of `ColorDiagramEngine`, whose
+  `drawing(for:finish:showsNotes:)` also takes `.plain`, the look of 0.1.0. A drawing can be lower than the
+  requested height. The engine version is `color-graphics-cg05.2`, so caches draw again.
+- `SheetColors.refined` and `.refinedDark`, `SheetColors.styled(background:ink:line:finish:)`, and the switches
+  `--plain`, `--notes` and `--dark` of `color-graphics-render`.
 
 ## 0.1.0 (2026-12-20)
 

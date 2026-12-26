@@ -28,7 +28,15 @@ let paletteSource = #"""
         #expect(drawing.scene.width == 480 && drawing.svg.contains("#663399") && drawing.svg.contains("#1F5287"))
         let sized = try ColorDiagramEngine.drawing(for: DiagramRequest(language: .color, source: paletteSource,
                                                                       chartSize: DiagramSize(width: 600, height: 300), idPrefix: "doc1"))
-        #expect(sized.scene.width == 600 && sized.scene.height == 300 && sized.svg.contains("doc1-"))
+        #expect(sized.scene.width == 600 && sized.scene.height < 300 && sized.svg.contains("doc1-"))
+    }
+
+    /// The refined finish is the default; the plain one fills the frame and has every technical line.
+    @Test func theFinishCanBeChosen() throws {
+        let request = DiagramRequest(language: .color, source: paletteSource, chartSize: DiagramSize(width: 600, height: 300))
+        let standard = try ColorDiagramEngine.drawing(for: request), plain = try ColorDiagramEngine.drawing(for: request, finish: .plain)
+        #expect(try ColorDiagramEngine.drawing(for: request, finish: .refined).svg == standard.svg)
+        #expect(standard.svg.contains("Inter,") && !plain.svg.contains("Inter,") && plain.scene.height == 300)
     }
 
     @Test func errorsArePositionedParseErrors() {

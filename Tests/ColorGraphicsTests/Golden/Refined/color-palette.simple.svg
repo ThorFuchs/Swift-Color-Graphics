@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="263" viewBox="0 0 640 263" role="img" aria-labelledby="cg-title cg-desc" font-family="Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif" data-engine="color-graphics-cg05.2" data-profile="color-palette" data-color-reference="xyz-d50.bradford.v1" data-output-profile="srgb" data-font-profile="inter-regular-semibold" data-unit="pt">
+<title id="cg-title">Colour palette: Ocean Blue, Terracotta, Sage, Sand</title>
+<desc id="cg-desc">1. Ocean Blue (ocean) #1F5287&#10;2. Terracotta (terra) #C17B60&#10;3. Sage (sage) #A3B29A&#10;4. Sand (sand) #D8C6AA</desc>
+<g id="cg-swatch-1-ocean" data-position="1" data-swatch-id="ocean" data-name="Ocean Blue" data-hex="#1F5287">
+  <title>Ocean Blue (ocean) #1F5287</title>
+  <rect x="24" y="24" width="139" height="173.75" rx="10" fill="#1F5287" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="24" y="218.1" font-size="13" font-weight="600" fill="#1D1D1F">Ocean Blue</text>
+  <text x="24" y="235.15" font-size="12" fill="#6E6E73">#1F5287</text>
+</g>
+<g id="cg-swatch-2-terra" data-position="2" data-swatch-id="terra" data-name="Terracotta" data-hex="#C17B60">
+  <title>Terracotta (terra) #C17B60</title>
+  <rect x="175" y="24" width="139" height="173.75" rx="10" fill="#C17B60" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="175" y="218.1" font-size="13" font-weight="600" fill="#1D1D1F">Terracotta</text>
+  <text x="175" y="235.15" font-size="12" fill="#6E6E73">#C17B60</text>
+</g>
+<g id="cg-swatch-3-sage" data-position="3" data-swatch-id="sage" data-name="Sage" data-hex="#A3B29A">
+  <title>Sage (sage) #A3B29A</title>
+  <rect x="326" y="24" width="139" height="173.75" rx="10" fill="#A3B29A" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="326" y="218.1" font-size="13" font-weight="600" fill="#1D1D1F">Sage</text>
+  <text x="326" y="235.15" font-size="12" fill="#6E6E73">#A3B29A</text>
+</g>
+<g id="cg-swatch-4-sand" data-position="4" data-swatch-id="sand" data-name="Sand" data-hex="#D8C6AA">
+  <title>Sand (sand) #D8C6AA</title>
+  <rect x="477" y="24" width="139" height="173.75" rx="10" fill="#D8C6AA" stroke="#000000" stroke-width="1" stroke-opacity="0.1"/>
+  <text x="477" y="218.1" font-size="13" font-weight="600" fill="#1D1D1F">Sand</text>
+  <text x="477" y="235.15" font-size="12" fill="#6E6E73">#D8C6AA</text>
+</g>
+</svg>
