@@ -4,7 +4,7 @@ Releases are tagged from `VERSION` when a pull request that changes it is
 merged (see `.github/workflows/release.yml`). Details of every wave are in
 [Design/AsBuilt.md](Design/AsBuilt.md).
 
-## Unreleased
+## 0.2.0 (2026-12-26)
 
 - `DiagramRequest.style` gives the sheet around the swatches the background,
   ink and line colour of a document, light or dark (`SheetColors`, also a
